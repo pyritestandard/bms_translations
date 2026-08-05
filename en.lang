@@ -1,619 +1,1216 @@
-﻿# Metadata
+# Metadata
 # Language Name: English
 # Native Name: English
 # Language Code: en
+# Translator:
+
+# Translator notes
+# Translate only the text after '='. Keep every dotted key unchanged.
+# Preserve named placeholders such as {count}, {difficulty}, and {detail} exactly; their order may change.
+# Preserve escaped newlines (\n), HTML tags, keyboard names, file extensions, and product names.
+# Keep established competitive abbreviations unchanged: 3BV, 3BV/s, PB, NF, NG, IOE, IOS, RQP, STNB, Ce, CeS, Cl, IoME, QG, MOV, OBV, SAO, ZiNi, ZNE, and ZNT.
 
 # Menus
+# English: Game
 menu.game = Game
-    menu.new = New
+    # English: New Game
+    menu.new = New Game
+    # Translators: A Daily Run is one shared daily challenge attempt.
+    # English: Daily Run
     menu.daily = Daily Run
+        # English: Daily Run (Unavailable)
         menu.daily.unavailable = Daily Run (Unavailable)
+        # English: {difficulty} (Replay)
         menu.daily.replay = {difficulty} (Replay)
+        # English: {difficulty} (Played)
         menu.daily.played = {difficulty} (Played)
+    # English: Beginner
     menu.beginner = Beginner
+    # English: Intermediate
     menu.intermediate = Intermediate
+    # English: Expert
     menu.expert = Expert
+    # English: Custom...
     menu.custom = Custom...
+    # English: How to Play...
     menu.how_to_play = How to Play...
+    # Translators: "Seed" is the code/state used to regenerate the same board layout.
+    # English: Seed
     menu.seed = Seed
+        # English: Copy Seed
         menu.seed.copy = Copy Seed
+        # English: Load Seed...
         menu.seed.load = Load Seed...
-    menu.stats = Stats...
+# English: Stats...
+menu.stats = Stats...
+    # English: Exit
     menu.exit = Exit
 
+# English: Extras
 menu.extras = Extras
+    # English: Game Modes...
     menu.modes = Game Modes...
+    # English: Fav. Game Modes
     menu.favorites = Fav. Game Modes
+    # English: No-Guess Mode
     menu.no_guess = No-Guess Mode
+    # English: Show Hint
     menu.hint = Show Hint
+    # English: Appearance...
     menu.appearance = Appearance...
+    # English: Number Variants
     menu.variant = Number Variants
+        # Translators: Here "Classic" describes the normal number display, not a difficulty or rule class.
+        # English: Classic
         menu.variant.classic = Classic
+        # English: Shuffle Numbers
         menu.variant.shuffle_numbers = Shuffle Numbers
+        # English: Shuffle Colors
         menu.variant.shuffle_colors = Shuffle Colors
+        # English: Random Letters
         menu.variant.random_letters = Random Letters
+        # English: Random Colored Circles
         menu.variant.random_colored_circles = Random Colored Circles
+        # English: Colored Circles
         menu.variant.colored_circles = Colored Circles
+    # English: Main Hub...
     menu.hub = Main Hub...
+    # English: All-time Stats...
     menu.all_time_stats = All-time Stats...
+    # English: Steam Leaderboards...
     menu.steam_leaderboards = Steam Leaderboards...
+    # English: Unknown Mode
     menu.unknown_mode = Unknown Mode
 
+# English: Languages
+menu.languages = Languages
+    # English: Refresh Languages
+    menu.languages.refresh = Refresh Languages
+    # English: Open Languages Folder...
+    menu.languages.open_folder = Open Languages Folder...
+
+# Language catalog sources and folder actions
+# English: Bundled
+language.source.bundled = Bundled
+# English: Imported
+language.source.imported = Imported
+# English: Workshop
+language.source.workshop = Workshop
+# English: Open Languages Folder
+language.open_failed.title = Open Languages Folder
+# English: Could not open the languages folder.\n\n{detail}
+language.open_failed.message = Could not open the languages folder.\n\n{detail}
+# English: The operating system did not accept the folder-open request.
+language.open_failed.rejected = The operating system did not accept the folder-open request.
+
+# English: Settings
 menu.settings = Settings
+    # English: Options...
     menu.options = Options...
+    # English: Inputs and Hotkeys...
     menu.hotkeys = Inputs and Hotkeys...
+    # English: Stats Display...
     menu.stats_display = Stats Display...
+    # English: Resources...
     menu.resources = Resources...
+        # English: Documentation...
         menu.docs = Documentation...
+        # English: Join the Discord...
         menu.discord = Join the Discord...
+        # English: Report Bug...
         menu.report_bug = Report Bug...
+    # English: Export Board
     menu.export = Export Board
+        # English: Copy Board as ASCII
         menu.export.ascii = Copy Board as ASCII
+        # English: Copy Seed as Playable Discord Board
+        menu.export.discord_playable = Copy Seed as Playable Discord Board
+        # English: Copy Board as Image
         menu.export.image = Copy Board as Image
+        # English: Save Board as JPEG...
         menu.export.jpeg = Save Board as JPEG...
 
+# English: Replay
 menu.replay = Replay
+    # English: Replay Library...
     menu.replay.library = Replay Library...
+    # English: Play Last Replay
     menu.replay.play_last = Play Last Replay
 
 # Game Actions
 
 # Options
+# English: Tip: Hover over settings/stat to see a short explanation of what each option/stat does.
 options.tip = Tip: Hover over settings/stat to see a short explanation of what each option/stat does.
+# English: Game Settings
 options.game = Game Settings
 
     # Safety
+        # English: Safety
         options.safety = Safety
+        # English: First Click Safety:
         options.first_click = First Click Safety:
+            # English: First Click Safety:\nAlways Empty: First click is always a blank tile.\nAny Safe Tile: First click is never a mine.\nOff: First click can be any tile, including a mine.
             options.first_click.tooltip = First Click Safety:\nAlways Empty: First click is always a blank tile.\nAny Safe Tile: First click is never a mine.\nOff: First click can be any tile, including a mine.
+            # English: First click safety is not available when the number of mines equals the number of tiles. Only 'Off' mode is compatible with this setup.
             options.first_click.all_mine = First click safety is not available when the number of mines equals the number of tiles. Only 'Off' mode is compatible with this setup.
+            # English: First Click Safety:\nAlways Empty: NOT AVAILABLE (no empty tiles in current board)\nAny Safe Tile: First click is never a mine\nOff: First click can be any tile, including a mine
             options.first_click.near_all_mine = First Click Safety:\nAlways Empty: NOT AVAILABLE (no empty tiles in current board)\nAny Safe Tile: First click is never a mine\nOff: First click can be any tile, including a mine
+            # English: No-Guess Mode forces an 'Always Empty' first click during play. You can still change this preference here; it will apply whenever No-Guess Mode is off.
             options.first_click.no_guess = No-Guess Mode forces an 'Always Empty' first click during play. You can still change this preference here; it will apply whenever No-Guess Mode is off.
+            # English: Always Empty
             options.first_click.always_empty = Always Empty
+            # English: Any Safe Tile
             options.first_click.any_safe_tile = Any Safe Tile
+            # English: Off
             options.first_click.off = Off
 
     # Controls
+        # English: Controls
         options.controls = Controls
+        # English: Lock Cursor to Playable Area During Game
         options.lock_cursor = Lock Cursor to Playable Area During Game
+            # English: When enabled, the cursor will be locked to the playable area while a game is active. Press ESC to temporarily unlock until you click back on the board.
             options.lock_cursor.tooltip = When enabled, the cursor will be locked to the playable area while a game is active. Press ESC to temporarily unlock until you click back on the board.
+        # English: Fast Reveal (reveal on press)
         options.fast_reveal = Fast Reveal (reveal on press)
+            # English: Reveals tiles immediately upon pressing them rather than upon releasing the reveal button.
             options.fast_reveal.tooltip = Reveals tiles immediately upon pressing them rather than upon releasing the reveal button.
+        # English: Drag to Reveal
         options.drag_reveal = Drag to Reveal
+            # English: Drag to reveal multiple tiles in one swipe.
             options.drag_reveal.tooltip = Drag to reveal multiple tiles in one swipe.
+        # English: Flag Painting (drag to flag)
         options.flag_paint = Flag Painting (drag to flag)
+            # English: Drag to flag multiple tiles in one swipe.
             options.flag_paint.tooltip = Drag to flag multiple tiles in one swipe.
+        # English: Right Click Number to Flag Surrounding Tiles
         options.right_click_flag = Right Click Number to Flag Surrounding Tiles
+            # English: If the number of flagged tiles around a number matches the number of mines, right-clicking will flag all surrounding tiles.
             options.right_click_flag.tooltip = If the number of flagged tiles around a number matches the number of mines, right-clicking will flag all surrounding tiles.
 
     # Rules
+        # English: Rules
         options.rules = Rules
+        # English: Allow Question Marks
         options.question_marks = Allow Question Marks
+            # English: Allow placing question marks on tiles by flagging twice.
             options.question_marks.tooltip = Allow placing question marks on tiles by flagging twice.
+        # English: Win on All Mines Flagged
         options.flag_win = Win on All Mines Flagged
+            # English: Allow winning if all mines are flagged (but only the mines).
             options.flag_win.tooltip = Allow winning if all mines are flagged (but only the mines).
+        # Translators: No-Guess/NG means the board can be solved completely without needing to guess.
+        # English: No-Guess Mode
         options.no_guess = No-Guess Mode
+            # English: When enabled, the board will be modified after your first click to ensure it can be solved without any guessing.
             options.no_guess.tooltip = When enabled, the board will be modified after your first click to ensure it can be solved without any guessing.
+            # English: No-Guess Generation:
             options.ng_generation = No-Guess Generation:
+                # English: No-Guess Generation:\nPost-click: solve after your first click.\nPre-click: pre-solve the board and highlight the start tile (random or selected).
                 options.ng_generation.tooltip = No-Guess Generation:\nPost-click: solve after your first click.\nPre-click: pre-solve the board and highlight the start tile (random or selected).
+                # English: Post-click (solve after first click)
                 options.ng_generation.post_click = Post-click (solve after first click)
+                # English: Pre-click (random start tile)
                 options.ng_generation.random_start = Pre-click (random start tile)
+                # English: Pre-click (set tile)
                 options.ng_generation.set_tile = Pre-click (set tile)
+            # English: Reveal on 2nd Click
             options.reveal_second_click = Reveal on 2nd Click
+                # English: When enabled, the first click selects a start tile and the second click reveals.
                 options.reveal_second_click.tooltip = When enabled, the first click selects a start tile and the second click reveals.
+            # English: Pre-click Start Tile:
             options.preclick_tile = Pre-click Start Tile:
+                # English: Pre-click Start Tile:\nChoose a fixed starting tile that works across any board size.
                 options.preclick_tile.tooltip = Pre-click Start Tile:\nChoose a fixed starting tile that works across any board size.
+                # English: Center
                 options.preclick_tile.center = Center
+                # English: Top-left
                 options.preclick_tile.top_left = Top-left
+                # English: Top-right
                 options.preclick_tile.top_right = Top-right
+                # English: Bottom-left
                 options.preclick_tile.bottom_left = Bottom-left
+                # English: Bottom-right
                 options.preclick_tile.bottom_right = Bottom-right
+        # English: Regenerate Boards Below PB 3BV Minimum
         options.pb_3bv_min = Regenerate Boards Below PB 3BV Minimum
+            # English: There is a minimum 3BV threshold for a board to be considered valid for personal bests. This option skips boards that do not meet that threshold, automatically.
             options.pb_3bv_min.tooltip = There is a minimum 3BV threshold for a board to be considered valid for personal bests. This option skips boards that do not meet that threshold, automatically.
+        # Translators: A "chord" opens the covered neighbors of a revealed clue when the adjacent flag count equals that clue.
+        # English: Recursive Chording (Flood Chord)
         options.recursive_chord = Recursive Chording (Flood Chord)
+            # English: When a tile is revealed via chording, automatically attempt to chord that newly revealed tile as well.
             options.recursive_chord.tooltip = When a tile is revealed via chording, automatically attempt to chord that newly revealed tile as well.
+        # English: Disable Flags
         options.disable_flags = Disable Flags
+            # English: Completely disable flag functionality.
             options.disable_flags.tooltip = Completely disable flag functionality.
+            # English: Force Lose on Flag Attempt
             options.force_lose_flag = Force Lose on Flag Attempt
+                # English: When flags are disabled, any attempt to place a flag will instantly end the game in a loss.
                 options.force_lose_flag.tooltip = When flags are disabled, any attempt to place a flag will instantly end the game in a loss.
+        # English: Disable Chords
         options.disable_chords = Disable Chords
+            # English: Completely disable chord functionality.
             options.disable_chords.tooltip = Completely disable chord functionality.
+        # English: Auto Restart on Loss
         options.auto_restart = Auto Restart on Loss
+            # English: Automatically start a new board after you lose. Can be combined with a completion threshold.
             options.auto_restart.tooltip = Automatically start a new board after you lose. Can be combined with a completion threshold.
+            # English: If Board Completion is Under:
             options.completion_under = If Board Completion is Under:
+                # English: Only auto-restart after a loss when your 3BV completion percentage is below this threshold.
                 options.completion_under.tooltip = Only auto-restart after a loss when your 3BV completion percentage is below this threshold.
 
     # Automation
+        # English: Automation
         options.automation = Automation
+        # English: <i>These options interfere with ranking and are not applied during daily runs.</i>
         options.automation.warning = <i>These options interfere with ranking and are not applied during daily runs.</i>
+        # English: Auto Chord On Tile Reveal
         options.auto_chord_reveal = Auto Chord On Tile Reveal
+            # English: Automatically chord the number underneath a tile when a tile is revealed.
             options.auto_chord_reveal.tooltip = Automatically chord the number underneath a tile when a tile is revealed.
+        # English: Auto Chord On Flag Placement
         options.auto_chord_flag = Auto Chord On Flag Placement
+            # English: Automatically chord numbers adjacent to a flag when it is placed.
             options.auto_chord_flag.tooltip = Automatically chord numbers adjacent to a flag when it is placed.
+        # Translators: "Isolated" describes a mine that the visible surrounding logic already proves, not merely a mine far from other mines.
+        # English: Auto-Flag Isolated Mines
         options.auto_flag_isolated = Auto-Flag Isolated Mines
-            options.auto_flag_isolated.tooltip = Automatically flag mines all surrounding logic is solved.
+            # English: Automatically flag mines when all surrounding logic is solved.
+            options.auto_flag_isolated.tooltip = Automatically flag mines when all surrounding logic is solved.
 
     # Replay
+        # English: Replay
         options.replay = Replay
+        # English: Record Replays
         options.record_replays = Record Replays
+            # English: Record each game for replay playback and optional saving to the replay library.
             options.record_replays.tooltip = Record each game for replay playback and optional saving to the replay library.
+        # English: Auto Save to Library:
         options.replay_save = Auto Save to Library:
+            # English: Auto Save to Library:\nNever: keep a temporary replay for playback; use Save to Library in the stats window to keep it (export from the Replay Library).\nWins only: keep winning games in the library; losses stay temporary.\nPBs only: keep games that set a time or 3BV/s personal best.\nAll games: keep every completed game.
             options.replay_save.tooltip = Auto Save to Library:\nNever: keep a temporary replay for playback; use Save to Library in the stats window to keep it (export from the Replay Library).\nWins only: keep winning games in the library; losses stay temporary.\nPBs only: keep games that set a time or 3BV/s personal best.\nAll games: keep every completed game.
+            # English: Never save
             options.replay_save.never = Never save
+            # English: Wins only
             options.replay_save.wins = Wins only
+            # English: PBs only
             options.replay_save.pbs = PBs only
+            # English: All games
             options.replay_save.all = All games
+        # English: Show Replay at Game End
         options.replay_on_end = Show Replay at Game End
+            # English: Automatically open the replay player after a game ends, even for temporary replays.
             options.replay_on_end.tooltip = Automatically open the replay player after a game ends, even for temporary replays.
+        # English: Hide Replay Controls When Not In Use
         options.hide_replay_controls = Hide Replay Controls When Not In Use
+            # English: Hide the embedded replay controls outside replay. Leave this unchecked to keep the disabled replay-controls strip visible during normal play.
             options.hide_replay_controls.tooltip = Hide the embedded replay controls outside replay. Leave this unchecked to keep the disabled replay-controls strip visible during normal play.
+        # English: Record Mouse Trace
         options.mouse_trace = Record Mouse Trace
+            # English: Store a compressed cursor path in replays for higher-fidelity playback and review.
             options.mouse_trace.tooltip = Store a compressed cursor path in replays for higher-fidelity playback and review.
+            # English: Trace Distance (px):
             options.trace_px = Trace Distance (px):
+                # English: Minimum pixel movement before a new mouse trace point is recorded.
                 options.trace_px.tooltip = Minimum pixel movement before a new mouse trace point is recorded.
+            # English: Trace Time (ms):
             options.trace_ms = Trace Time (ms):
+                # English: Maximum time between recorded mouse trace points.
                 options.trace_ms.tooltip = Maximum time between recorded mouse trace points.
 
     # Rule Class
+        # Translators: A rule class groups leaderboard/PB eligibility. Classic, NG Classic, Recursive, Recursive+, and Custom are proper profile labels here.
+        # English: Rule Class
         options.rule_class = Rule Class
+        # English: Rule Set:
         options.rule_set = Rule Set:
+            # English: Rule classes have separate PBs and leaderboards.
             options.rule_set.steam = Rule classes have separate PBs and leaderboards.
+            # English: Rule classes have separate PBs.
             options.rule_set.default = Rule classes have separate PBs.
+            # English: Custom
             options.rule_custom = Custom
+            # English: Custom.
             options.rule_custom.tooltip = Custom.
+        # English: Reset to Default/Classic
         options.reset_classic = Reset to Default/Classic
+            # English: Reset class-affecting game settings to the Classic rule profile.
             options.reset_classic.tooltip = Reset class-affecting game settings to the Classic rule profile.
+        # English: Set to NG Classic
         options.ng_classic = Set to NG Classic
+            # English: Set class-affecting game settings to the NG Classic rule profile.
             options.ng_classic.tooltip = Set class-affecting game settings to the NG Classic rule profile.
+        # English: Confirm Automation
         options.automation.confirm_title = Confirm Automation
+        # English: Enabling this automation will disable saving personal best rankings.\nThese settings are also not applied during the Daily run.\n\nDo you want to continue?
         options.automation.confirm = Enabling this automation will disable saving personal best rankings.\nThese settings are also not applied during the Daily run.\n\nDo you want to continue?
+        # English: Recursive chording changes this run's rule class to Recursive or Recursive+.\nOnly efficiency PBs and efficiency leaderboards are recorded for those recursive classes.\n\nDo you want to enable it?
         options.recursive_chord.confirm = Recursive chording changes this run's rule class to Recursive or Recursive+.\nOnly efficiency PBs and efficiency leaderboards are recorded for those recursive classes.\n\nDo you want to enable it?
+        # English: This option is disabled because '{option}' is enabled.
         options.disabled_by = This option is disabled because '{option}' is enabled.
+        # English: Save Failed
         options.save_error.title = Save Failed
+        # English: Unknown save error.
         options.save_error.unknown = Unknown save error.
+        # English: Could not persist {context}.\n\n{detail}
         options.save_error.message = Could not persist {context}.\n\n{detail}
+        # English: settings
         options.save_context.settings = settings
+        # English: stats selection changes
         options.save_context.stats_selection_changes = stats selection changes
+        # English: option changes
         options.save_context.option_changes = option changes
+        # English: tile size setting
         options.save_context.tile_size_setting = tile size setting
+        # English: stats display settings
         options.save_context.stats_display_settings = stats display settings
+        # English: stats display order
         options.save_context.stats_display_order = stats display order
+        # English: stats group changes
         options.save_context.stats_group_changes = stats group changes
+        # English: stats group order
         options.save_context.stats_group_order = stats group order
+        # English: stats window behavior
         options.save_context.stats_window_behavior = stats window behavior
+        # English: stats preset
         options.save_context.stats_preset = stats preset
+        # English: stats group rename
         options.save_context.stats_group_rename = stats group rename
+        # English: Invalid Mode
         options.invalid_mode = Invalid Mode
+        # English: There are no empty tiles in the current game mode.\n'Always Empty' mode cannot be used when there is only one non-mine tile.
         options.first_click.invalid_always_empty = There are no empty tiles in the current game mode.\n'Always Empty' mode cannot be used when there is only one non-mine tile.
+        # English: '{mode}' mode cannot be used when all tiles are mines.\nOnly 'Off' mode is compatible with this setup.
         options.first_click.invalid_all_mines = '{mode}' mode cannot be used when all tiles are mines.\nOnly 'Off' mode is compatible with this setup.
 
     # Restore Defaults
+        # English: Restore Defaults
         options.restore_game = Restore Defaults
+            # English: Reset the Game Settings tab to its default values?
             options.restore_game.confirm = Reset the Game Settings tab to its default values?
 
+# English: Display
 options.display = Display
 
     # Scale
+        # English: Scale
         options.scale = Scale
+        # English: Tile Size (px):
         options.tile_size = Tile Size (px):
+            # English: Set the tile size in pixels. Minimum is 16px. If the value is too large to fit on screen, it will automatically be scaled down to fit. Drag-to-scale will continue to work normally.
             options.tile_size.tooltip = Set the tile size in pixels. Minimum is 16px. If the value is too large to fit on screen, it will automatically be scaled down to fit. Drag-to-scale will continue to work normally.
+        # English: Lock Window Edge Resizing
         options.lock_resize = Lock Window Edge Resizing
+            # English: Block resizing by dragging the window edges or corners. Tile-size hotkeys and the Tile Size control still work.
             options.lock_resize.tooltip = Block resizing by dragging the window edges or corners. Tile-size hotkeys and the Tile Size control still work.
 
     # Display
+        # English: Display
         options.display_group = Display
+        # English: Language:
         options.language = Language:
+            # English: Choose the interface language. Missing translated strings fall back to English.
             options.language.tooltip = Choose the interface language. Missing translated strings fall back to English.
+            # English: Refresh
+            options.language.refresh = Refresh
+                # English: Rescan language catalogs and reload edited translation files.
+                options.language.refresh.tooltip = Rescan language catalogs and reload edited translation files.
+            # English: Open Languages Folder...
+            options.language.open_folder = Open Languages Folder...
+                # English: Open the local folder containing translation instructions and an English example file.
+                options.language.open_folder.tooltip = Open the local folder containing translation instructions and an English example file.
+        # English: Restart Click Area:
         options.restart_area = Restart Click Area:
+            # English: Choose whether clicking the entire inner header or only the smiley restarts the game.
             options.restart_area.tooltip = Choose whether clicking the entire inner header or only the smiley restarts the game.
+            # English: Entire Header
             options.restart_area.header = Entire Header
+            # English: Smiley Only
             options.restart_area.smiley = Smiley Only
+        # English: Surprised Face Animation
         options.surprised_face = Surprised Face Animation
+            # English: Show a surprised face animation when clicking a tile.
             options.surprised_face.tooltip = Show a surprised face animation when clicking a tile.
-        options.flag_all_win = Flag All Bombs On Win
-            options.flag_all_win.tooltip = Automatically flag all bombs when you win.
+        # English: Flag All Mines On Win
+        options.flag_all_win = Flag All Mines On Win
+            # English: Automatically flag all mines when you win.
+            options.flag_all_win.tooltip = Automatically flag all mines when you win.
+        # English: Highlight Flags Unused in Chords
         options.unused_chord_flags = Highlight Flags Unused in Chords
+            # English: At the end of a game, highlight correctly flagged mines that never contributed to a successful chord using the same visual highlight as the forced first-click indicator. This cannot be combined with 'Flag All Bombs On Win'.
             options.unused_chord_flags.tooltip = At the end of a game, highlight correctly flagged mines that never contributed to a successful chord using the same visual highlight as the forced first-click indicator. This cannot be combined with 'Flag All Bombs On Win'.
+        # English: Draw Numbers as Text
         options.text_numbers = Draw Numbers as Text
+            # English: Draw numbers as text instead of using the tileset.
             options.text_numbers.tooltip = Draw numbers as text instead of using the tileset.
+        # English: Show Floating Probabilities
+        options.floating_probabilities = Show Floating Probabilities
+            # English: When the probability overlay is active, show the shared mine probability on covered tiles outside the frontier.
+            options.floating_probabilities.tooltip = When the probability overlay is active, show the shared mine probability on covered tiles outside the frontier.
+        # English: Keep Game Window Always on Top
         options.always_on_top = Keep Game Window Always on Top
+            # English: Keep the main game window above other windows.
             options.always_on_top.tooltip = Keep the main game window above other windows.
+        # English: Disable Custom Text Colors
         options.disable_text_colors = Disable Custom Text Colors
+            # English: Use default text color instead of custom colors in dialogs and statistics. Game board numbers remain colored.
             options.disable_text_colors.tooltip = Use default text color instead of custom colors in dialogs and statistics. Game board numbers remain colored.
+        # English: Hide Outer Border Tiles
         options.hide_border = Hide Outer Border Tiles
+            # English: Hide the decorative outer frame while keeping the header, smiley, and counters. Applies immediately and resizes the window shell around the current tile size.
             options.hide_border.tooltip = Hide the decorative outer frame while keeping the header, smiley, and counters. Applies immediately and resizes the window shell around the current tile size.
 
     # Personal Best Pop-ups
+        # Translators: PB means Personal Best. Keep "PB" where the target Minesweeper community recognizes it; tooltips spell out the meaning.
+        # English: Personal Best Pop-ups
         options.pb_popups = Personal Best Pop-ups
+        # English: Enable PB pop-ups
         options.pb_enable = Enable PB pop-ups
+            # English: Show pop-ups when you beat personal bests for time, 3BV/s, or win streaks.
             options.pb_enable.tooltip = Show pop-ups when you beat personal bests for time, 3BV/s, or win streaks.
+        # English: Win streak PB
         options.pb_streak = Win streak PB
+            # English: Show a pop-up when you first surpass your best win streak on the current difficulty.
             options.pb_streak.tooltip = Show a pop-up when you first surpass your best win streak on the current difficulty.
+        # English: 3BV/s PB
         options.pb_3bvs = 3BV/s PB
+            # English: Show a pop-up when you set a new best 3BV/s on the current difficulty.
             options.pb_3bvs.tooltip = Show a pop-up when you set a new best 3BV/s on the current difficulty.
+        # English: Time PB
         options.pb_time = Time PB
+            # English: Show a pop-up when you set a new best time on the current difficulty.
             options.pb_time.tooltip = Show a pop-up when you set a new best time on the current difficulty.
+        # English: Efficiency PB
         options.pb_efficiency = Efficiency PB
+            # English: Show a pop-up when you set a new best efficiency (IoE = 3BV / total clicks) on the current difficulty.
             options.pb_efficiency.tooltip = Show a pop-up when you set a new best efficiency (IoE = 3BV / total clicks) on the current difficulty.
+        # English: No-Flag PBs
         options.pb_no_flag = No-Flag PBs
+            # Translators: No-Flag/NF is a competitive play style in which the player places zero flags during a win.
+            # English: Show pop-ups when you set a new no-flag personal best (time, 3BV/s, or efficiency) on the current difficulty.\nNo-flag games are wins where zero flags were placed.
             options.pb_no_flag.tooltip = Show pop-ups when you set a new no-flag personal best (time, 3BV/s, or efficiency) on the current difficulty.\nNo-flag games are wins where zero flags were placed.
 
     # Left Counter
+        # English: Left Counter
         options.left_counter = Left Counter
+        # English: Mode:
         options.left_mode = Mode:
+            # English: Choose what the left counter shows.
             options.left_mode.tooltip = Choose what the left counter shows.
+            # English: Mines Remaining
             options.left_mode.mines = Mines Remaining
+            # English: Safe Tiles Remaining
             options.left_mode.safe = Safe Tiles Remaining
+        # English: Turn Off Left Counter
         options.left_off = Turn Off Left Counter
+            # English: Hide the numbers on the left counter (area remains unless hidden).
             options.left_off.tooltip = Hide the numbers on the left counter (area remains unless hidden).
+        # English: Hide Left Counter Area
         options.left_hide = Hide Left Counter Area
+            # English: Hide the left counter area entirely (replaces the black digits background with normal border).
             options.left_hide.tooltip = Hide the left counter area entirely (replaces the black digits background with normal border).
+        # English: Show leading zeros
         options.left_zeros = Show leading zeros
+            # English: Display leading zeros on the left counter (e.g., 007).
             options.left_zeros.tooltip = Display leading zeros on the left counter (e.g., 007).
 
     # Right Counter (Timer)
+        # English: Right Counter (Timer)
         options.right_counter = Right Counter (Timer)
+        # English: Timer Start:
         options.timer_start = Timer Start:
+            # English: Choose whether the timer starts at 0 or 1.
             options.timer_start.tooltip = Choose whether the timer starts at 0 or 1.
+            # English: Start on 0
             options.timer_start.zero = Start on 0
+            # English: Start on 1
             options.timer_start.one = Start on 1
+        # English: Turn Off Timer
         options.timer_off = Turn Off Timer
+            # English: Hide the numbers on the right counter (timer). Area remains unless hidden.
             options.timer_off.tooltip = Hide the numbers on the right counter (timer). Area remains unless hidden.
+        # English: Hide Right Counter Area
         options.right_hide = Hide Right Counter Area
+            # English: Hide the right counter area entirely (replaces the black digits background with normal border).
             options.right_hide.tooltip = Hide the right counter area entirely (replaces the black digits background with normal border).
+        # English: Show leading zeros
         options.right_zeros = Show leading zeros
+            # English: Display leading zeros on the right counter (timer).
             options.right_zeros.tooltip = Display leading zeros on the right counter (timer).
 
     # Menu/Dialog Style
+        # English: Menu/Dialog Style
         options.ui_style = Menu/Dialog Style
+        # English: Style:
         options.style = Style:
+            # English: Choose between full styling or a lighter, faster style.
             options.style.tooltip = Choose between full styling or a lighter, faster style.
+            # English: Fancy (Full Styling)
             options.style.fancy = Fancy (Full Styling)
+            # English: Fast (Lite Styling)
             options.style.fast = Fast (Lite Styling)
 
     # Restore Defaults
+        # English: Restore Defaults
         options.restore_display = Restore Defaults
+            # English: Reset the display settings on this tab to their defaults.
             options.restore_display.tooltip = Reset the display settings on this tab to their defaults.
+            # English: Reset the Display tab to its default values?
             options.restore_display.confirm = Reset the Display tab to its default values?
 
+# English: Stats Display
 options.stats_display = Stats Display
 
     # Stats Window Behavior
+        # English: Stats Window Behavior
         stats.behavior = Stats Window Behavior
+        # English: Auto-open stats window on game start
         stats.auto_open = Auto-open stats window on game start
+        # English: Follow game window when moved
         stats.follow_window = Follow game window when moved
+            # English: When enabled, the stats window will automatically move to maintain its relative position when you move the game window.
             stats.follow_window.tooltip = When enabled, the stats window will automatically move to maintain its relative position when you move the game window.
+        # English: Keep stats window always on top
         stats.always_on_top = Keep stats window always on top
+            # English: Keep the stats window above other windows.
             stats.always_on_top.tooltip = Keep the stats window above other windows.
+        # English: Track guesses and 50/50 outcomes (may affect performance on slower computers)
+        stats.track_probability = Track guesses and 50/50 outcomes (may affect performance on slower computers)
+            # English: Runs exact probability calculations between moves for Guesses Made and all-time 50/50 statistics. Disable this to stop all related calculations and tracking.
+            stats.track_probability.tooltip = Runs exact probability calculations between moves for Guesses Made and all-time 50/50 statistics. Disable this to stop all related calculations and tracking.
 
     # Available Stats
+        # English: Available Stats
         stats.available = Available Stats
+        # English: Deselect All
         stats.deselect_all = Deselect All
+            # English: Uncheck all optional stats on the left and remove them from Enabled Stats.
             stats.deselect_all.tooltip = Uncheck all optional stats on the left and remove them from Enabled Stats.
 
     # Enabled Stats
+        # English: Enabled Stats
         stats.enabled = Enabled Stats
+        # English: Add Group
         stats.add_group = Add Group
+            # English: Create a new stats group under Enabled Stats.
             stats.add_group.tooltip = Create a new stats group under Enabled Stats.
+        # English: (empty group)
         stats.empty_group = (empty group)
 
         # Enabled Stats context menu
+            # English: Add New Group
             stats.group.add = Add New Group
+            # English: Rename Group
             stats.group.rename = Rename Group
+            # English: Delete Group
             stats.group.delete = Delete Group
+            # English: Move Group Up
             stats.group.up = Move Group Up
+            # English: Move Group Down
             stats.group.down = Move Group Down
+            # English: Move to Group
             stats.group.move_to = Move to Group
+            # English: Disable
             stats.group.disable = Disable
+            # English: General
             stats.group.general = General
 
         # Enabled Stats group dialogs
+            # English: New Stats Group
             stats.group.new = New Stats Group
+            # English: Enter group name:
             stats.group.name_prompt = Enter group name:
+            # English: Duplicate Name
             stats.group.duplicate = Duplicate Name
+            # English: A group named '{group_name}' already exists.
             stats.group.duplicate_msg = A group named '{group_name}' already exists.
+            # English: The group '{group_name}' contains {count} stats.\nWhat would you like to do with them?
             stats.group.delete_msg = The group '{group_name}' contains {count} stats.\nWhat would you like to do with them?
+            # English: Move to '{group_name}' group
             stats.group.move_general = Move to '{group_name}' group
+            # English: Disable all stats
             stats.group.disable_all = Disable all stats
+            # English: Cancel
             stats.group.cancel = Cancel
 
     # Stats Presets
+        # English: Stats Presets
         stats.presets = Stats Presets
+        # English: Preset:
         stats.preset = Preset:
+            # English: Select a stats preset.
             stats.preset.tooltip = Select a stats preset.
+        # English: Load
         stats.preset.load = Load
+        # English: Save
         stats.preset.save = Save
+        # English: Delete
         stats.preset.delete = Delete
 
         # Stats Presets dialogs
+            # English: (Select preset)
             stats.preset.select = (Select preset)
+            # English: Save Preset
             stats.preset.save_title = Save Preset
+            # English: Enter preset name:
             stats.preset.name_prompt = Enter preset name:
+            # English: Reserved Name
             stats.preset.reserved = Reserved Name
+            # English: 'Default' is a reserved preset and cannot be overwritten.
             stats.preset.reserved_msg = 'Default' is a reserved preset and cannot be overwritten.
+            # English: Preset Saved
             stats.preset.saved = Preset Saved
+            # English: Preset '{preset_name}' saved successfully!
             stats.preset.saved_msg = Preset '{preset_name}' saved successfully!
+            # English: No Preset Selected
             stats.preset.none_selected = No Preset Selected
+            # English: Please select a preset to load.
             stats.preset.select_load = Please select a preset to load.
+            # English: Preset Not Found
             stats.preset.not_found = Preset Not Found
+            # English: Preset '{preset_name}' was not found.
             stats.preset.not_found_msg = Preset '{preset_name}' was not found.
+            # English: Preset Loaded
             stats.preset.loaded = Preset Loaded
+            # English: Preset '{preset_name}' loaded successfully!
             stats.preset.loaded_msg = Preset '{preset_name}' loaded successfully!
+            # English: Please select a preset to delete.
             stats.preset.select_delete = Please select a preset to delete.
+            # English: Protected Preset
             stats.preset.protected = Protected Preset
+            # English: The built-in 'Default' preset cannot be deleted.
             stats.preset.protected_msg = The built-in 'Default' preset cannot be deleted.
+            # English: Delete Preset
             stats.preset.delete_title = Delete Preset
+            # English: Are you sure you want to delete preset '{preset_name}'?
             stats.preset.delete_msg = Are you sure you want to delete preset '{preset_name}'?
+            # English: Preset Deleted
             stats.preset.deleted = Preset Deleted
+            # English: Preset '{preset_name}' deleted successfully!
             stats.preset.deleted_msg = Preset '{preset_name}' deleted successfully!
+            # English: Default
             stats.preset.default = Default
 
     # Custom
+        # English: Custom
         stats.custom = Custom
+        # English: Custom Stats...
         stats.custom_stats = Custom Stats...
+            # English: Add, edit, or remove custom stat formulas.
             stats.custom_stats.tooltip = Add, edit, or remove custom stat formulas.
+        # English: Custom PBs...
         stats.custom_pbs = Custom PBs...
+            # English: Add, edit, or remove custom personal best records.
             stats.custom_pbs.tooltip = Add, edit, or remove custom personal best records.
+        # English: Conditional Color Formatting...
         stats.color_formatting = Conditional Color Formatting...
+            # English: Set conditional text colors for stat values.
             stats.color_formatting.tooltip = Set conditional text colors for stat values.
 
     # Rename Group dialog
+        # English: Enter new name for '{old_name}':
         stats.group.rename_prompt = Enter new name for '{old_name}':
 
 # Stats
+# Translators: "Run" in this section means one played attempt.
+# English: Game Statistics
 stats.game = Game Statistics
+# English: Rule Class: {label}
 stats.rule_class = Rule Class: {label}
+# English: Statistics
 stats.title = Statistics
 
     # Status
+        # English: All-time stats and PBs are not being recorded.
         stats.paused = All-time stats and PBs are not being recorded.
+        # English: Replay saved to library.
         stats.replay_saved_library = Replay saved to library.
+        # English: Replay saved.
         stats.replay_saved = Replay saved.
+        # English: This run is disqualified; all-time stats and PBs are not being recorded.
         stats.disqualified = This run is disqualified; all-time stats and PBs are not being recorded.
+        # English: Seeded run: PBs and win streaks are not recorded.
         stats.seeded = Seeded run: PBs and win streaks are not recorded.
+        # English: Assisted run: PBs and win streaks are not recorded.
         stats.assisted = Assisted run: PBs and win streaks are not recorded.
+        # English: Recursive chording: only Recursive efficiency PBs and leaderboards are recorded.
         stats.recursive = Recursive chording: only Recursive efficiency PBs and leaderboards are recorded.
+        # English: Recursive chording: only Recursive+ efficiency PBs and leaderboards are recorded.
         stats.recursive_plus = Recursive chording: only Recursive+ efficiency PBs and leaderboards are recorded.
+        # English: Other rule class: PBs and leaderboards are not recorded.
         stats.other_rule = Other rule class: PBs and leaderboards are not recorded.
 
     # Controls
+        # English: More Options
         stats.more_options = More Options
+            # English: Open additional stats actions.
             stats.more_options.tooltip = Open additional stats actions.
+        # English: Customize Stats
         stats.customize = Customize Stats
 
     # Replay
+        # English: Replay
         stats.replay = Replay
+        # English: Practice branch replays cannot be saved to the library.
         stats.replay_protected = Practice branch replays cannot be saved to the library.
+        # English: Replay data is not available yet.
         stats.replay_unavailable = Replay data is not available yet.
+        # English: Save Replay
         stats.save_replay = Save Replay
+        # English: No loaded replay can be saved.
         stats.no_replay = No loaded replay can be saved.
+        # English: Failed to save replay: {error}
         stats.save_replay_failed = Failed to save replay: {error}
+        # English: This replay is already saved in the library.
         stats.replay_already_saved = This replay is already saved in the library.
+        # English: Practice branch replays cannot be saved.
         stats.replay_protected_short = Practice branch replays cannot be saved.
 
     # More Options
+        # English: Copy Stats to Clipboard
         stats.copy = Copy Stats to Clipboard
+        # English: Copy Stats as Code Block
         stats.copy_code = Copy Stats as Code Block
+        # English: Always on Top
         stats.always_on_top_action = Always on Top
+        # English: Copy From Preset
         stats.copy_from_preset = Copy From Preset
+        # English: Default
         stats.default = Default
+        # English: Quick-Select Presets
         stats.quick_presets = Quick-Select Presets
+        # English: Send to LlamaSweeper...
         stats.send_llama = Send to LlamaSweeper...
+        # English: ZiNi Explorer
         stats.zini_explorer = ZiNi Explorer
+        # English: Board Editor
         stats.board_editor = Board Editor
+        # English: (No stats to copy for preset '{preset_name}')
         stats.no_preset_copy = (No stats to copy for preset '{preset_name}')
+        # English: (No stats to copy)
         stats.no_copy = (No stats to copy)
+        # English: Replay link copied to clipboard.
         stats.replay_link_copied = Replay link copied to clipboard.
 
     # Stat Labels
+        # English: Play Streak (Daily)
         stat.daily_play_streak = Play Streak (Daily)
+        # English: Win Streak (Daily)
         stat.daily_win_streak = Win Streak (Daily)
+        # Translators: R Time is the precise board-timer result. Est R Time estimates the final time for a lost run from its solving pace.
+        # English: R Time
         stat.time = R Time
+        # English: Est R Time
         stat.projected_time = Est R Time
+        # Translators: L/R/D/T values are reveal/flag/chord/total clicks. C/Crd/T values are other wasted clicks/failed chords/total wasted clicks.
+        # English: Clicks (L/R/D/T)
         stat.clicks = Clicks (L/R/D/T)
+        # English: Wasted Clicks (C/Crd/T)
         stat.wasted_clicks = Wasted Clicks (C/Crd/T)
+        # English: Flags
         stat.flags = Flags
+        # English: Chords
         stat.chords = Chords
+        # English: Failed Chords
         stat.failed_chords = Failed Chords
+        # English: Effective Clicks
         stat.effective_clicks = Effective Clicks
+        # English: Misflags
         stat.misflags = Misflags
+        # Translators: 3BV is a standard proper metric name: the minimum reveal-click count needed to solve a board without flags or chords. Do not expand or translate the acronym in labels.
+        # English: 3BV
         stat.threebv = 3BV
+        # English: 3BV/s
         stat.threebv_s = 3BV/s
+        # English: Efficiency
         stat.efficiency = Efficiency
+        # English: IOE
         stat.ioe = IOE
+        # English: IOS
         stat.ios = IOS
+        # English: RQP
         stat.rqp = RQP
+        # English: Correctness
         stat.correctness = Correctness
+        # English: Throughput
         stat.throughput = Throughput
+        # English: CeS
         stat.ces = CeS
+        # English: IoME
         stat.iome = IoME
+        # English: Cl
         stat.cl = Cl
+        # English: Ce
         stat.ce = Ce
+        # English: QG
         stat.qg = QG
+        # English: STNB
         stat.stnb = STNB
+        # English: MOV
         stat.mov = MOV
+        # English: OBV
         stat.obv = OBV
+        # English: SAO
         stat.sao = SAO
+        # Translators: An opening is a connected zero-tile region revealed as one cascade. An island is a separated group of numbered tiles not touching any opening.
+        # English: Ops
         stat.openings = Ops
+        # English: Isls
         stat.islands = Isls
+        # English: Path
         stat.path = Path
+        # Translators: The Zini family and its derived abbreviations are established metric names. Do not translate the names; preserve each label's spelling and punctuation.
+        # English: Zini
         stat.zini = Zini
+        # English: H.Zini
         stat.hzini = H.Zini
+        # English: 8-Way Zini
         stat.eight_way_gzini = 8-Way Zini
+        # English: ZNE
         stat.zne = ZNE
+        # English: ZNT
         stat.znt = ZNT
+        # English: HZNE
         stat.hzne = HZNE
+        # English: HZNT
         stat.hznt = HZNT
+        # English: 8-Way ZNE
         stat.eight_way_gzne = 8-Way ZNE
+        # English: 8-Way ZNT
         stat.eight_way_gznt = 8-Way ZNT
+        # English: 100C.Zini
         stat.chain100_zini = 100C.Zini
+        # English: 100C.ZNE
         stat.chain100_zne = 100C.ZNE
+        # English: 100C.ZNT
         stat.chain100_znt = 100C.ZNT
+        # English: Current Win Streak
         stat.current_streak = Current Win Streak
+        # English: Mastery
         stat.mastery = Mastery
+        # English: Avg Time
         stat.avg_time = Avg Time
+        # English: Avg 3BV/s
         stat.avg_3bvs = Avg 3BV/s
+        # English: PB Time
         stat.pb_time = PB Time
+        # English: PB 3BV/s
         stat.pb_3bvs = PB 3BV/s
+        # English: PB Efficiency
         stat.pb_ioe = PB Efficiency
+        # English: NF PB Time
         stat.nf_pb_time = NF PB Time
+        # English: NF PB 3BV/s
         stat.nf_pb_3bvs = NF PB 3BV/s
+        # English: NF PB Efficiency
         stat.nf_pb_ioe = NF PB Efficiency
+        # English: Seed
         stat.seed_code = Seed
 
     # Stat Tooltips
+        # English: How long a run has taken in seconds.
         stat.time.tooltip = How long a run has taken in seconds.
+        # English: Estimated final time if you keep solving at the same 3BV/s rate.
         stat.projected_time.tooltip = Estimated final time if you keep solving at the same 3BV/s rate.
+        # English: Breakdown of reveal clicks, flag clicks, chord clicks, and total clicks.
         stat.clicks.tooltip = Breakdown of reveal clicks, flag clicks, chord clicks, and total clicks.
+        # English: Clicks that did not reveal, flag, or otherwise advance the solve.
         stat.wasted_clicks.tooltip = Clicks that did not reveal, flag, or otherwise advance the solve.
+        # English: How many flags you placed during the run.
         stat.flags.tooltip = How many flags you placed during the run.
+        # English: Successful chording actions that revealed nearby tiles.
         stat.chords.tooltip = Successful chording actions that revealed nearby tiles.
+        # English: Failed chord attempts.
         stat.failed_chords.tooltip = Failed chord attempts.
+        # English: Clicks that changed the board state.
         stat.effective_clicks.tooltip = Clicks that changed the board state.
+        # English: Flags you removed after placing them.
         stat.misflags.tooltip = Flags you removed after placing them.
-        stat.threebv.tooltip = 3BV (Bechtel's Board Benchmark Value) is the minimum number of clicks required to solve the board.
-        stat.threebv_s.tooltip = 3BV/s is Bechtel board value solved per second. Higher is better.
-        stat.efficiency.tooltip = How close your total clicks were to the board 3BV minimum. Higher is better.
+        # English: 3BV is the minimum number of reveal clicks required to solve the board without flagging or chording.
+        stat.threebv.tooltip = 3BV is the minimum number of reveal clicks required to solve the board without flagging or chording.
+        # English: 3BV/s measures solving speed: 3BV solved per second. Higher is better.
+        stat.threebv_s.tooltip = 3BV/s measures solving speed: 3BV solved per second. Higher is better.
+        # English: 3BV gained per click. It is possible to exceed 100% with chording. Higher is better.
+        stat.efficiency.tooltip = 3BV gained per click. It is possible to exceed 100% with chording. Higher is better.
+        # English: IOE (Index of Efficiency) is efficiency shown as a decimal ratio. Higher is better.
         stat.ioe.tooltip = IOE (Index of Efficiency) is efficiency shown as a decimal ratio. Higher is better.
-        stat.ios.tooltip = IOS (Index of Speed) compares board value against time on a log scale. Higher is better.
-        stat.rqp.tooltip = RQP (Rapport Qualite Prix) is a time-based quality score. Lower is better.
+        # English: IOS (Index of Speed) compares 3BV against time on a log scale. Higher is better.
+        stat.ios.tooltip = IOS (Index of Speed) compares 3BV against time on a log scale. Higher is better.
+        # English: RQP (Rapport Qualite Prix) is a balanced measure of speed using both time and 3BV. Lower is better.
+        stat.rqp.tooltip = RQP (Rapport Qualite Prix) is a balanced measure of speed using both time and 3BV. Lower is better.
+        # English: Fraction of your clicks that effectively changed the board. Higher is better.
         stat.correctness.tooltip = Fraction of your clicks that effectively changed the board. Higher is better.
-        stat.throughput.tooltip = Board value gained per effective click. Higher is better.
+        # English: 3BV gained per effective click. Higher is better.
+        stat.throughput.tooltip = 3BV gained per effective click. Higher is better.
+        # English: CeS (effective clicks per second) is board-changing clicks per second. Higher is better.
         stat.ces.tooltip = CeS (effective clicks per second) is board-changing clicks per second. Higher is better.
-        stat.iome.tooltip = IoME (Index of Moving Efficiency) is board value solved per mouse pixel. Higher is better.
-        stat.cl.tooltip = Cl (click rate) the amount of total clicks you made per second.
-        stat.ce.tooltip = Ce (effective clicks) the amount of total clicks you made per second.
+        # English: IoME (Index of Moving Efficiency) is mouse path divided by 3BV. Lower is better.
+        stat.iome.tooltip = IoME (Index of Moving Efficiency) is mouse path divided by 3BV. Lower is better.
+        # English: Cl (click rate) is the rate of total clicks per second.
+        stat.cl.tooltip = Cl (click rate) is the rate of total clicks per second.
+        # English: Ce is the number of effective, board-changing clicks. CeS is the per-second rate.
+        stat.ce.tooltip = Ce is the number of effective, board-changing clicks. CeS is the per-second rate.
+        # English: Clusters of empty zero-cells that expand from one reveal.
         stat.openings.tooltip = Clusters of empty zero-cells that expand from one reveal.
+        # English: Separated groups of number cells that do not touch an opening.
         stat.islands.tooltip = Separated groups of number cells that do not touch an opening.
+        # English: Total mouse distance traveled during the run by pixel.
         stat.path.tooltip = Total mouse distance traveled during the run by pixel.
+        # English: MOV (movement speed) is mouse travel speed during the run.
         stat.mov.tooltip = MOV (movement speed) is mouse travel speed during the run.
-        stat.qg.tooltip = QG (Quality Grade) is a speed quality score using time and board value. Lower is better.
+        # English: QG (Quality Grade) is a balanced measure of speed using time and 3BV. Lower is better.
+        stat.qg.tooltip = QG (Quality Grade) is a balanced measure of speed using time and 3BV. Lower is better.
+        # English: STNB (Shiti niu bi) is a balanced speed rating for standard boards. Higher is better.
         stat.stnb.tooltip = STNB (Shiti niu bi) is a balanced speed rating for standard boards. Higher is better.
+        # English: OBV (Optimized Board Value) estimates difficulty from layout, openings, and 3BV.
         stat.obv.tooltip = OBV (Optimized Board Value) estimates difficulty from layout, openings, and 3BV.
+        # English: SAO (solving ability) combines movement speed with effective-click speed. Higher is better.
         stat.sao.tooltip = SAO (solving ability) combines movement speed with effective-click speed. Higher is better.
-        stat.zini.tooltip = Zini is the Greedy Zini flag-and-chord click estimate for the board.
-        stat.hzini.tooltip = H.Zini (Human Zini) opens all zero areas first, then estimates Zini clicks.
+        # English: Greedy Zini estimates the clicks needed to solve the board with flagging and chording.
+        stat.zini.tooltip = Greedy Zini estimates the clicks needed to solve the board with flagging and chording.
+        # English: H.Zini (Human Zini) opens all zero areas first, then chords from revealed cells.
+        stat.hzini.tooltip = H.Zini (Human Zini) opens all zero areas first, then chords from revealed cells.
+        # English: 8-Way Zini is the best Greedy Zini value across all eight tie-break directions.
         stat.eight_way_gzini.tooltip = 8-Way Zini is the best Greedy Zini value across all eight tie-break directions.
-        stat.zne.tooltip = ZNE (Zini Efficiency) compares Zini with your total click count. Higher is better.
-        stat.znt.tooltip = ZNT (Zini Throughput) compares Zini with your effective click count. Higher is better.
-        stat.hzne.tooltip = HZNE (Human ZiNi Efficiency) compares H.ZiNi with your total clicks. Higher is better.
-        stat.hznt.tooltip = HZNT (Human ZiNi Throughput) compares H.ZiNi with your effective clicks. Higher is better.
-        stat.eight_way_gzne.tooltip = 8-Way ZNE compares 8-Way Greedy Zini with your total click count. Higher is better.
-        stat.eight_way_gznt.tooltip = 8-Way ZNT compares 8-Way Greedy Zini with your effective click count. Higher is better.
-        stat.chain100_zini.tooltip = 100C.Zini is LlamaSweeper 100Chain Zini using 100 seeded chain-priority runs.
-        stat.chain100_zne.tooltip = 100C.ZNE compares 100Chain Zini with your total click count. Higher is better.
-        stat.chain100_znt.tooltip = 100C.ZNT compares 100Chain Zini with your effective click count. Higher is better.
+        # English: ZNE (Zini Efficiency) is Zini divided by total click count. Higher is better.
+        stat.zne.tooltip = ZNE (Zini Efficiency) is Zini divided by total click count. Higher is better.
+        # English: ZNT (Zini Throughput) is Zini divided by effective click count. Higher is better.
+        stat.znt.tooltip = ZNT (Zini Throughput) is Zini divided by effective click count. Higher is better.
+        # English: HZNE (Human ZiNi Efficiency) is H.ZiNi divided by total clicks. Higher is better.
+        stat.hzne.tooltip = HZNE (Human ZiNi Efficiency) is H.ZiNi divided by total clicks. Higher is better.
+        # English: HZNT (Human ZiNi Throughput) is H.ZiNi divided by effective clicks. Higher is better.
+        stat.hznt.tooltip = HZNT (Human ZiNi Throughput) is H.ZiNi divided by effective clicks. Higher is better.
+        # English: 8-Way ZNE is 8-Way Greedy Zini divided by total click count. Higher is better.
+        stat.eight_way_gzne.tooltip = 8-Way ZNE is 8-Way Greedy Zini divided by total click count. Higher is better.
+        # English: 8-Way ZNT is 8-Way Greedy Zini divided by effective click count. Higher is better.
+        stat.eight_way_gznt.tooltip = 8-Way ZNT is 8-Way Greedy Zini divided by effective click count. Higher is better.
+        # English: 100C.Zini is a stronger estimate produced by LlamaSweeper's 100Chain algorithm across 100 seeded chain-priority runs.
+        stat.chain100_zini.tooltip = 100C.Zini is a stronger estimate produced by LlamaSweeper's 100Chain algorithm across 100 seeded chain-priority runs.
+        # English: 100C.ZNE is 100Chain Zini divided by total click count. Higher is better.
+        stat.chain100_zne.tooltip = 100C.ZNE is 100Chain Zini divided by total click count. Higher is better.
+        # English: 100C.ZNT is 100Chain Zini divided by effective click count. Higher is better.
+        stat.chain100_znt.tooltip = 100C.ZNT is 100Chain Zini divided by effective click count. Higher is better.
+        # English: Wins in a row on a given difficulty.
         stat.current_streak.tooltip = Wins in a row on a given difficulty.
+        # English: Wins in your last 100 streak-eligible games.
         stat.mastery.tooltip = Wins in your last 100 streak-eligible games.
+        # English: Average clear time across the last 100 streak-eligible wins.
         stat.avg_time.tooltip = Average clear time across the last 100 streak-eligible wins.
+        # English: Average 3BV per second across the last 100 streak-eligible wins. Higher is better.
         stat.avg_3bvs.tooltip = Average 3BV per second across the last 100 streak-eligible wins. Higher is better.
+        # English: Your fastest eligible clear time.
         stat.pb_time.tooltip = Your fastest eligible clear time.
+        # English: Your fastest eligible 3BV-per-second pace.
         stat.pb_3bvs.tooltip = Your fastest eligible 3BV-per-second pace.
+        # English: Your best eligible efficiency for this rule class.
         stat.pb_ioe.tooltip = Your best eligible efficiency for this rule class.
+        # English: Your fastest eligible win without placing flags.
         stat.nf_pb_time.tooltip = Your fastest eligible win without placing flags.
+        # English: Your best eligible 3BV/s win without placing flags.
         stat.nf_pb_3bvs.tooltip = Your best eligible 3BV/s win without placing flags.
+        # English: Your best eligible efficiency without placing flags.
         stat.nf_pb_ioe.tooltip = Your best eligible efficiency without placing flags.
+        # English: Code that you can use to regenerate the board.
         stat.seed_code.tooltip = Code that you can use to regenerate the board.
 
     # Stat Categories
+        # English: General
         stat.category.general = General
+        # English: Click Stats
         stat.category.clicks = Click Stats
+        # English: Performance
         stat.category.performance = Performance
+        # English: Misc.
         stat.category.misc = Misc.
+        # English: Board Analysis
         stat.category.board = Board Analysis
+        # English: Advanced Metrics
         stat.category.advanced = Advanced Metrics
+        # English: Custom
         stat.category.custom = Custom
 
 # Inputs and Hotkeys
     # Interface
+        # English: Double-click a hotkey cell to change it. Leave empty to disable. Use Capture Mouse/Wheel to bind mouse buttons or scroll. Reveal and chord may share the same binding. Chord also supports MouseLeft+MouseRight.
         hotkey.instructions = Double-click a hotkey cell to change it. Leave empty to disable. Use Capture Mouse/Wheel to bind mouse buttons or scroll. Reveal and chord may share the same binding. Chord also supports MouseLeft+MouseRight.
+        # English: Reset to Defaults
         hotkey.reset_defaults = Reset to Defaults
+        # English: Add 3rd Option
         hotkey.add_third = Add 3rd Option
+        # English: Enable a third hotkey option for each action
         hotkey.add_third.tooltip = Enable a third hotkey option for each action
+        # English: Inputs
         hotkey.category.inputs = Inputs
+        # English: Replay
         hotkey.category.replay = Replay
+        # English: Hotkeys
         hotkey.category.hotkeys = Hotkeys
+        # English: Other
         hotkey.category.other = Other
+        # English: Action
         hotkey.column.action = Action
+        # English: Primary
         hotkey.column.primary = Primary
+        # English: Alt
         hotkey.column.alt = Alt
+        # English: Third
         hotkey.column.third = Third
+        # English: Description
         hotkey.column.description = Description
+        # English: Edit {key_type} Hotkey for {action}
         hotkey.edit_title = Edit {key_type} Hotkey for {action}
+        # English: Invalid Hotkey
         hotkey.invalid = Invalid Hotkey
+        # English: This hotkey is already assigned to another key type for this action.
         hotkey.duplicate_same_action = This hotkey is already assigned to another key type for this action.
+        # English: Invalid Hotkey Sequence
         hotkey.invalid_sequence = Invalid Hotkey Sequence
+        # English: You entered a sequence of keys (e.g. '1, 2').\n\nTo set a hotkey that uses multiple keys, hold all desired keys (such as Ctrl, Shift, Alt, and a letter/number) at the same time when setting it.\n\nFor example, to set Ctrl+2, hold the Ctrl key and the 2 key together, then release.
         hotkey.invalid_sequence.message = You entered a sequence of keys (e.g. '1, 2').\n\nTo set a hotkey that uses multiple keys, hold all desired keys (such as Ctrl, Shift, Alt, and a letter/number) at the same time when setting it.\n\nFor example, to set Ctrl+2, hold the Ctrl key and the 2 key together, then release.
+        # English: Hotkey Conflict
         hotkey.conflict = Hotkey Conflict
+        # English: The hotkey '{hotkey}' is already assigned to:\n{action} ({key_type})\n\nPlease choose a different hotkey.
         hotkey.conflict.message = The hotkey '{hotkey}' is already assigned to:\n{action} ({key_type})\n\nPlease choose a different hotkey.
+        # English: Reset Hotkeys
         hotkey.reset_title = Reset Hotkeys
+        # English: Are you sure you want to reset all hotkeys to their default values?
         hotkey.reset_confirm = Are you sure you want to reset all hotkeys to their default values?
+        # English: Press a key combo, or use Capture Mouse/Wheel for mouse buttons and scroll:
         hotkey.edit_instructions = Press a key combo, or use Capture Mouse/Wheel for mouse buttons and scroll:
+        # English: Press a key combo, use Capture Mouse/Wheel, or enable classic L+R chord (hold right and click left).
         hotkey.edit_chord_instructions = Press a key combo, use Capture Mouse/Wheel, or enable classic L+R chord (hold right and click left).
+        # English: Mouse: None
         hotkey.mouse_none = Mouse: None
+        # English: Mouse: {value}
         hotkey.mouse_value = Mouse: {value}
+        # English: Mouse: waiting...
         hotkey.mouse_waiting = Mouse: waiting...
+        # English: Mouse: waiting... (or check Classic L+R)
         hotkey.mouse_waiting_chord = Mouse: waiting... (or check Classic L+R)
+        # English: Capture Mouse/Wheel
         hotkey.capture_mouse = Capture Mouse/Wheel
+        # English: Classic L+R chord (hold right, click left)
         hotkey.classic_lr = Classic L+R chord (hold right, click left)
+        # English: Stores chord on MouseLeft, but only triggers when MouseRight is held.
         hotkey.classic_lr.tooltip = Stores chord on MouseLeft, but only triggers when MouseRight is held.
-        hotkey.clear = Clear
+        # English: Reveal
+        hotkey.clear = Reveal
 
     # Hotkey Actions
+        # English: Beginner
         hotkey.beginner = Beginner
+        # English: Switch to Beginner difficulty
         hotkey.beginner.description = Switch to Beginner difficulty
+        # English: Intermediate
         hotkey.intermediate = Intermediate
+        # English: Switch to Intermediate difficulty
         hotkey.intermediate.description = Switch to Intermediate difficulty
+        # English: Expert
         hotkey.expert = Expert
+        # English: Switch to Expert difficulty
         hotkey.expert.description = Switch to Expert difficulty
+        # English: Restart
         hotkey.restart = Restart
+        # English: Restart current game
         hotkey.restart.description = Restart current game
+        # English: Main Hub
         hotkey.main_hub = Main Hub
+        # English: Open Main Hub
         hotkey.main_hub.description = Open Main Hub
+        # English: Options
         hotkey.options = Options
+        # English: Open settings in Main Hub
         hotkey.options.description = Open settings in Main Hub
+        # English: Inputs and Hotkeys
         hotkey.hotkeys = Inputs and Hotkeys
+        # English: Open inputs and hotkeys in Main Hub
         hotkey.hotkeys.description = Open inputs and hotkeys in Main Hub
-        hotkey.clear.description = Reveal a tile (clear)
+        # English: Reveal a tile
+        hotkey.clear.description = Reveal a tile
+        # English: Flag
         hotkey.flag = Flag
+        # English: Toggle a flag
         hotkey.flag.description = Toggle a flag
+        # English: Chord
         hotkey.chord = Chord
+        # Translators: "Chord" has the same Minesweeper-specific meaning described in Game Settings above.
+        # English: Chord (reveal around a number)
         hotkey.chord.description = Chord (reveal around a number)
+        # English: Stats
         hotkey.stats = Stats
+        # English: Open statistics window
         hotkey.stats.description = Open statistics window
+        # English: Copy Seed
         hotkey.copy_seed = Copy Seed
+        # English: Copy seed to clipboard
         hotkey.copy_seed.description = Copy seed to clipboard
+        # English: Load Seed
         hotkey.load_seed = Load Seed
+        # English: Load seed from clipboard
         hotkey.load_seed.description = Load seed from clipboard
+        # English: Replay Seed
         hotkey.replay_seed = Replay Seed
+        # English: Replay current seed
         hotkey.replay_seed.description = Replay current seed
+        # English: Play Last Replay
         hotkey.play_last_replay = Play Last Replay
+        # English: Play last replay
         hotkey.play_last_replay.description = Play last replay
+        # English: Replay Step Back
         hotkey.replay_step_back = Replay Step Back
+        # English: Replay step back
         hotkey.replay_step_back.description = Replay step back
+        # English: Replay Step Forward
         hotkey.replay_step_forward = Replay Step Forward
+        # English: Replay step forward
         hotkey.replay_step_forward.description = Replay step forward
+        # English: Replay to Start
         hotkey.replay_to_start = Replay to Start
+        # English: Replay go to beginning
         hotkey.replay_to_start.description = Replay go to beginning
+        # English: Replay to End
         hotkey.replay_to_end = Replay to End
+        # English: Replay go to end
         hotkey.replay_to_end.description = Replay go to end
+        # English: Replay Play/Pause
         hotkey.replay_play_pause = Replay Play/Pause
+        # English: Replay play/pause
         hotkey.replay_play_pause.description = Replay play/pause
+        # English: Copy Board Image
         hotkey.copy_board_image = Copy Board Image
+        # English: Copy board as image to clipboard
         hotkey.copy_board_image.description = Copy board as image to clipboard
+        # English: All-time Stats
         hotkey.all_time_stats = All-time Stats
+        # English: Open All-time Statistics
         hotkey.all_time_stats.description = Open All-time Statistics
+        # English: Probability Overlay
         hotkey.probability_overlay = Probability Overlay
+        # English: Toggle probability overlay
         hotkey.probability_overlay.description = Toggle probability overlay
+        # English: Zoom In
         hotkey.zoom_in = Zoom In
+        # English: Zoom in (increase tile size)
         hotkey.zoom_in.description = Zoom in (increase tile size)
+        # English: Zoom Out
         hotkey.zoom_out = Zoom Out
+        # English: Zoom out (decrease tile size)
         hotkey.zoom_out.description = Zoom out (decrease tile size)
+        # English: Cluster Highlight
         hotkey.cluster_highlight = Cluster Highlight
+        # English: Highlight hovered frontier cluster
         hotkey.cluster_highlight.description = Highlight hovered frontier cluster
+        # English: Draw Mode Hold
         hotkey.draw_mode_hold = Draw Mode Hold
+        # English: Hold to draw highlights on board
         hotkey.draw_mode_hold.description = Hold to draw highlights on board
+        # English: Draw Mode Toggle
         hotkey.draw_mode_toggle = Draw Mode Toggle
+        # English: Toggle draw mode
         hotkey.draw_mode_toggle.description = Toggle draw mode
 
 # Game Modes
@@ -622,200 +1219,383 @@ stats.title = Statistics
 
 # Progression
     # Main Hub
+        # English: Main Hub
         hub.main = Main Hub
+        # English: Loading...
         hub.loading = Loading...
+        # English: TODAY
         hub.today = TODAY
+        # English: Balance
         hub.balance = Balance
+        # English: Coins
         hub.coins = Coins
+        # Translators: {count} is a number. This localization system currently has no automatic plural-form selection.
+        # English: {count} Coins
         hub.coins_value = {count} Coins
+        # English: XP
         hub.xp = XP
+        # English: Level {level}
         hub.level = Level {level}
+        # English: Level
         hub.level_label = Level
+        # English: {xp} XP left to Level {level}
         hub.xp_left = {xp} XP left to Level {level}
+        # English: {current} / {target} XP
         hub.xp_fraction = {current} / {target} XP
+        # English: \n\nLevel up: {old} -> {new}
         hub.level_up_suffix = \n\nLevel up: {old} -> {new}
+        # English: Refreshes in: --
         hub.refreshes_placeholder = Refreshes in: --
+        # English: Refreshes in {minutes}m
         hub.refreshes_minutes = Refreshes in {minutes}m
+        # English: Refreshes in {hours}h {minutes}m
         hub.refreshes_hours_minutes = Refreshes in {hours}h {minutes}m
+        # English: All-Time Snapshot
         hub.all_time_snapshot = All-Time Snapshot
+        # English: Daily Runs
         hub.daily_runs = Daily Runs
+        # English: Failed
         hub.status.failed = Failed
 
         # Navigation
+            # English: Home
             hub.nav.home = Home
+            # English: All-Time Stats
             hub.nav.all_time_stats = All-Time Stats
+            # English: Replays
             hub.nav.replays = Replays
+            # English: Appearance
             hub.nav.appearance = Appearance
+            # English: Settings
             hub.nav.settings = Settings
+            # English: Leaderboards
             hub.nav.leaderboards = Leaderboards
+            # English: Progression
             hub.nav.progression = Progression
 
         # Actions
+            # English: Delete
             hub.action.delete = Delete
+            # English: Dismiss
             hub.action.dismiss = Dismiss
+            # English: Play
             hub.action.play = Play
+            # English: Refresh
             hub.action.refresh = Refresh
+            # English: See Replay
             hub.action.see_replay = See Replay
 
         # Discord
+            # English: Join the Discord
             hub.discord.title = Join the Discord
+            # English: Community Server
             hub.discord.subtitle = Community Server
+            # English: Share feedback, report bugs, follow updates, and chat with other players.
             hub.discord.body = Share feedback, report bugs, follow updates, and chat with other players.
+            # English: Open Discord
             hub.discord.open = Open Discord
 
         # Daily Runs
+            # English: Play today to start your streak.
             hub.daily.play_today = Play today to start your streak.
+            # English: {count} streak
             hub.daily.streak = {count} streak
+            # English: - streak
             hub.daily.streak_unknown = - streak
+            # English: Available
             hub.daily.available = Available
+            # English: Unavailable
             hub.daily.unavailable = Unavailable
+            # English: Daily data unavailable.
             hub.daily.unavailable_status = Daily data unavailable.
+            # English: Done
             hub.daily.done = Done
+            # English: Recorded for today.
             hub.daily.recorded = Recorded for today.
+            # English: Resume your active run.
             hub.daily.resume = Resume your active run.
+            # English: Keep your daily streak moving.
             hub.daily.keep_streak = Keep your daily streak moving.
 
+            # English: XP/Coins
             hub.reward.xp_coins = XP/Coins
 
         # Leaderboards
+            # English: Steam Leaderboards
             hub.leaderboards = Steam Leaderboards
+            # English: Player
             hub.leaderboards.player = Player
+            # English: Score
             hub.leaderboards.score = Score
+            # English: Time
             hub.leaderboards.metric.time = Time
+            # Translators: These are rule-profile names, not appearance themes. NG means No-Guess.
+            # English: Classic
             hub.leaderboards.profile.classic = Classic
+            # English: NG Classic
             hub.leaderboards.profile.ng_classic = NG Classic
+            # English: Custom
             hub.leaderboards.profile.custom = Custom
+            # English: Recursive
             hub.leaderboards.profile.recursive = Recursive
+            # English: Recursive+
             hub.leaderboards.profile.recursive_plus = Recursive+
+            # English: Worse
+            hub.leaderboards.profile.worse = Worse
+            # English: Global
             hub.leaderboards.scope.global = Global
+            # English: Around Me
             hub.leaderboards.scope.around_me = Around Me
+            # English: Friends
             hub.leaderboards.scope.friends = Friends
+            # English: View:
             leaderboards.view = View:
+            # English: Select a category to view leaderboards.
             hub.leaderboards.select_category = Select a category to view leaderboards.
+            # English: Prev {count}
             hub.leaderboards.prev = Prev {count}
+            # English: Next {count}
             hub.leaderboards.next = Next {count}
+            # English: XP Level
             hub.leaderboards.xp_level = XP Level
+            # English: Steam integration unavailable: {detail}
             hub.leaderboards.steam_unavailable_detail = Steam integration unavailable: {detail}
+            # English: Steam is not initialized. {detail}
             hub.leaderboards.steam_not_initialized_detail = Steam is not initialized. {detail}
+            # English: Steam is not initialized. Launch the game through Steam or with steam_appid.txt.
             hub.leaderboards.steam_not_initialized = Steam is not initialized. Launch the game through Steam or with steam_appid.txt.
+            # English: Steam unavailable
             hub.leaderboards.steam_unavailable = Steam unavailable
+            # English: Failed to load leaderboards.
             hub.leaderboards.load_failed = Failed to load leaderboards.
+            # English: Loaded with {count} error(s).
             hub.leaderboards.loaded_with_errors = Loaded with {count} error(s).
+            # English: Showing friend entries
             hub.leaderboards.showing_friends = Showing friend entries
+            # English: Showing entries around your rank
             hub.leaderboards.showing_around_rank = Showing entries around your rank
-            hub.leaderboards.showing_range = Showing {start}â€“{end} of {total}
+            # English: Showing {start}-{end} of {total}
+            hub.leaderboards.showing_range = Showing {start}-{end} of {total}
+            # English: Unknown
             hub.leaderboards.unknown_player = Unknown
+            # English: Your rank: -
             hub.leaderboards.rank_empty = Your rank: -
+            # English: Your rank: unavailable
             hub.leaderboards.rank_unavailable = Your rank: unavailable
+            # English: Your rank: #{rank} of {total} (Top {percent}%)
             hub.leaderboards.rank_of_total = Your rank: #{rank} of {total} (Top {percent}%)
+            # English: Your rank: unranked of {total}
             hub.leaderboards.rank_unranked_total = Your rank: unranked of {total}
+            # English: Your rank: #{rank}
             hub.leaderboards.rank_only = Your rank: #{rank}
 
         # Replay
+            # English: Failed to load replay library: {detail}
             hub.replay.load_failed = Failed to load replay library: {detail}
 
         # Settings
+            # English: Loading settings...
             hub.settings.loading = Loading settings...
+            # English: Failed to load settings: {detail}
             hub.settings.load_failed = Failed to load settings: {detail}
 
         # All-Time Stats
+            # English: Progression
             hub.stats.section.progression = Progression
+            # English: Game Overview
             hub.stats.section.game_overview = Game Overview
+            # English: Statistics
             hub.stats.section.statistics = Statistics
+            # English: Achievements
             hub.stats.section.achievements = Achievements
+            # English: Game Modes
             hub.stats.section.game_modes = Game Modes
+            # English: Fun Stats
             hub.stats.section.fun_stats = Fun Stats
+            # English: Games Played
             hub.stats.games_played = Games Played
+            # English: Games Won
             hub.stats.games_won = Games Won
+            # English: Games Lost
             hub.stats.games_lost = Games Lost
+            # English: Win Rate
             hub.stats.win_rate = Win Rate
+            # English: Total Playtime
             hub.stats.total_playtime = Total Playtime
+            # English: Time on Abandoned Runs
             hub.stats.abandoned_time = Time on Abandoned Runs
+            # English: Play Streak
             hub.stats.play_streak = Play Streak
+            # English: Best Play Streak
             hub.stats.best_play_streak = Best Play Streak
+            # English: Tiles Revealed
             hub.stats.tiles_revealed = Tiles Revealed
-            hub.stats.tiles_cleared = Tiles Cleared
+            # English: Tiles Revealed
+            hub.stats.tiles_cleared = Tiles Revealed
+            # English: Flood Reveals
             hub.stats.flood_reveals = Flood Reveals
+            # English: Chords
             hub.stats.chords = Chords
+            # English: Failed Chords
             hub.stats.failed_chords = Failed Chords
+            # English: Flags Placed
             hub.stats.flags_placed = Flags Placed
+            # English: Total Misflags
             hub.stats.total_misflags = Total Misflags
+            # English: Total 3BV Solved
             hub.stats.total_3bv_solved = Total 3BV Solved
+            # English: Reveal Clicks
             hub.stats.reveal_clicks = Reveal Clicks
+            # English: Flag Clicks
             hub.stats.flag_clicks = Flag Clicks
+            # English: Chord Clicks
             hub.stats.chord_clicks = Chord Clicks
+            # English: Total Clicks
             hub.stats.total_clicks = Total Clicks
+            # English: Best Time
             hub.stats.best_time = Best Time
+            # English: Best 3BV/s
             hub.stats.best_3bvs = Best 3BV/s
+            # English: NF Best Time
             hub.stats.nf_best_time = NF Best Time
+            # English: NF Best 3BV/s
             hub.stats.nf_best_3bvs = NF Best 3BV/s
+            # English: Best Win Streak
             hub.stats.best_win_streak = Best Win Streak
+            # English: Total Time Played
             hub.stats.total_time_played = Total Time Played
+            # English: Avg Time
             hub.stats.avg_time = Avg Time
+            # English: Avg 3BV/s
             hub.stats.avg_3bvs = Avg 3BV/s
+            # English: Avg Efficiency (Overall)
             hub.stats.avg_efficiency_overall = Avg Efficiency (Overall)
+            # English: Perfect Games (100% efficiency)
             hub.stats.perfect_games = Perfect Games (100% efficiency)
+            # English: No-Flag Wins
             hub.stats.no_flag_wins = No-Flag Wins
-            hub.stats.russian_roulette_pb = Russian Roulette PB
+            # Translators: B/I/E means Beginner/Intermediate/Expert. Keep the abbreviations unless the target community has standard equivalents.
+            # English: Flags Only Time (B/I/E)
             hub.stats.flags_only_time = Flags Only Time (B/I/E)
+            # English: Worse Minesweeper Time (I/E)
             hub.stats.worse_minesweeper_time = Worse Minesweeper Time (I/E)
+            # English: LTR Timed Score (B/I/E)
             hub.stats.ltr_timed_score = LTR Timed Score (B/I/E)
+            # English: Aim Trainer Timed (B/I/E)
             hub.stats.aim_trainer_timed = Aim Trainer Timed (B/I/E)
+            # English: Aim Trainer Endless (B/I/E)
             hub.stats.aim_trainer_endless = Aim Trainer Endless (B/I/E)
+            # English: Smiley Clicks
             hub.stats.smiley_clicks = Smiley Clicks
+            # English: Runs Abandoned
             hub.stats.runs_abandoned = Runs Abandoned
+            # English: 50/50s Survived
+            hub.stats.fifty_fifty_survived = 50/50s Survived
+            # English: Deaths to a 50/50
+            hub.stats.fifty_fifty_deaths = Deaths to a 50/50
+            # English: 50/50 Success Rate
+            hub.stats.fifty_fifty_rate = 50/50 Success Rate
 
         # Appearance
+            # English: Classic
             hub.appearance.classic = Classic
+            # English: Skin
             hub.appearance.skin = Skin
+            # English: Preview unavailable: tileset image could not be loaded.
             hub.appearance.preview_unavailable = Preview unavailable: tileset image could not be loaded.
+            # English: Skin preview sample with flags and covered tiles
             hub.appearance.preview_sample = Skin preview sample with flags and covered tiles
+            # English: [Selected]
             hub.appearance.selected_prefix = [Selected] 
+            # English:   *
             hub.appearance.favorite_suffix =   *
+            # English: Skins
             hub.appearance.skins = Skins
+            # English: Numbers
             hub.appearance.numbers = Numbers
+            # English: Text Number Colors
             hub.appearance.text_number_colors = Text Number Colors
+            # English: Draw Numbers as Text
             hub.appearance.draw_numbers_text = Draw Numbers as Text
+            # English: Delete Skin
             hub.appearance.delete_skin = Delete Skin
+            # English: Delete Imported Skin
             hub.appearance.delete_imported_skin = Delete Imported Skin
+            # English: Delete imported skin "{name}"?
             hub.appearance.delete_confirm = Delete imported skin "{name}"?
+            # English: Failed to delete skin:\n{detail}
             hub.appearance.delete_failed = Failed to delete skin:\n{detail}
+            # English: The imported skin file could not be found.
             hub.appearance.imported_missing = The imported skin file could not be found.
+            # English: Import
             hub.appearance.import = Import
+            # English: Import Skin...
             hub.appearance.import_skin = Import Skin...
+            # English: Import Skin
             hub.appearance.import_skin_title = Import Skin
+            # English: Failed to import skin:\n{detail}
             hub.appearance.import_failed = Failed to import skin:\n{detail}
+            # English: Skin "{name}" imported successfully.
             hub.appearance.import_success = Skin "{name}" imported successfully.
+            # English: A skin named "{name}" already exists. Overwrite?
             hub.appearance.overwrite_confirm = A skin named "{name}" already exists. Overwrite?
+            # English: Export
             hub.appearance.export = Export
+            # English: Export Light Template
             hub.appearance.export_light_template = Export Light Template
+            # English: Export Dark Template
             hub.appearance.export_dark_template = Export Dark Template
+            # English: Save Tileset
             hub.appearance.save_tileset = Save Tileset
+            # English: Source tileset not found:\n{path}
             hub.appearance.source_missing = Source tileset not found:\n{path}
+            # English: Tileset saved to:\n{path}
             hub.appearance.tileset_saved = Tileset saved to:\n{path}
+            # English: Failed to save tileset:\n{detail}
             hub.appearance.tileset_save_failed = Failed to save tileset:\n{detail}
+            # English: Reset Colors
             hub.appearance.reset_colors = Reset Colors
+            # English: Favorite
             hub.appearance.favorite = Favorite
+            # English: Unfavorite
             hub.appearance.unfavorite = Unfavorite
+            # English: Images (*.png);;All Files (*)
             hub.file_filter.images_png_all = Images (*.png);;All Files (*)
+            # English: Images (*.png *.bmp *.jpg *.jpeg *.webp);;All Files (*)
             hub.file_filter.images_all = Images (*.png *.bmp *.jpg *.jpeg *.webp);;All Files (*)
 
 # Dialogs
+# English: OK
 dialog.ok = OK
+# English: Cancel
 dialog.cancel = Cancel
+# English: Error
 dialog.error = Error
 
 # All-Time Stats
+# English: All-Time Statistics
 alltime.title = All-Time Statistics
+# English: Pause recording (All-Time + PBs)
 alltime.pause_recording = Pause recording (All-Time + PBs)
+# English: Open Progression
 alltime.open_progression = Open Progression
+# English: Open the Hub progression page
 alltime.open_progression.tooltip = Open the Hub progression page
+# English: Erase All-Time Stats
 alltime.erase = Erase All-Time Stats
-alltime.erase.tooltip = Clear all all-time statistics (cannot be undone)
+# English: Erase all all-time statistics (cannot be undone)
+alltime.erase.tooltip = Erase all all-time statistics (cannot be undone)
+# English: Erase All-Time Statistics
 alltime.erase.confirm_title = Erase All-Time Statistics
+# English: Are you sure you want to erase ALL all-time statistics?\n\nThis action cannot be undone and will permanently delete:\n- All game records and times\n- Click statistics and efficiency data\n- Win/loss streaks and achievements\n- Best time records for all difficulties\n\nContinue with erasing all statistics?
 alltime.erase.confirm_body = Are you sure you want to erase ALL all-time statistics?\n\nThis action cannot be undone and will permanently delete:\n- All game records and times\n- Click statistics and efficiency data\n- Win/loss streaks and achievements\n- Best time records for all difficulties\n\nContinue with erasing all statistics?
+# English: Statistics Erased
 alltime.erase.success_title = Statistics Erased
+# English: All all-time statistics have been successfully erased.
 alltime.erase.success_body = All all-time statistics have been successfully erased.
+# English: Erase Failed
 alltime.erase.failed_title = Erase Failed
-alltime.erase.failed_body = Failed to erase all-time statistics. This may be because you're running in development mode, or there was an error accessing the statistics file.
+# English: Failed to erase all-time statistics.
+alltime.erase.failed_body = Failed to erase all-time statistics.
+# English: An error occurred while erasing statistics:\n{detail}
 alltime.erase.error_body = An error occurred while erasing statistics:\n{detail}
