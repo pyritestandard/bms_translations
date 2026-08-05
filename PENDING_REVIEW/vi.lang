@@ -1,0 +1,1601 @@
+# Metadata
+# Language Name: Vietnamese
+# Native Name: Tiếng Việt
+# Language Code: vi
+# Translator: 
+
+# Translator notes
+# Translate only the text after '='. Keep every dotted key unchanged.
+# Preserve named placeholders such as {count}, {difficulty}, and {detail} exactly; their order may change.
+# Preserve escaped newlines (\n), HTML tags, keyboard names, file extensions, and product names.
+# Keep established competitive abbreviations unchanged: 3BV, 3BV/s, PB, NF, NG, IOE, IOS, RQP, STNB, Ce, CeS, Cl, IoME, QG, MOV, OBV, SAO, ZiNi, ZNE, and ZNT.
+
+# Menus
+# English: Game
+menu.game = Trò chơi
+    # English: New Game
+    menu.new = Ván mới
+    # Translators: A Daily Run is one shared daily challenge attempt.
+    # English: Daily Run
+    menu.daily = Thử thách hằng ngày
+        # English: Daily Run (Unavailable)
+        menu.daily.unavailable = Thử thách hằng ngày (Không khả dụng)
+        # English: {difficulty} (Replay)
+        menu.daily.replay = {difficulty} (Phát lại)
+        # English: {difficulty} (Played)
+        menu.daily.played = {difficulty} (Đã chơi)
+    # English: Beginner
+    menu.beginner = Dễ
+    # English: Intermediate
+    menu.intermediate = Trung bình
+    # English: Expert
+    menu.expert = Khó
+    # English: Custom...
+    menu.custom = Tùy chỉnh...
+    # English: How to Play...
+    menu.how_to_play = Cách chơi...
+    # Translators: "Seed" is the code/state used to regenerate the same board layout.
+    # English: Seed
+    menu.seed = Mã tạo bàn
+        # English: Copy Seed
+        menu.seed.copy = Sao chép mã tạo bàn
+        # English: Load Seed...
+        menu.seed.load = Nạp mã tạo bàn...
+# English: Stats...
+menu.stats = Thống kê...
+    # English: Exit
+    menu.exit = Thoát
+
+# English: Extras
+menu.extras = Tiện ích
+    # English: Game Modes...
+    menu.modes = Chế độ chơi...
+    # English: Fav. Game Modes
+    menu.favorites = Chế độ chơi yêu thích
+    # English: No-Guess Mode
+    menu.no_guess = Chế độ không đoán
+    # English: Show Hint
+    menu.hint = Hiện gợi ý
+    # English: Appearance...
+    menu.appearance = Giao diện...
+    # English: Number Variants
+    menu.variant = Biến thể số
+        # Translators: Here "Classic" describes the normal number display, not a difficulty or rule class.
+        # English: Classic
+        menu.variant.classic = Cổ điển
+        # English: Shuffle Numbers
+        menu.variant.shuffle_numbers = Trộn số
+        # English: Shuffle Colors
+        menu.variant.shuffle_colors = Màu sắc ngẫu nhiên
+        # English: Random Letters
+        menu.variant.random_letters = Chữ cái ngẫu nhiên
+        # English: Random Colored Circles
+        menu.variant.random_colored_circles = Vòng tròn màu ngẫu nhiên
+        # English: Colored Circles
+        menu.variant.colored_circles = Vòng tròn màu
+    # English: Main Hub...
+    menu.hub = Trung tâm chính...
+    # English: All-time Stats...
+    menu.all_time_stats = Thống kê tổng...
+    # English: Steam Leaderboards...
+    menu.steam_leaderboards = Bảng xếp hạng Steam...
+    # English: Unknown Mode
+    menu.unknown_mode = Chế độ không rõ
+
+# English: Languages
+menu.languages = Ngôn ngữ
+    # English: Refresh Languages
+    menu.languages.refresh = Làm mới ngôn ngữ
+    # English: Open Languages Folder...
+    menu.languages.open_folder = Mở thư mục ngôn ngữ...
+
+# Language catalog sources and folder actions
+# English: Bundled
+language.source.bundled = Đi kèm
+# English: Imported
+language.source.imported = Đã nhập
+# English: Workshop
+language.source.workshop = Workshop
+# English: Open Languages Folder
+language.open_failed.title = Mở thư mục ngôn ngữ
+# English: Could not open the languages folder.\n\n{detail}
+language.open_failed.message = Không thể mở thư mục ngôn ngữ.\n\n{detail}
+# English: The operating system did not accept the folder-open request.
+language.open_failed.rejected = Hệ điều hành không chấp nhận yêu cầu mở thư mục.
+
+# English: Settings
+menu.settings = Cài đặt
+    # English: Options...
+    menu.options = Tùy chọn...
+    # English: Inputs and Hotkeys...
+    menu.hotkeys = Thao tác và phím tắt...
+    # English: Stats Display...
+    menu.stats_display = Bảng thống kê...
+    # English: Resources...
+    menu.resources = Tài nguyên...
+        # English: Documentation...
+        menu.docs = Tài liệu...
+        # English: Join the Discord...
+        menu.discord = Tham gia Discord...
+        # English: Report Bug...
+        menu.report_bug = Báo cáo lỗi...
+    # English: Export Board
+    menu.export = Xuất bàn chơi
+        # English: Copy Board as ASCII
+        menu.export.ascii = Sao chép bàn chơi dạng ASCII
+        # English: Copy Seed as Playable Discord Board
+        menu.export.discord_playable = Sao chép mã tạo bàn thành bàn Discord có thể chơi
+        # English: Copy Board as Image
+        menu.export.image = Sao chép bàn chơi thành ảnh
+        # English: Save Board as JPEG...
+        menu.export.jpeg = Lưu bàn chơi dạng JPEG...
+
+# English: Replay
+menu.replay = Phát lại
+    # English: Replay Library...
+    menu.replay.library = Thư viện phát lại...
+    # English: Play Last Replay
+    menu.replay.play_last = Phát bản gần nhất
+
+# Game Actions
+
+# Options
+# English: Tip: Hover over settings/stat to see a short explanation of what each option/stat does.
+options.tip = Mẹo: Di chuột qua cài đặt/chỉ số để xem giải thích ngắn gọn về chức năng của từng tùy chọn/chỉ số.
+# English: Game Settings
+options.game = Cài đặt trò chơi
+
+    # Safety
+        # English: Safety
+        options.safety = An toàn
+        # English: First Click Safety:
+        options.first_click = An toàn lần nhấp đầu:
+            # English: First Click Safety:\nAlways Empty: First click is always a blank tile.\nAny Safe Tile: First click is never a mine.\nOff: First click can be any tile, including a mine.
+            options.first_click.tooltip = An toàn cho lần nhấp đầu tiên:\nLuôn trống: Nhấp chuột đầu tiên luôn là một ô trống.\nBất kỳ ô an toàn nào: Nhấp chuột đầu tiên không bao giờ là mìn.\nTắt: Nhấp chuột đầu tiên có thể là bất kỳ ô nào, kể cả mìn.
+            # English: First click safety is not available when the number of mines equals the number of tiles. Only 'Off' mode is compatible with this setup.
+            options.first_click.all_mine = Tính năng an toàn cho lần nhấp đầu tiên không khả dụng khi số mìn bằng số ô. Chỉ chế độ 'Tắt' mới tương thích với thiết lập này.
+            # English: First Click Safety:\nAlways Empty: NOT AVAILABLE (no empty tiles in current board)\nAny Safe Tile: First click is never a mine\nOff: First click can be any tile, including a mine
+            options.first_click.near_all_mine = An toàn lần nhấp đầu:\nLuôn trống: KHÔNG KHẢ DỤNG (bàn hiện tại không có ô trống)\nÔ an toàn bất kỳ: lần nhấp đầu không bao giờ trúng mìn\nTắt: lần nhấp đầu có thể là bất kỳ ô nào, kể cả mìn
+            # English: No-Guess Mode forces an 'Always Empty' first click during play. You can still change this preference here; it will apply whenever No-Guess Mode is off.
+            options.first_click.no_guess = Chế độ Không đoán buộc lần nhấp đầu phải dùng 'Luôn trống'. Bạn vẫn có thể đổi tùy chọn tại đây; tùy chọn sẽ được áp dụng khi Chế độ Không đoán tắt.
+            # English: Always Empty
+            options.first_click.always_empty = Luôn trống
+            # English: Any Safe Tile
+            options.first_click.any_safe_tile = Ô an toàn bất kỳ
+            # English: Off
+            options.first_click.off = Tắt
+
+    # Controls
+        # English: Controls
+        options.controls = Điều khiển
+        # English: Lock Cursor to Playable Area During Game
+        options.lock_cursor = Giữ con trỏ trong vùng chơi khi đang chơi
+            # English: When enabled, the cursor will be locked to the playable area while a game is active. Press ESC to temporarily unlock until you click back on the board.
+            options.lock_cursor.tooltip = Khi bật, con trỏ sẽ bị giới hạn trong vùng chơi khi ván đang diễn ra. Nhấn ESC để tạm mở khóa cho đến khi bạn nhấp lại vào bàn.
+        # English: Fast Reveal (reveal on press)
+        options.fast_reveal = Mở nhanh (mở khi nhấn)
+            # English: Reveals tiles immediately upon pressing them rather than upon releasing the reveal button.
+            options.fast_reveal.tooltip = Mở ô ngay khi nhấn nút mở thay vì khi thả nút.
+        # English: Drag to Reveal
+        options.drag_reveal = Kéo để mở ô
+            # English: Drag to reveal multiple tiles in one swipe.
+            options.drag_reveal.tooltip = Kéo để mở nhiều ô trong một lần.
+        # English: Flag Painting (drag to flag)
+        options.flag_paint = Kéo để cắm cờ
+            # English: Drag to flag multiple tiles in one swipe.
+            options.flag_paint.tooltip = Kéo để cắm cờ trên nhiều ô trong một lần.
+        # English: Right Click Number to Flag Surrounding Tiles
+        options.right_click_flag = Nhấp phải ô số để cắm cờ các ô xung quanh
+            # English: If the number of flagged tiles around a number matches the number of mines, right-clicking will flag all surrounding tiles.
+            options.right_click_flag.tooltip = Nếu số ô đã cắm cờ quanh một ô số khớp với số mìn còn lại, nhấp phải sẽ cắm cờ tất cả ô xung quanh.
+
+    # Rules
+        # English: Rules
+        options.rules = Quy tắc
+        # English: Allow Question Marks
+        options.question_marks = Cho phép dấu chấm hỏi
+            # English: Allow placing question marks on tiles by flagging twice.
+            options.question_marks.tooltip = Cho phép đặt dấu chấm hỏi trên các ô bằng cách gắn cờ hai lần.
+        # English: Win on All Mines Flagged
+        options.flag_win = Thắng khi cắm cờ đúng tất cả mìn
+            # English: Allow winning if all mines are flagged (but only the mines).
+            options.flag_win.tooltip = Cho phép thắng khi tất cả và chỉ các ô có mìn được cắm cờ.
+        # Translators: No-Guess/NG means the board can be solved completely without needing to guess.
+        # English: No-Guess Mode
+        options.no_guess = Chế độ không đoán
+            # English: When enabled, the board will be modified after your first click to ensure it can be solved without any guessing.
+            options.no_guess.tooltip = Khi được bật, bảng sẽ được sửa đổi sau lần nhấp đầu tiên của bạn để đảm bảo có thể giải được mà không cần phải đoán.
+            # English: No-Guess Generation:
+            options.ng_generation = Tạo bàn không đoán:
+                # English: No-Guess Generation:\nPost-click: solve after your first click.\nPre-click: pre-solve the board and highlight the start tile (random or selected).
+                options.ng_generation.tooltip = Tạo bàn không đoán:\nSau nhấp: giải sau lần nhấp đầu tiên.\nTrước nhấp: giải bàn trước và đánh dấu ô bắt đầu (ngẫu nhiên hoặc đã chọn).
+                # English: Post-click (solve after first click)
+                options.ng_generation.post_click = Sau nhấp (giải sau lần nhấp đầu)
+                # English: Pre-click (random start tile)
+                options.ng_generation.random_start = Trước nhấp (ô bắt đầu ngẫu nhiên)
+                # English: Pre-click (set tile)
+                options.ng_generation.set_tile = Trước nhấp (chọn ô)
+            # English: Reveal on 2nd Click
+            options.reveal_second_click = Mở ở lần nhấp thứ hai
+                # English: When enabled, the first click selects a start tile and the second click reveals.
+                options.reveal_second_click.tooltip = Khi bật, lần nhấp đầu chọn ô bắt đầu và lần nhấp thứ hai mở ô.
+            # English: Pre-click Start Tile:
+            options.preclick_tile = Ô bắt đầu trước nhấp:
+                # English: Pre-click Start Tile:\nChoose a fixed starting tile that works across any board size.
+                options.preclick_tile.tooltip = Ô bắt đầu trước nhấp:\nChọn một vị trí bắt đầu cố định dùng được với mọi kích thước bàn.
+                # English: Center
+                options.preclick_tile.center = Trung tâm
+                # English: Top-left
+                options.preclick_tile.top_left = Trên cùng bên trái
+                # English: Top-right
+                options.preclick_tile.top_right = Trên cùng bên phải
+                # English: Bottom-left
+                options.preclick_tile.bottom_left = Dưới cùng bên trái
+                # English: Bottom-right
+                options.preclick_tile.bottom_right = Dưới cùng bên phải
+        # English: Regenerate Boards Below PB 3BV Minimum
+        options.pb_3bv_min = Tạo lại bàn thấp hơn mức 3BV tối thiểu cho PB
+            # English: There is a minimum 3BV threshold for a board to be considered valid for personal bests. This option skips boards that do not meet that threshold, automatically.
+            options.pb_3bv_min.tooltip = Một bàn phải đạt ngưỡng 3BV tối thiểu mới hợp lệ cho PB. Tùy chọn này tự động bỏ qua các bàn dưới ngưỡng.
+        # Translators: A "chord" opens the covered neighbors of a revealed clue when the adjacent flag count equals that clue.
+        # English: Recursive Chording (Flood Chord)
+        options.recursive_chord = Mở nhanh đệ quy (Recursive Chording / Flood Chord)
+            # English: When a tile is revealed via chording, automatically attempt to chord that newly revealed tile as well.
+            options.recursive_chord.tooltip = Khi một ô được mở bằng thao tác mở nhanh (chord), hệ thống sẽ tự động thử mở nhanh ô mới được mở đó.
+        # English: Disable Flags
+        options.disable_flags = Tắt cắm cờ
+            # English: Completely disable flag functionality.
+            options.disable_flags.tooltip = Tắt hoàn toàn chức năng cắm cờ.
+            # English: Force Lose on Flag Attempt
+            options.force_lose_flag = Buộc thua khi thử gắn cờ
+                # English: When flags are disabled, any attempt to place a flag will instantly end the game in a loss.
+                options.force_lose_flag.tooltip = Khi cắm cờ bị tắt, mọi lần thử cắm cờ sẽ lập tức kết thúc ván bằng một trận thua.
+        # English: Disable Chords
+        options.disable_chords = Tắt mở nhanh (chord)
+            # English: Completely disable chord functionality.
+            options.disable_chords.tooltip = Tắt hoàn toàn chức năng mở nhanh.
+        # English: Auto Restart on Loss
+        options.auto_restart = Tự động bắt đầu lại khi thua
+            # English: Automatically start a new board after you lose. Can be combined with a completion threshold.
+            options.auto_restart.tooltip = Tự động bắt đầu ván mới sau khi bạn thua. Có thể kết hợp với ngưỡng hoàn thành.
+            # English: If Board Completion is Under:
+            options.completion_under = Nếu mức hoàn thành bàn dưới:
+                # English: Only auto-restart after a loss when your 3BV completion percentage is below this threshold.
+                options.completion_under.tooltip = Chỉ tự động khởi động lại sau khi thua khi phần trăm hoàn thành 3BV của bạn thấp hơn ngưỡng này.
+
+    # Automation
+        # English: Automation
+        options.automation = Tự động hóa
+        # English: <i>These options interfere with ranking and are not applied during daily runs.</i>
+        options.automation.warning = <i>Các tùy chọn này ảnh hưởng đến xếp hạng và không được áp dụng trong thử thách hằng ngày.</i>
+        # English: Auto Chord On Tile Reveal
+        options.auto_chord_reveal = Tự động mở nhanh khi mở ô
+            # English: Automatically chord the number underneath a tile when a tile is revealed.
+            options.auto_chord_reveal.tooltip = Tự động mở nhanh ô số bên dưới khi một ô được mở.
+        # English: Auto Chord On Flag Placement
+        options.auto_chord_flag = Tự động mở nhanh khi cắm cờ
+            # English: Automatically chord numbers adjacent to a flag when it is placed.
+            options.auto_chord_flag.tooltip = Tự động mở nhanh các ô số cạnh lá cờ vừa được cắm.
+        # Translators: "Isolated" describes a mine that the visible surrounding logic already proves, not merely a mine far from other mines.
+        # English: Auto-Flag Isolated Mines
+        options.auto_flag_isolated = Tự động cắm cờ mìn cô lập
+            # English: Automatically flag mines when all surrounding logic is solved.
+            options.auto_flag_isolated.tooltip = Tự động cắm cờ những ô mìn đã được suy luận chắc chắn từ các ô xung quanh.
+
+    # Replay
+        # English: Replay
+        options.replay = Phát lại
+        # English: Record Replays
+        options.record_replays = Ghi bản phát lại
+            # English: Record each game for replay playback and optional saving to the replay library.
+            options.record_replays.tooltip = Ghi từng ván để xem lại và tùy chọn lưu vào thư viện bản phát lại.
+        # English: Auto Save to Library:
+        options.replay_save = Tự động lưu vào thư viện:
+            # English: Auto Save to Library:\nNever: keep a temporary replay for playback; use Save to Library in the stats window to keep it (export from the Replay Library).\nWins only: keep winning games in the library; losses stay temporary.\nPBs only: keep games that set a time or 3BV/s personal best.\nAll games: keep every completed game.
+            options.replay_save.tooltip = Tự động lưu vào thư viện:\nKhông bao giờ: chỉ giữ bản phát lại tạm thời; dùng Lưu vào thư viện trong cửa sổ thống kê nếu muốn giữ lại.\nChỉ ván thắng: lưu ván thắng; ván thua chỉ được giữ tạm thời.\nChỉ PB: lưu những ván lập PB thời gian hoặc 3BV/s.\nMọi ván: lưu mọi ván đã hoàn thành.
+            # English: Never save
+            options.replay_save.never = Không bao giờ
+            # English: Wins only
+            options.replay_save.wins = Chỉ ván thắng
+            # English: PBs only
+            options.replay_save.pbs = Chỉ PB
+            # English: All games
+            options.replay_save.all = Mọi ván
+        # English: Show Replay at Game End
+        options.replay_on_end = Hiện bản phát lại khi kết thúc ván
+            # English: Automatically open the replay player after a game ends, even for temporary replays.
+            options.replay_on_end.tooltip = Tự động mở trình phát lại sau khi trò chơi kết thúc, ngay cả đối với các lần phát lại tạm thời.
+        # English: Hide Replay Controls When Not In Use
+        options.hide_replay_controls = Ẩn điều khiển phát lại khi không dùng
+            # English: Hide the embedded replay controls outside replay. Leave this unchecked to keep the disabled replay-controls strip visible during normal play.
+            options.hide_replay_controls.tooltip = Ẩn thanh điều khiển phát lại khi không xem bản phát lại. Bỏ chọn để thanh điều khiển bị vô hiệu hóa vẫn hiện trong lúc chơi bình thường.
+        # English: Record Mouse Trace
+        options.mouse_trace = Ghi lại dấu vết chuột
+            # English: Store a compressed cursor path in replays for higher-fidelity playback and review.
+            options.mouse_trace.tooltip = Lưu đường đi con trỏ dạng nén trong bản phát lại để xem lại chính xác hơn.
+            # English: Trace Distance (px):
+            options.trace_px = Khoảng cách theo dõi (px):
+                # English: Minimum pixel movement before a new mouse trace point is recorded.
+                options.trace_px.tooltip = Chuyển động pixel tối thiểu trước khi ghi lại điểm theo dõi chuột mới.
+            # English: Trace Time (ms):
+            options.trace_ms = Thời gian theo dõi (ms):
+                # English: Maximum time between recorded mouse trace points.
+                options.trace_ms.tooltip = Thời gian tối đa giữa các điểm theo dõi chuột được ghi.
+
+    # Rule Class
+        # Translators: A rule class groups leaderboard/PB eligibility. Classic, NG Classic, Recursive, Recursive+, and Custom are proper profile labels here.
+        # English: Rule Class
+        options.rule_class = Nhóm luật
+        # English: Rule Set:
+        options.rule_set = Bộ luật:
+            # English: Rule classes have separate PBs and leaderboards.
+            options.rule_set.steam = Mỗi nhóm luật có PB và bảng xếp hạng riêng.
+            # English: Rule classes have separate PBs.
+            options.rule_set.default = Mỗi nhóm luật có PB riêng.
+            # English: Custom
+            options.rule_custom = Tùy chỉnh
+            # English: Custom.
+            options.rule_custom.tooltip = Tùy chỉnh.
+        # English: Reset to Default/Classic
+        options.reset_classic = Đặt lại về Mặc định/Cổ điển
+            # English: Reset class-affecting game settings to the Classic rule profile.
+            options.reset_classic.tooltip = Đặt lại các cài đặt ảnh hưởng đến nhóm luật về cấu hình Classic.
+        # English: Set to NG Classic
+        options.ng_classic = Đặt thành NG Cổ điển
+            # English: Set class-affecting game settings to the NG Classic rule profile.
+            options.ng_classic.tooltip = Đặt các cài đặt ảnh hưởng đến nhóm luật theo cấu hình NG Classic.
+        # English: Confirm Automation
+        options.automation.confirm_title = Xác nhận tự động hóa
+        # English: Enabling this automation will disable saving personal best rankings.\nThese settings are also not applied during the Daily run.\n\nDo you want to continue?
+        options.automation.confirm = Bật tính năng tự động này sẽ ngừng lưu xếp hạng PB.\nCác cài đặt này cũng không áp dụng trong thử thách hằng ngày.\n\nBạn có muốn tiếp tục không?
+        # English: Recursive chording changes this run's rule class to Recursive or Recursive+.\nOnly efficiency PBs and efficiency leaderboards are recorded for those recursive classes.\n\nDo you want to enable it?
+        options.recursive_chord.confirm = Mở nhanh đệ quy sẽ đổi nhóm luật của lượt chơi này thành Recursive hoặc Recursive+.\nChỉ PB hiệu suất và bảng xếp hạng hiệu suất được ghi nhận cho các nhóm đệ quy này.\n\nBạn có muốn bật không?
+        # English: This option is disabled because '{option}' is enabled.
+        options.disabled_by = Tùy chọn này bị tắt vì '{option}' được bật.
+        # English: Save Failed
+        options.save_error.title = Lưu thất bại
+        # English: Unknown save error.
+        options.save_error.unknown = Lỗi không xác định khi lưu.
+        # English: Could not persist {context}.\n\n{detail}
+        options.save_error.message = Không thể lưu {context}.\n\n{detail}
+        # English: settings
+        options.save_context.settings = cài đặt
+        # English: stats selection changes
+        options.save_context.stats_selection_changes = thay đổi lựa chọn số liệu thống kê
+        # English: option changes
+        options.save_context.option_changes = thay đổi tùy chọn
+        # English: tile size setting
+        options.save_context.tile_size_setting = cài đặt kích thước ô
+        # English: stats display settings
+        options.save_context.stats_display_settings = cài đặt hiển thị thống kê
+        # English: stats display order
+        options.save_context.stats_display_order = thứ tự hiển thị thống kê
+        # English: stats group changes
+        options.save_context.stats_group_changes = thay đổi nhóm thống kê
+        # English: stats group order
+        options.save_context.stats_group_order = thứ tự nhóm thống kê
+        # English: stats window behavior
+        options.save_context.stats_window_behavior = hành vi của cửa sổ thống kê
+        # English: stats preset
+        options.save_context.stats_preset = cài đặt trước số liệu thống kê
+        # English: stats group rename
+        options.save_context.stats_group_rename = đổi tên nhóm thống kê
+        # English: Invalid Mode
+        options.invalid_mode = Chế độ không hợp lệ
+        # English: There are no empty tiles in the current game mode.\n'Always Empty' mode cannot be used when there is only one non-mine tile.
+        options.first_click.invalid_always_empty = Không có ô trống nào trong chế độ trò chơi hiện tại.\nKhông thể sử dụng chế độ 'Luôn trống' khi chỉ có một ô không phải mìn.
+        # English: '{mode}' mode cannot be used when all tiles are mines.\nOnly 'Off' mode is compatible with this setup.
+        options.first_click.invalid_all_mines = Không thể sử dụng chế độ '{mode}' khi tất cả các ô đều là mìn.\nChỉ chế độ 'Tắt' mới tương thích với thiết lập này.
+
+    # Restore Defaults
+        # English: Restore Defaults
+        options.restore_game = Khôi phục mặc định
+            # English: Reset the Game Settings tab to its default values?
+            options.restore_game.confirm = Đặt lại tab Cài đặt trò chơi về giá trị mặc định?
+
+# English: Display
+options.display = Hiển thị
+
+    # Scale
+        # English: Scale
+        options.scale = Tỷ lệ
+        # English: Tile Size (px):
+        options.tile_size = Kích thước ô (px):
+            # English: Set the tile size in pixels. Minimum is 16px. If the value is too large to fit on screen, it will automatically be scaled down to fit. Drag-to-scale will continue to work normally.
+            options.tile_size.tooltip = Đặt kích thước ô theo pixel. Tối thiểu là 16px. Nếu giá trị quá lớn để vừa với màn hình, nó sẽ tự động được thu nhỏ lại cho vừa. Tính năng kéo theo tỷ lệ sẽ tiếp tục hoạt động bình thường.
+        # English: Lock Window Edge Resizing
+        options.lock_resize = Khóa thay đổi kích thước cạnh cửa sổ
+            # English: Block resizing by dragging the window edges or corners. Tile-size hotkeys and the Tile Size control still work.
+            options.lock_resize.tooltip = Ngăn thay đổi kích thước bằng cách kéo cạnh hoặc góc cửa sổ. Phím tắt và điều khiển Kích thước ô vẫn hoạt động.
+
+    # Display
+        # English: Display
+        options.display_group = Hiển thị
+        # English: Language:
+        options.language = Ngôn ngữ:
+            # English: Choose the interface language. Missing translated strings fall back to English.
+            options.language.tooltip = Chọn ngôn ngữ giao diện. Chuỗi chưa được dịch sẽ dùng tiếng Anh.
+            # English: Refresh
+            options.language.refresh = Làm mới
+                # English: Rescan language catalogs and reload edited translation files.
+                options.language.refresh.tooltip = Quét lại danh mục ngôn ngữ và tải lại các tệp dịch đã chỉnh sửa.
+            # English: Open Languages Folder...
+            options.language.open_folder = Mở thư mục ngôn ngữ...
+                # English: Open the local folder containing translation instructions and an English example file.
+                options.language.open_folder.tooltip = Mở thư mục cục bộ chứa hướng dẫn dịch và tệp ví dụ tiếng Anh.
+        # English: Restart Click Area:
+        options.restart_area = Vùng nhấp để chơi lại:
+            # English: Choose whether clicking the entire inner header or only the smiley restarts the game.
+            options.restart_area.tooltip = Chọn xem nhấp vào toàn bộ tiêu đề bên trong hay chỉ biểu tượng mặt cười sẽ khởi động lại trò chơi.
+            # English: Entire Header
+            options.restart_area.header = Toàn bộ tiêu đề
+            # English: Smiley Only
+            options.restart_area.smiley = Chỉ mặt cười
+        # English: Surprised Face Animation
+        options.surprised_face = Hoạt hình khuôn mặt ngạc nhiên
+            # English: Show a surprised face animation when clicking a tile.
+            options.surprised_face.tooltip = Hiển thị hoạt ảnh khuôn mặt ngạc nhiên khi nhấp vào ô.
+        # English: Flag All Mines On Win
+        options.flag_all_win = Cắm cờ mọi ô mìn khi thắng
+            # English: Automatically flag all mines when you win.
+            options.flag_all_win.tooltip = Tự động gắn cờ tất cả mìn khi bạn thắng.
+        # English: Highlight Flags Unused in Chords
+        options.unused_chord_flags = Đánh dấu cờ chưa dùng để mở nhanh
+            # English: At the end of a game, highlight correctly flagged mines that never contributed to a successful chord using the same visual highlight as the forced first-click indicator. This cannot be combined with 'Flag All Bombs On Win'.
+            options.unused_chord_flags.tooltip = Khi ván kết thúc, đánh dấu các ô mìn được cắm cờ đúng nhưng chưa từng góp phần vào một lần mở nhanh thành công. Dùng cùng kiểu đánh dấu với chỉ báo lần nhấp đầu bắt buộc. Không thể dùng cùng 'Cắm cờ mọi ô mìn khi thắng'.
+        # English: Draw Numbers as Text
+        options.text_numbers = Vẽ số dưới dạng văn bản
+            # English: Draw numbers as text instead of using the tileset.
+            options.text_numbers.tooltip = Vẽ số bằng văn bản thay vì lấy số từ ảnh ô.
+        # English: Show Floating Probabilities
+        options.floating_probabilities = Hiện xác suất ngoài biên
+            # English: When the probability overlay is active, show the shared mine probability on covered tiles outside the frontier.
+            options.floating_probabilities.tooltip = Khi lớp xác suất đang bật, hiện xác suất mìn chung trên các ô chưa mở nằm ngoài đường biên.
+        # English: Keep Game Window Always on Top
+        options.always_on_top = Giữ cửa sổ trò chơi luôn ở trên cùng
+            # English: Keep the main game window above other windows.
+            options.always_on_top.tooltip = Giữ cửa sổ trò chơi chính phía trên các cửa sổ khác.
+        # English: Disable Custom Text Colors
+        options.disable_text_colors = Tắt màu văn bản tùy chỉnh
+            # English: Use default text color instead of custom colors in dialogs and statistics. Game board numbers remain colored.
+            options.disable_text_colors.tooltip = Sử dụng màu văn bản mặc định thay vì màu tùy chỉnh trong hộp thoại và thống kê. Số bảng trò chơi vẫn có màu.
+        # English: Hide Outer Border Tiles
+        options.hide_border = Ẩn các ô viền ngoài
+            # English: Hide the decorative outer frame while keeping the header, smiley, and counters. Applies immediately and resizes the window shell around the current tile size.
+            options.hide_border.tooltip = Ẩn khung trang trí bên ngoài trong khi vẫn giữ tiêu đề, mặt cười và bộ đếm. Áp dụng ngay lập tức và thay đổi kích thước khung cửa sổ xung quanh kích thước ô hiện tại.
+
+    # Personal Best Pop-ups
+        # Translators: PB means Personal Best. Keep "PB" where the target Minesweeper community recognizes it; tooltips spell out the meaning.
+        # English: Personal Best Pop-ups
+        options.pb_popups = Thông báo kỷ lục cá nhân
+        # English: Enable PB pop-ups
+        options.pb_enable = Bật cửa sổ bật lên PB
+            # English: Show pop-ups when you beat personal bests for time, 3BV/s, or win streaks.
+            options.pb_enable.tooltip = Hiển thị cửa sổ bật lên khi bạn đánh bại thành tích cá nhân về thời gian, 3BV/s hoặc giành chiến thắng liên tiếp.
+        # English: Win streak PB
+        options.pb_streak = PB chuỗi thắng
+            # English: Show a pop-up when you first surpass your best win streak on the current difficulty.
+            options.pb_streak.tooltip = Hiển thị cửa sổ bật lên khi bạn lần đầu tiên vượt qua chuỗi chiến thắng tốt nhất của mình ở độ khó hiện tại.
+        # English: 3BV/s PB
+        options.pb_3bvs = 3BV/s PB
+            # English: Show a pop-up when you set a new best 3BV/s on the current difficulty.
+            options.pb_3bvs.tooltip = Hiển thị cửa sổ bật lên khi bạn đặt mức 3BV/s mới tốt nhất cho độ khó hiện tại.
+        # English: Time PB
+        options.pb_time = Thời gian PB
+            # English: Show a pop-up when you set a new best time on the current difficulty.
+            options.pb_time.tooltip = Hiển thị cửa sổ bật lên khi bạn đặt thời điểm tốt nhất mới cho độ khó hiện tại.
+        # English: Efficiency PB
+        options.pb_efficiency = Hiệu quả PB
+            # English: Show a pop-up when you set a new best efficiency (IoE = 3BV / total clicks) on the current difficulty.
+            options.pb_efficiency.tooltip = Hiển thị cửa sổ bật lên khi bạn đặt hiệu suất tốt nhất mới (IoE = 3BV / tổng số lần nhấp chuột) cho độ khó hiện tại.
+        # English: No-Flag PBs
+        options.pb_no_flag = PB không cắm cờ
+            # Translators: No-Flag/NF is a competitive play style in which the player places zero flags during a win.
+            # English: Show pop-ups when you set a new no-flag personal best (time, 3BV/s, or efficiency) on the current difficulty.\nNo-flag games are wins where zero flags were placed.
+            options.pb_no_flag.tooltip = Hiện thông báo khi bạn lập PB không cắm cờ mới (thời gian, 3BV/s hoặc hiệu suất) ở độ khó hiện tại.\nVán không cắm cờ là ván thắng mà không đặt lá cờ nào.
+
+    # Left Counter
+        # English: Left Counter
+        options.left_counter = Bộ đếm bên trái
+        # English: Mode:
+        options.left_mode = Chế độ:
+            # English: Choose what the left counter shows.
+            options.left_mode.tooltip = Chọn nội dung mà bộ đếm bên trái hiển thị.
+            # English: Mines Remaining
+            options.left_mode.mines = Mìn còn lại
+            # English: Safe Tiles Remaining
+            options.left_mode.safe = Ô an toàn còn lại
+        # English: Turn Off Left Counter
+        options.left_off = Tắt bộ đếm bên trái
+            # English: Hide the numbers on the left counter (area remains unless hidden).
+            options.left_off.tooltip = Ẩn chữ số của bộ đếm bên trái; vùng bộ đếm vẫn còn trừ khi được ẩn.
+        # English: Hide Left Counter Area
+        options.left_hide = Ẩn vùng bộ đếm bên trái
+            # English: Hide the left counter area entirely (replaces the black digits background with normal border).
+            options.left_hide.tooltip = Ẩn toàn bộ vùng bộ đếm bên trái và thay nền chữ số màu đen bằng đường viền thường.
+        # English: Show leading zeros
+        options.left_zeros = Hiển thị số 0 ở đầu
+            # English: Display leading zeros on the left counter (e.g., 007).
+            options.left_zeros.tooltip = Hiển thị các số 0 đứng đầu trên bộ đếm bên trái (ví dụ: 007).
+
+    # Right Counter (Timer)
+        # English: Right Counter (Timer)
+        options.right_counter = Bộ đếm bên phải (Đồng hồ)
+        # English: Timer Start:
+        options.timer_start = Đồng hồ bắt đầu từ:
+            # English: Choose whether the timer starts at 0 or 1.
+            options.timer_start.tooltip = Chọn xem bộ hẹn giờ bắt đầu từ 0 hay 1.
+            # English: Start on 0
+            options.timer_start.zero = Bắt đầu từ 0
+            # English: Start on 1
+            options.timer_start.one = Bắt đầu từ 1
+        # English: Turn Off Timer
+        options.timer_off = Tắt hẹn giờ
+            # English: Hide the numbers on the right counter (timer). Area remains unless hidden.
+            options.timer_off.tooltip = Ẩn chữ số của bộ đếm bên phải; vùng đồng hồ vẫn còn trừ khi được ẩn.
+        # English: Hide Right Counter Area
+        options.right_hide = Ẩn vùng bộ đếm bên phải
+            # English: Hide the right counter area entirely (replaces the black digits background with normal border).
+            options.right_hide.tooltip = Ẩn toàn bộ vùng bộ đếm bên phải và thay nền chữ số màu đen bằng đường viền thường.
+        # English: Show leading zeros
+        options.right_zeros = Hiển thị số 0 ở đầu
+            # English: Display leading zeros on the right counter (timer).
+            options.right_zeros.tooltip = Hiển thị các số 0 đứng đầu trên bộ đếm bên phải (bộ hẹn giờ).
+
+    # Menu/Dialog Style
+        # English: Menu/Dialog Style
+        options.ui_style = Kiểu menu/hộp thoại
+        # English: Style:
+        options.style = Kiểu dáng:
+            # English: Choose between full styling or a lighter, faster style.
+            options.style.tooltip = Chọn giữa kiểu dáng đầy đủ hoặc kiểu nhẹ hơn, nhanh hơn.
+            # English: Fancy (Full Styling)
+            options.style.fancy = Đẹp (đầy đủ hiệu ứng)
+            # English: Fast (Lite Styling)
+            options.style.fast = Nhanh (hiệu ứng nhẹ)
+
+    # Restore Defaults
+        # English: Restore Defaults
+        options.restore_display = Khôi phục mặc định
+            # English: Reset the display settings on this tab to their defaults.
+            options.restore_display.tooltip = Đặt lại cài đặt hiển thị trên tab này về mặc định.
+            # English: Reset the Display tab to its default values?
+            options.restore_display.confirm = Đặt lại tab Hiển thị về giá trị mặc định?
+
+# English: Stats Display
+options.stats_display = Hiển thị số liệu thống kê
+
+    # Stats Window Behavior
+        # English: Stats Window Behavior
+        stats.behavior = Hoạt động của cửa sổ thống kê
+        # English: Auto-open stats window on game start
+        stats.auto_open = Tự mở cửa sổ thống kê khi bắt đầu ván
+        # English: Follow game window when moved
+        stats.follow_window = Theo dõi cửa sổ trò chơi khi di chuyển
+            # English: When enabled, the stats window will automatically move to maintain its relative position when you move the game window.
+            stats.follow_window.tooltip = Khi được bật, cửa sổ thống kê sẽ tự động di chuyển để duy trì vị trí tương đối khi bạn di chuyển cửa sổ trò chơi.
+        # English: Keep stats window always on top
+        stats.always_on_top = Giữ cửa sổ thống kê luôn ở trên cùng
+            # English: Keep the stats window above other windows.
+            stats.always_on_top.tooltip = Giữ cửa sổ thống kê phía trên các cửa sổ khác.
+        # English: Track guesses and 50/50 outcomes (may affect performance on slower computers)
+        stats.track_probability = Theo dõi lần đoán và kết quả 50/50 (có thể ảnh hưởng hiệu năng trên máy chậm)
+            # English: Runs exact probability calculations between moves for Guesses Made and all-time 50/50 statistics. Disable this to stop all related calculations and tracking.
+            stats.track_probability.tooltip = Tính xác suất chính xác giữa các nước đi cho thống kê Lần đoán và kết quả 50/50 tổng. Tắt để dừng mọi phép tính và theo dõi liên quan.
+
+    # Available Stats
+        # English: Available Stats
+        stats.available = Thống kê có sẵn
+        # English: Deselect All
+        stats.deselect_all = Bỏ chọn tất cả
+            # English: Uncheck all optional stats on the left and remove them from Enabled Stats.
+            stats.deselect_all.tooltip = Bỏ chọn tất cả các số liệu thống kê tùy chọn ở bên trái và xóa chúng khỏi Số liệu thống kê đã bật.
+
+    # Enabled Stats
+        # English: Enabled Stats
+        stats.enabled = Thống kê đang bật
+        # English: Add Group
+        stats.add_group = Thêm nhóm
+            # English: Create a new stats group under Enabled Stats.
+            stats.add_group.tooltip = Tạo nhóm thống kê mới trong Thống kê đã bật.
+        # English: (empty group)
+        stats.empty_group = (nhóm trống)
+
+        # Enabled Stats context menu
+            # English: Add New Group
+            stats.group.add = Thêm nhóm mới
+            # English: Rename Group
+            stats.group.rename = Đổi tên nhóm
+            # English: Delete Group
+            stats.group.delete = Xóa nhóm
+            # English: Move Group Up
+            stats.group.up = Di chuyển nhóm lên
+            # English: Move Group Down
+            stats.group.down = Di chuyển nhóm xuống
+            # English: Move to Group
+            stats.group.move_to = Di chuyển vào nhóm
+            # English: Disable
+            stats.group.disable = Tắt
+            # English: General
+            stats.group.general = Chung
+
+        # Enabled Stats group dialogs
+            # English: New Stats Group
+            stats.group.new = Nhóm thống kê mới
+            # English: Enter group name:
+            stats.group.name_prompt = Nhập tên nhóm:
+            # English: Duplicate Name
+            stats.group.duplicate = Tên trùng lặp
+            # English: A group named '{group_name}' already exists.
+            stats.group.duplicate_msg = Một nhóm có tên '{group_name}' đã tồn tại.
+            # English: The group '{group_name}' contains {count} stats.\nWhat would you like to do with them?
+            stats.group.delete_msg = Nhóm '{group_name}' chứa {count} số liệu thống kê.\nBạn muốn làm gì với chúng?
+            # English: Move to '{group_name}' group
+            stats.group.move_general = Di chuyển đến nhóm '{group_name}'
+            # English: Disable all stats
+            stats.group.disable_all = Tắt tất cả số liệu thống kê
+            # English: Cancel
+            stats.group.cancel = Hủy
+
+    # Stats Presets
+        # English: Stats Presets
+        stats.presets = Bộ thống kê đặt trước
+        # English: Preset:
+        stats.preset = Bộ đặt trước:
+            # English: Select a stats preset.
+            stats.preset.tooltip = Chọn cài đặt trước số liệu thống kê.
+        # English: Load
+        stats.preset.load = Tải
+        # English: Save
+        stats.preset.save = Lưu
+        # English: Delete
+        stats.preset.delete = Xóa
+
+        # Stats Presets dialogs
+            # English: (Select preset)
+            stats.preset.select = (Chọn bộ đặt trước)
+            # English: Save Preset
+            stats.preset.save_title = Lưu cài đặt trước
+            # English: Enter preset name:
+            stats.preset.name_prompt = Nhập tên đặt trước:
+            # English: Reserved Name
+            stats.preset.reserved = Tên dành riêng
+            # English: 'Default' is a reserved preset and cannot be overwritten.
+            stats.preset.reserved_msg = 'Mặc định' là giá trị đặt trước dành riêng và không thể ghi đè.
+            # English: Preset Saved
+            stats.preset.saved = Đã lưu bộ đặt trước
+            # English: Preset '{preset_name}' saved successfully!
+            stats.preset.saved_msg = Cài đặt sẵn '{preset_name}' đã được lưu thành công!
+            # English: No Preset Selected
+            stats.preset.none_selected = Không chọn cài đặt trước
+            # English: Please select a preset to load.
+            stats.preset.select_load = Vui lòng chọn cài đặt trước để tải.
+            # English: Preset Not Found
+            stats.preset.not_found = Không tìm thấy bộ đặt trước
+            # English: Preset '{preset_name}' was not found.
+            stats.preset.not_found_msg = Không tìm thấy cài đặt trước '{preset_name}'.
+            # English: Preset Loaded
+            stats.preset.loaded = Đã nạp bộ đặt trước
+            # English: Preset '{preset_name}' loaded successfully!
+            stats.preset.loaded_msg = Cài sẵn '{preset_name}' đã được tải thành công!
+            # English: Please select a preset to delete.
+            stats.preset.select_delete = Vui lòng chọn cài đặt trước để xóa.
+            # English: Protected Preset
+            stats.preset.protected = Bộ đặt trước được bảo vệ
+            # English: The built-in 'Default' preset cannot be deleted.
+            stats.preset.protected_msg = Không thể xóa cài đặt trước 'Mặc định' tích hợp.
+            # English: Delete Preset
+            stats.preset.delete_title = Xóa bộ đặt trước
+            # English: Are you sure you want to delete preset '{preset_name}'?
+            stats.preset.delete_msg = Bạn có chắc chắn muốn xóa cài đặt sẵn '{preset_name}' không?
+            # English: Preset Deleted
+            stats.preset.deleted = Đã xóa bộ đặt trước
+            # English: Preset '{preset_name}' deleted successfully!
+            stats.preset.deleted_msg = Cài sẵn '{preset_name}' đã được xóa thành công!
+            # English: Default
+            stats.preset.default = Mặc định
+
+    # Custom
+        # English: Custom
+        stats.custom = Tùy chỉnh
+        # English: Custom Stats...
+        stats.custom_stats = Thống kê tùy chỉnh...
+            # English: Add, edit, or remove custom stat formulas.
+            stats.custom_stats.tooltip = Thêm, chỉnh sửa hoặc xóa công thức chỉ số tùy chỉnh.
+        # English: Custom PBs...
+        stats.custom_pbs = Tùy chỉnh PBs...
+            # English: Add, edit, or remove custom personal best records.
+            stats.custom_pbs.tooltip = Thêm, chỉnh sửa hoặc xóa các bản ghi cá nhân tốt nhất tùy chỉnh.
+        # English: Conditional Color Formatting...
+        stats.color_formatting = Định dạng màu có điều kiện...
+            # English: Set conditional text colors for stat values.
+            stats.color_formatting.tooltip = Đặt màu văn bản có điều kiện cho các giá trị chỉ số.
+
+    # Rename Group dialog
+        # English: Enter new name for '{old_name}':
+        stats.group.rename_prompt = Nhập tên mới cho '{old_name}':
+
+# Stats
+# Translators: "Run" in this section means one played attempt.
+# English: Game Statistics
+stats.game = Thống kê trò chơi
+# English: Rule Class: {label}
+stats.rule_class = Nhóm luật: {label}
+# English: Statistics
+stats.title = Thống kê
+
+    # Status
+        # English: All-time stats and PBs are not being recorded.
+        stats.paused = Số liệu thống kê mọi thời đại và PBs không được ghi lại.
+        # English: Replay saved to library.
+        stats.replay_saved_library = Đã lưu bản phát lại vào thư viện.
+        # English: Replay saved.
+        stats.replay_saved = Đã lưu bản phát lại.
+        # English: This run is disqualified; all-time stats and PBs are not being recorded.
+        stats.disqualified = Lượt chơi này không hợp lệ; thống kê tổng và PB không được ghi nhận.
+        # English: Seeded run: PBs and win streaks are not recorded.
+        stats.seeded = Lượt chơi dùng mã tạo bàn: PB và chuỗi thắng không được ghi nhận.
+        # English: Assisted run: PBs and win streaks are not recorded.
+        stats.assisted = Lượt chơi có hỗ trợ: PB và chuỗi thắng không được ghi nhận.
+        # English: Recursive chording: only Recursive efficiency PBs and leaderboards are recorded.
+        stats.recursive = Mở nhanh đệ quy: chỉ PB hiệu suất Recursive và bảng xếp hạng được ghi nhận.
+        # English: Recursive chording: only Recursive+ efficiency PBs and leaderboards are recorded.
+        stats.recursive_plus = Mở nhanh đệ quy: chỉ PB hiệu suất Recursive+ và bảng xếp hạng được ghi nhận.
+        # English: Other rule class: PBs and leaderboards are not recorded.
+        stats.other_rule = Nhóm luật khác: PB và bảng xếp hạng không được ghi nhận.
+
+    # Controls
+        # English: More Options
+        stats.more_options = Tùy chọn khác
+            # English: Open additional stats actions.
+            stats.more_options.tooltip = Mở các hành động thống kê bổ sung.
+        # English: Customize Stats
+        stats.customize = Tùy chỉnh số liệu thống kê
+
+    # Replay
+        # English: Replay
+        stats.replay = Phát lại
+        # English: Practice branch replays cannot be saved to the library.
+        stats.replay_protected = Không thể lưu bản phát lại của nhánh thực hành vào thư viện.
+        # English: Replay data is not available yet.
+        stats.replay_unavailable = Dữ liệu phát lại chưa có sẵn.
+        # English: Save Replay
+        stats.save_replay = Lưu bản phát lại
+        # English: No loaded replay can be saved.
+        stats.no_replay = Không thể lưu bản phát lại đã tải.
+        # English: Failed to save replay: {error}
+        stats.save_replay_failed = Không lưu được bản phát lại: {error}
+        # English: This replay is already saved in the library.
+        stats.replay_already_saved = Bản phát lại này đã được lưu trong thư viện.
+        # English: Practice branch replays cannot be saved.
+        stats.replay_protected_short = Không thể lưu các bản phát lại của nhánh thực hành.
+
+    # More Options
+        # English: Copy Stats to Clipboard
+        stats.copy = Sao chép thống kê vào bộ nhớ tạm
+        # English: Copy Stats as Code Block
+        stats.copy_code = Sao chép thống kê dạng khối mã
+        # English: Always on Top
+        stats.always_on_top_action = Luôn ở trên cùng
+        # English: Copy From Preset
+        stats.copy_from_preset = Sao chép từ cài sẵn
+        # English: Default
+        stats.default = Mặc định
+        # English: Quick-Select Presets
+        stats.quick_presets = Cài đặt trước chọn nhanh
+        # English: Send to LlamaSweeper...
+        stats.send_llama = Gửi tới LlamaSweeper...
+        # English: ZiNi Explorer
+        stats.zini_explorer = Trình khám phá ZiNi
+        # English: Board Editor
+        stats.board_editor = Trình chỉnh sửa bàn
+        # English: (No stats to copy for preset '{preset_name}')
+        stats.no_preset_copy = (Không có số liệu thống kê nào để sao chép cho giá trị đặt trước '{preset_name}')
+        # English: (No stats to copy)
+        stats.no_copy = (Không có số liệu thống kê để sao chép)
+        # English: Replay link copied to clipboard.
+        stats.replay_link_copied = Đã sao chép liên kết phát lại vào khay nhớ tạm.
+
+    # Stat Labels
+        # English: Play Streak (Daily)
+        stat.daily_play_streak = Chuỗi ngày chơi (Hằng ngày)
+        # English: Win Streak (Daily)
+        stat.daily_win_streak = Chuỗi thắng (Hằng ngày)
+        # Translators: R Time is the precise board-timer result. Est R Time estimates the final time for a lost run from its solving pace.
+        # English: R Time
+        stat.time = Thời gian
+        # English: Est R Time
+        stat.projected_time = Thời gian ước tính
+        # Translators: L/R/D/T values are reveal/flag/chord/total clicks. C/Crd/T values are other wasted clicks/failed chords/total wasted clicks.
+        # English: Clicks (L/R/D/T)
+        stat.clicks = Số nhấp chuột (L/R/D/T)
+        # English: Wasted Clicks (C/Crd/T)
+        stat.wasted_clicks = Số lần nhấp bị lãng phí (C/Crd/T)
+        # English: Flags
+        stat.flags = Cờ
+        # English: Chords
+        stat.chords = Lần mở nhanh
+        # English: Failed Chords
+        stat.failed_chords = Lần mở nhanh thất bại
+        # English: Effective Clicks
+        stat.effective_clicks = Số nhấp chuột hiệu quả
+        # English: Misflags
+        stat.misflags = Cờ sai
+        # Translators: 3BV is a standard proper metric name: the minimum reveal-click count needed to solve a board without flags or chords. Do not expand or translate the acronym in labels.
+        # English: 3BV
+        stat.threebv = 3BV
+        # English: 3BV/s
+        stat.threebv_s = 3BV/s
+        # English: Efficiency
+        stat.efficiency = Hiệu quả
+        # English: IOE
+        stat.ioe = IOE
+        # English: IOS
+        stat.ios = IOS
+        # English: RQP
+        stat.rqp = RQP
+        # English: Correctness
+        stat.correctness = Tính đúng đắn
+        # English: Throughput
+        stat.throughput = Thông lượng
+        # English: CeS
+        stat.ces = CeS
+        # English: IoME
+        stat.iome = IoME
+        # English: Cl
+        stat.cl = Cl
+        # English: Ce
+        stat.ce = Ce
+        # English: QG
+        stat.qg = QG
+        # English: STNB
+        stat.stnb = STNB
+        # English: MOV
+        stat.mov = MOV
+        # English: OBV
+        stat.obv = OBV
+        # English: SAO
+        stat.sao = SAO
+        # Translators: An opening is a connected zero-tile region revealed as one cascade. An island is a separated group of numbered tiles not touching any opening.
+        # English: Ops
+        stat.openings = Vùng mở trống
+        # English: Isls
+        stat.islands = Đảo
+        # English: Path
+        stat.path = Đường dẫn
+        # Translators: The Zini family and its derived abbreviations are established metric names. Do not translate the names; preserve each label's spelling and punctuation.
+        # English: Zini
+        stat.zini = Zini
+        # English: H.Zini
+        stat.hzini = H.Zini
+        # English: 8-Way Zini
+        stat.eight_way_gzini = 8G.Zini
+        # English: ZNE
+        stat.zne = ZNE
+        # English: ZNT
+        stat.znt = ZNT
+        # English: HZNE
+        stat.hzne = HZNE
+        # English: HZNT
+        stat.hznt = HZNT
+        # English: 8-Way ZNE
+        stat.eight_way_gzne = 8G.ZNE
+        # English: 8-Way ZNT
+        stat.eight_way_gznt = 8G.ZNT
+        # English: 100C.Zini
+        stat.chain100_zini = 100C.Zini
+        # English: 100C.ZNE
+        stat.chain100_zne = 100C.ZNE
+        # English: 100C.ZNT
+        stat.chain100_znt = 100C.ZNT
+        # English: Current Win Streak
+        stat.current_streak = Chuỗi thắng hiện tại
+        # English: Mastery
+        stat.mastery = Làm chủ
+        # English: Avg Time
+        stat.avg_time = Thời gian trung bình
+        # English: Avg 3BV/s
+        stat.avg_3bvs = Trung bình 3BV/s
+        # English: PB Time
+        stat.pb_time = Thời gian PB
+        # English: PB 3BV/s
+        stat.pb_3bvs = 3BV/s PB
+        # English: PB Efficiency
+        stat.pb_ioe = Hiệu suất PB
+        # English: NF PB Time
+        stat.nf_pb_time = Thời gian PB NF
+        # English: NF PB 3BV/s
+        stat.nf_pb_3bvs = 3BV/s PB NF
+        # English: NF PB Efficiency
+        stat.nf_pb_ioe = Hiệu suất PB NF
+        # English: Seed
+        stat.seed_code = Mã tạo bàn
+
+    # Stat Tooltips
+        # English: How long a run has taken in seconds.
+        stat.time.tooltip = Thời gian chạy tính bằng giây.
+        # English: Estimated final time if you keep solving at the same 3BV/s rate.
+        stat.projected_time.tooltip = Thời gian hoàn thành dự kiến nếu bạn tiếp tục giải với cùng tốc độ 3BV/s.
+        # English: Breakdown of reveal clicks, flag clicks, chord clicks, and total clicks.
+        stat.clicks.tooltip = Chi tiết số lần nhấp mở ô, cắm cờ, mở nhanh và tổng số lần nhấp.
+        # English: Clicks that did not reveal, flag, or otherwise advance the solve.
+        stat.wasted_clicks.tooltip = Các lần nhấp không mở ô, cắm cờ hoặc giúp giải bàn.
+        # English: How many flags you placed during the run.
+        stat.flags.tooltip = Số lá cờ bạn đã cắm trong lượt chơi.
+        # English: Successful chording actions that revealed nearby tiles.
+        stat.chords.tooltip = Hành động mở nhanh thành công đã mở các ô gần đó.
+        # English: Failed chord attempts.
+        stat.failed_chords.tooltip = Số lần thử mở nhanh thất bại.
+        # English: Clicks that changed the board state.
+        stat.effective_clicks.tooltip = Các lần nhấp làm thay đổi trạng thái bàn.
+        # English: Flags you removed after placing them.
+        stat.misflags.tooltip = Các lá cờ bạn đã gỡ sau khi cắm.
+        # English: 3BV is the minimum number of reveal clicks required to solve the board without flagging or chording.
+        stat.threebv.tooltip = 3BV là số lần nhấp mở ô tối thiểu cần để giải bàn mà không cắm cờ hoặc mở nhanh.
+        # English: 3BV/s measures solving speed: 3BV solved per second. Higher is better.
+        stat.threebv_s.tooltip = 3BV/s đo tốc độ giải: 3BV giải được mỗi giây. Cao hơn là tốt hơn.
+        # English: 3BV gained per click. It is possible to exceed 100% with chording. Higher is better.
+        stat.efficiency.tooltip = 3BV đạt được mỗi lần nhấp chuột. Có thể vượt quá 100% với mở nhanh. Cao hơn là tốt hơn.
+        # English: IOE (Index of Efficiency) is efficiency shown as a decimal ratio. Higher is better.
+        stat.ioe.tooltip = IOE (Chỉ số Hiệu suất) là hiệu suất được biểu thị dưới dạng tỷ lệ thập phân. Cao hơn là tốt hơn.
+        # English: IOS (Index of Speed) compares 3BV against time on a log scale. Higher is better.
+        stat.ios.tooltip = IOS (Chỉ số tốc độ) so sánh 3BV với thời gian trên thang log. Cao hơn là tốt hơn.
+        # English: RQP (Rapport Qualite Prix) is a balanced measure of speed using both time and 3BV. Lower is better.
+        stat.rqp.tooltip = RQP (Rapport Qualité-Prix) là chỉ số cân bằng tốc độ dựa trên thời gian và 3BV. Thấp hơn là tốt hơn.
+        # English: Fraction of your clicks that effectively changed the board. Higher is better.
+        stat.correctness.tooltip = Tỷ lệ nhấp chuột của bạn đã thay đổi bảng một cách hiệu quả. Cao hơn là tốt hơn.
+        # English: 3BV gained per effective click. Higher is better.
+        stat.throughput.tooltip = 3BV đạt được trên mỗi nhấp chuột hiệu quả. Cao hơn là tốt hơn.
+        # English: CeS (effective clicks per second) is board-changing clicks per second. Higher is better.
+        stat.ces.tooltip = CeS (số lần nhấp chuột hiệu quả mỗi giây) là số lần nhấp chuột thay đổi bảng mỗi giây. Cao hơn là tốt hơn.
+        # English: IoME (Index of Moving Efficiency) is mouse path divided by 3BV. Lower is better.
+        stat.iome.tooltip = IoME (Chỉ số Hiệu quả Di chuyển) là đường dẫn chuột chia cho 3BV. Thấp hơn là tốt hơn.
+        # English: Cl (click rate) is the rate of total clicks per second.
+        stat.cl.tooltip = Cl (tỷ lệ nhấp chuột) là tỷ lệ của tổng số lần nhấp chuột mỗi giây.
+        # English: Ce is the number of effective, board-changing clicks. CeS is the per-second rate.
+        stat.ce.tooltip = Ce là số lần nhấp chuột thay đổi bảng hiệu quả. CeS là tốc độ mỗi giây.
+        # English: Clusters of empty zero-cells that expand from one reveal.
+        stat.openings.tooltip = Các cụm ô trống lan ra sau một lần mở.
+        # English: Separated groups of number cells that do not touch an opening.
+        stat.islands.tooltip = Các nhóm ô số tách rời, không chạm vào vùng mở trống.
+        # English: Total mouse distance traveled during the run by pixel.
+        stat.path.tooltip = Tổng khoảng cách chuột đã di chuyển trong quá trình chạy theo pixel.
+        # English: MOV (movement speed) is mouse travel speed during the run.
+        stat.mov.tooltip = MOV (tốc độ di chuyển) là tốc độ di chuyển của chuột trong quá trình chạy.
+        # English: QG (Quality Grade) is a balanced measure of speed using time and 3BV. Lower is better.
+        stat.qg.tooltip = QG (Cấp chất lượng) là thước đo cân bằng giữa tốc độ sử dụng thời gian và 3BV. Thấp hơn là tốt hơn.
+        # English: STNB (Shiti niu bi) is a balanced speed rating for standard boards. Higher is better.
+        stat.stnb.tooltip = STNB (Shiti niu bi) là chỉ số tốc độ cân bằng cho các kích thước bàn chuẩn. Cao hơn là tốt hơn.
+        # English: OBV (Optimized Board Value) estimates difficulty from layout, openings, and 3BV.
+        stat.obv.tooltip = OBV (Giá trị bảng được tối ưu hóa) ước tính độ khó từ bố cục, mở và 3BV.
+        # English: SAO (solving ability) combines movement speed with effective-click speed. Higher is better.
+        stat.sao.tooltip = SAO (khả năng giải quyết) kết hợp tốc độ di chuyển với tốc độ nhấp chuột hiệu quả. Cao hơn là tốt hơn.
+        # English: Greedy Zini estimates the clicks needed to solve the board with flagging and chording.
+        stat.zini.tooltip = Greedy Zini ước tính số lần nhấp chuột cần thiết để giải quyết bảng bằng cách gắn cờ và mở nhanh.
+        # English: H.Zini (Human Zini) opens all zero areas first, then chords from revealed cells.
+        stat.hzini.tooltip = H.Zini (Human Zini) mở tất cả vùng 0 trước, sau đó mở nhanh từ các ô đã mở.
+        # English: 8-Way Zini is the best Greedy Zini value across all eight tie-break directions.
+        stat.eight_way_gzini.tooltip = 8G.Zini là kết quả Greedy Zini tốt nhất trong tám hướng phân xử hòa.
+        # English: ZNE (Zini Efficiency) is Zini divided by total click count. Higher is better.
+        stat.zne.tooltip = ZNE (Zini Hiệu quả) là Zini chia cho tổng số lần nhấp chuột. Cao hơn là tốt hơn.
+        # English: ZNT (Zini Throughput) is Zini divided by effective click count. Higher is better.
+        stat.znt.tooltip = ZNT (Zini Thông lượng) bằng Zini chia cho số lần nhấp hiệu quả. Cao hơn là tốt hơn.
+        # English: HZNE (Human ZiNi Efficiency) is H.ZiNi divided by total clicks. Higher is better.
+        stat.hzne.tooltip = HZNE (Con người ZiNi Hiệu suất) là H.ZiNi chia cho tổng số lần nhấp chuột. Cao hơn là tốt hơn.
+        # English: HZNT (Human ZiNi Throughput) is H.ZiNi divided by effective clicks. Higher is better.
+        stat.hznt.tooltip = HZNT (Thông lượng con người ZiNi) bằng H.ZiNi chia cho số nhấp chuột hiệu quả. Cao hơn là tốt hơn.
+        # English: 8-Way ZNE is 8-Way Greedy Zini divided by total click count. Higher is better.
+        stat.eight_way_gzne.tooltip = 8G.ZNE là 8G.Zini chia cho tổng số lần nhấp. Cao hơn là tốt hơn.
+        # English: 8-Way ZNT is 8-Way Greedy Zini divided by effective click count. Higher is better.
+        stat.eight_way_gznt.tooltip = 8G.ZNT là 8G.Zini chia cho số lần nhấp hiệu quả. Cao hơn là tốt hơn.
+        # English: 100C.Zini is a stronger estimate produced by LlamaSweeper's 100Chain algorithm across 100 seeded chain-priority runs.
+        stat.chain100_zini.tooltip = 100C.Zini là ước tính mạnh hơn được tạo ra bởi thuật toán 100Chain của LlamaSweeper trên 100 lần chạy ưu tiên chuỗi dùng mã tạo bàn.
+        # English: 100C.ZNE is 100Chain Zini divided by total click count. Higher is better.
+        stat.chain100_zne.tooltip = 100C.ZNE là 100Chain Zini chia cho tổng số lần nhấp chuột. Cao hơn là tốt hơn.
+        # English: 100C.ZNT is 100Chain Zini divided by effective click count. Higher is better.
+        stat.chain100_znt.tooltip = 100C.ZNT là 100Chain Zini chia cho số lần nhấp chuột hiệu quả. Cao hơn là tốt hơn.
+        # English: Wins in a row on a given difficulty.
+        stat.current_streak.tooltip = Thắng liên tiếp ở độ khó nhất định.
+        # English: Wins in your last 100 streak-eligible games.
+        stat.mastery.tooltip = Thắng trong 100 trận đấu đủ điều kiện liên tiếp gần đây nhất của bạn.
+        # English: Average clear time across the last 100 streak-eligible wins.
+        stat.avg_time.tooltip = Thời gian hoàn thành trung bình trong 100 trận thắng đủ điều kiện liên tiếp gần đây nhất.
+        # English: Average 3BV per second across the last 100 streak-eligible wins. Higher is better.
+        stat.avg_3bvs.tooltip = Trung bình 3BV mỗi giây trong 100 trận thắng đủ điều kiện liên tiếp gần đây nhất. Cao hơn là tốt hơn.
+        # English: Your fastest eligible clear time.
+        stat.pb_time.tooltip = Thời gian đủ điều kiện nhanh nhất của bạn.
+        # English: Your fastest eligible 3BV-per-second pace.
+        stat.pb_3bvs.tooltip = Tốc độ 3BV mỗi giây đủ điều kiện nhanh nhất của bạn.
+        # English: Your best eligible efficiency for this rule class.
+        stat.pb_ioe.tooltip = Hiệu suất đủ điều kiện tốt nhất của bạn cho loại quy tắc này.
+        # English: Your fastest eligible win without placing flags.
+        stat.nf_pb_time.tooltip = Chiến thắng đủ điều kiện nhanh nhất của bạn mà không cần đặt cờ.
+        # English: Your best eligible 3BV/s win without placing flags.
+        stat.nf_pb_3bvs.tooltip = Mức 3BV/s cao nhất trong một ván thắng hợp lệ không cắm cờ.
+        # English: Your best eligible efficiency without placing flags.
+        stat.nf_pb_ioe.tooltip = Hiệu suất đủ điều kiện tốt nhất của bạn mà không cần đặt cờ.
+        # English: Code that you can use to regenerate the board.
+        stat.seed_code.tooltip = Mã mà bạn có thể sử dụng để tạo lại bảng.
+
+    # Stat Categories
+        # English: General
+        stat.category.general = Chung
+        # English: Click Stats
+        stat.category.clicks = Thống kê lần nhấp
+        # English: Performance
+        stat.category.performance = Hiệu suất
+        # English: Misc.
+        stat.category.misc = Linh tinh.
+        # English: Board Analysis
+        stat.category.board = Phân tích bảng
+        # English: Advanced Metrics
+        stat.category.advanced = Số liệu nâng cao
+        # English: Custom
+        stat.category.custom = Tùy chỉnh
+
+# Inputs and Hotkeys
+    # Interface
+        # English: Double-click a hotkey cell to change it. Leave empty to disable. Use Capture Mouse/Wheel to bind mouse buttons or scroll. Reveal and chord may share the same binding. Chord also supports MouseLeft+MouseRight.
+        hotkey.instructions = Nhấp đúp vào một ô phím tắt để thay đổi. Để trống để tắt. Dùng Ghi nhận chuột/cuộn để gán nút chuột hoặc con lăn. Mở ô và mở nhanh có thể dùng chung một phím. Mở nhanh cũng hỗ trợ MouseLeft+MouseRight.
+        # English: Reset to Defaults
+        hotkey.reset_defaults = Đặt lại về mặc định
+        # English: Add 3rd Option
+        hotkey.add_third = Thêm tùy chọn thứ 3
+        # English: Enable a third hotkey option for each action
+        hotkey.add_third.tooltip = Bật phím tắt thứ ba cho mỗi hành động
+        # English: Inputs
+        hotkey.category.inputs = Thao tác
+        # English: Replay
+        hotkey.category.replay = Phát lại
+        # English: Hotkeys
+        hotkey.category.hotkeys = Phím tắt
+        # English: Other
+        hotkey.category.other = Khác
+        # English: Action
+        hotkey.column.action = Hành động
+        # English: Primary
+        hotkey.column.primary = Chính
+        # English: Alt
+        hotkey.column.alt = Alt
+        # English: Third
+        hotkey.column.third = Thứ ba
+        # English: Description
+        hotkey.column.description = Mô tả
+        # English: Edit {key_type} Hotkey for {action}
+        hotkey.edit_title = Sửa phím tắt {key_type} cho {action}
+        # English: Invalid Hotkey
+        hotkey.invalid = Phím tắt không hợp lệ
+        # English: This hotkey is already assigned to another key type for this action.
+        hotkey.duplicate_same_action = Phím tắt này đã được gán cho một loại phím khác của cùng hành động.
+        # English: Invalid Hotkey Sequence
+        hotkey.invalid_sequence = Chuỗi phím tắt không hợp lệ
+        # English: You entered a sequence of keys (e.g. '1, 2').\n\nTo set a hotkey that uses multiple keys, hold all desired keys (such as Ctrl, Shift, Alt, and a letter/number) at the same time when setting it.\n\nFor example, to set Ctrl+2, hold the Ctrl key and the 2 key together, then release.
+        hotkey.invalid_sequence.message = Bạn đã nhập một chuỗi phím (ví dụ: '1, 2').\n\nĐể đặt phím tắt dùng nhiều phím, hãy giữ đồng thời tất cả phím mong muốn (như Ctrl, Shift, Alt và một chữ cái hoặc số).\n\nVí dụ: để đặt Ctrl+2, hãy giữ Ctrl và phím 2 cùng lúc rồi thả ra.
+        # English: Hotkey Conflict
+        hotkey.conflict = Xung đột phím tắt
+        # English: The hotkey '{hotkey}' is already assigned to:\n{action} ({key_type})\n\nPlease choose a different hotkey.
+        hotkey.conflict.message = Phím tắt '{hotkey}' đã được gán cho:\n{action} ({key_type})\n\nVui lòng chọn phím tắt khác.
+        # English: Reset Hotkeys
+        hotkey.reset_title = Đặt lại phím tắt
+        # English: Are you sure you want to reset all hotkeys to their default values?
+        hotkey.reset_confirm = Bạn có chắc muốn đặt lại tất cả phím tắt về mặc định không?
+        # English: Press a key combo, or use Capture Mouse/Wheel for mouse buttons and scroll:
+        hotkey.edit_instructions = Nhấn tổ hợp phím hoặc dùng Ghi nhận chuột/cuộn cho nút chuột và con lăn:
+        # English: Press a key combo, use Capture Mouse/Wheel, or enable classic L+R chord (hold right and click left).
+        hotkey.edit_chord_instructions = Nhấn tổ hợp phím, dùng Ghi nhận chuột/cuộn, hoặc bật mở nhanh L+R cổ điển (giữ nút phải rồi nhấp nút trái).
+        # English: Mouse: None
+        hotkey.mouse_none = Chuột: Không gán
+        # English: Mouse: {value}
+        hotkey.mouse_value = Chuột: {value}
+        # English: Mouse: waiting...
+        hotkey.mouse_waiting = Chuột: chờ...
+        # English: Mouse: waiting... (or check Classic L+R)
+        hotkey.mouse_waiting_chord = Chuột: đang chờ... (hoặc chọn L+R cổ điển)
+        # English: Capture Mouse/Wheel
+        hotkey.capture_mouse = Ghi nhận chuột/cuộn
+        # English: Classic L+R chord (hold right, click left)
+        hotkey.classic_lr = Mở nhanh L+R cổ điển (giữ phải, nhấp trái)
+        # English: Stores chord on MouseLeft, but only triggers when MouseRight is held.
+        hotkey.classic_lr.tooltip = Gán mở nhanh cho MouseLeft nhưng chỉ kích hoạt khi đang giữ MouseRight.
+        # English: Reveal
+        hotkey.clear = Mở ô
+
+    # Hotkey Actions
+        # English: Beginner
+        hotkey.beginner = Dễ
+        # English: Switch to Beginner difficulty
+        hotkey.beginner.description = Chuyển sang độ khó Dễ
+        # English: Intermediate
+        hotkey.intermediate = Trung bình
+        # English: Switch to Intermediate difficulty
+        hotkey.intermediate.description = Chuyển sang độ khó Trung bình
+        # English: Expert
+        hotkey.expert = Khó
+        # English: Switch to Expert difficulty
+        hotkey.expert.description = Chuyển sang độ khó Khó
+        # English: Restart
+        hotkey.restart = Khởi động lại
+        # English: Restart current game
+        hotkey.restart.description = Khởi động lại trò chơi hiện tại
+        # English: Main Hub
+        hotkey.main_hub = Trung tâm chính
+        # English: Open Main Hub
+        hotkey.main_hub.description = Mở trung tâm chính
+        # English: Options
+        hotkey.options = Tùy chọn
+        # English: Open settings in Main Hub
+        hotkey.options.description = Mở cài đặt trong Main Hub
+        # English: Inputs and Hotkeys
+        hotkey.hotkeys = Thao tác và phím tắt
+        # English: Open inputs and hotkeys in Main Hub
+        hotkey.hotkeys.description = Mở mục Thao tác và phím tắt trong Trung tâm
+        # English: Reveal a tile
+        hotkey.clear.description = Mở một ô
+        # English: Flag
+        hotkey.flag = Cắm cờ
+        # English: Toggle a flag
+        hotkey.flag.description = Đổi trạng thái cờ
+        # English: Chord
+        hotkey.chord = Mở nhanh (Chord)
+        # Translators: "Chord" has the same Minesweeper-specific meaning described in Game Settings above.
+        # English: Chord (reveal around a number)
+        hotkey.chord.description = Mở nhanh (mở các ô quanh một ô số)
+        # English: Stats
+        hotkey.stats = Thống kê
+        # English: Open statistics window
+        hotkey.stats.description = Mở cửa sổ thống kê
+        # English: Copy Seed
+        hotkey.copy_seed = Sao chép mã tạo bàn
+        # English: Copy seed to clipboard
+        hotkey.copy_seed.description = Sao chép mã tạo bàn vào bộ nhớ tạm
+        # English: Load Seed
+        hotkey.load_seed = Nạp mã tạo bàn
+        # English: Load seed from clipboard
+        hotkey.load_seed.description = Nạp mã tạo bàn từ bộ nhớ tạm
+        # English: Replay Seed
+        hotkey.replay_seed = Chơi lại mã tạo bàn
+        # English: Replay current seed
+        hotkey.replay_seed.description = Chơi lại mã tạo bàn hiện tại
+        # English: Play Last Replay
+        hotkey.play_last_replay = Phát bản gần nhất
+        # English: Play last replay
+        hotkey.play_last_replay.description = Phát bản ghi gần nhất
+        # English: Replay Step Back
+        hotkey.replay_step_back = Lùi một bước phát lại
+        # English: Replay step back
+        hotkey.replay_step_back.description = Lùi một bước trong bản phát lại
+        # English: Replay Step Forward
+        hotkey.replay_step_forward = Tiến một bước phát lại
+        # English: Replay step forward
+        hotkey.replay_step_forward.description = Tiến một bước trong bản phát lại
+        # English: Replay to Start
+        hotkey.replay_to_start = Về đầu bản phát lại
+        # English: Replay go to beginning
+        hotkey.replay_to_start.description = Phát lại từ đầu
+        # English: Replay to End
+        hotkey.replay_to_end = Đến cuối bản phát lại
+        # English: Replay go to end
+        hotkey.replay_to_end.description = Phát lại đến hết
+        # English: Replay Play/Pause
+        hotkey.replay_play_pause = Phát/Tạm dừng
+        # English: Replay play/pause
+        hotkey.replay_play_pause.description = Phát lại/tạm dừng
+        # English: Copy Board Image
+        hotkey.copy_board_image = Sao chép ảnh bàn chơi
+        # English: Copy board as image to clipboard
+        hotkey.copy_board_image.description = Sao chép bàn chơi thành ảnh vào bộ nhớ tạm
+        # English: All-time Stats
+        hotkey.all_time_stats = Thống kê tổng
+        # English: Open All-time Statistics
+        hotkey.all_time_stats.description = Mở thống kê tổng
+        # English: Probability Overlay
+        hotkey.probability_overlay = Lớp phủ xác suất
+        # English: Toggle probability overlay
+        hotkey.probability_overlay.description = Bật/tắt lớp xác suất
+        # English: Zoom In
+        hotkey.zoom_in = Phóng to
+        # English: Zoom in (increase tile size)
+        hotkey.zoom_in.description = Phóng to (tăng kích thước ô)
+        # English: Zoom Out
+        hotkey.zoom_out = Thu nhỏ
+        # English: Zoom out (decrease tile size)
+        hotkey.zoom_out.description = Thu nhỏ (giảm kích thước ô)
+        # English: Cluster Highlight
+        hotkey.cluster_highlight = Đánh dấu cụm
+        # English: Highlight hovered frontier cluster
+        hotkey.cluster_highlight.description = Đánh dấu cụm đường biên đang được trỏ vào
+        # English: Draw Mode Hold
+        hotkey.draw_mode_hold = Giữ chế độ vẽ
+        # English: Hold to draw highlights on board
+        hotkey.draw_mode_hold.description = Giữ để vẽ phần đánh dấu trên bàn
+        # English: Draw Mode Toggle
+        hotkey.draw_mode_toggle = Chuyển đổi chế độ vẽ
+        # English: Toggle draw mode
+        hotkey.draw_mode_toggle.description = Bật/tắt chế độ vẽ
+
+# Game Modes
+
+# Replay
+
+# Progression
+    # Main Hub
+        # English: Main Hub
+        hub.main = Trung tâm chính
+        # English: Loading...
+        hub.loading = Đang tải...
+        # English: TODAY
+        hub.today = HÔM NAY
+        # English: Balance
+        hub.balance = Số dư
+        # English: Coins
+        hub.coins = Tiền xu
+        # Translators: {count} is a number. This localization system currently has no automatic plural-form selection.
+        # English: {count} Coins
+        hub.coins_value = {count} Tiền xu
+        # English: XP
+        hub.xp = XP
+        # English: Level {level}
+        hub.level = Cấp độ {level}
+        # English: Level
+        hub.level_label = Cấp độ
+        # English: {xp} XP left to Level {level}
+        hub.xp_left = {xp} XP còn lại để lên cấp {level}
+        # English: {current} / {target} XP
+        hub.xp_fraction = {current} / {target} XP
+        # English: \n\nLevel up: {old} -> {new}
+        hub.level_up_suffix = \n\nTăng cấp: {old} -> {new}
+        # English: Refreshes in: --
+        hub.refreshes_placeholder = Làm mới trong: --
+        # English: Refreshes in {minutes}m
+        hub.refreshes_minutes = Làm mới sau {minutes}m
+        # English: Refreshes in {hours}h {minutes}m
+        hub.refreshes_hours_minutes = Làm mới sau {hours}h {minutes}m
+        # English: All-Time Snapshot
+        hub.all_time_snapshot = Tóm tắt thống kê tổng
+        # English: Daily Runs
+        hub.daily_runs = Thử thách hằng ngày
+        # English: Failed
+        hub.status.failed = Thất bại
+
+        # Navigation
+            # English: Home
+            hub.nav.home = Trang chủ
+            # English: All-Time Stats
+            hub.nav.all_time_stats = Thống kê tổng
+            # English: Replays
+            hub.nav.replays = Bản phát lại
+            # English: Appearance
+            hub.nav.appearance = Giao diện
+            # English: Settings
+            hub.nav.settings = Cài đặt
+            # English: Leaderboards
+            hub.nav.leaderboards = Bảng xếp hạng
+            # English: Progression
+            hub.nav.progression = Tiến trình
+
+        # Actions
+            # English: Delete
+            hub.action.delete = Xóa
+            # English: Dismiss
+            hub.action.dismiss = Bỏ qua
+            # English: Play
+            hub.action.play = Chơi
+            # English: Refresh
+            hub.action.refresh = Làm mới
+            # English: See Replay
+            hub.action.see_replay = Xem phát lại
+
+        # Discord
+            # English: Join the Discord
+            hub.discord.title = Tham gia Discord
+            # English: Community Server
+            hub.discord.subtitle = Máy chủ cộng đồng
+            # English: Share feedback, report bugs, follow updates, and chat with other players.
+            hub.discord.body = Chia sẻ phản hồi, báo lỗi, theo dõi cập nhật và trò chuyện với những người chơi khác.
+            # English: Open Discord
+            hub.discord.open = Mở Discord
+
+        # Daily Runs
+            # English: Play today to start your streak.
+            hub.daily.play_today = Chơi hôm nay để bắt đầu chuỗi ngày của bạn.
+            # English: {count} streak
+            hub.daily.streak = Chuỗi {count} ngày
+            # English: - streak
+            hub.daily.streak_unknown = Chuỗi - ngày
+            # English: Available
+            hub.daily.available = Khả dụng
+            # English: Unavailable
+            hub.daily.unavailable = Không khả dụng
+            # English: Daily data unavailable.
+            hub.daily.unavailable_status = Không có dữ liệu thử thách hôm nay.
+            # English: Done
+            hub.daily.done = Xong
+            # English: Recorded for today.
+            hub.daily.recorded = Đã ghi nhận hôm nay.
+            # English: Resume your active run.
+            hub.daily.resume = Tiếp tục lượt chơi đang diễn ra.
+            # English: Keep your daily streak moving.
+            hub.daily.keep_streak = Hãy duy trì chuỗi thử thách hằng ngày của bạn.
+
+            # English: XP/Coins
+            hub.reward.xp_coins = XP/Tiền xu
+
+        # Leaderboards
+            # English: Steam Leaderboards
+            hub.leaderboards = Bảng xếp hạng Steam
+            # English: Player
+            hub.leaderboards.player = Người chơi
+            # English: Score
+            hub.leaderboards.score = Điểm
+            # English: Time
+            hub.leaderboards.metric.time = Thời gian
+            # Translators: These are rule-profile names, not appearance themes. NG means No-Guess.
+            # English: Classic
+            hub.leaderboards.profile.classic = Cổ điển
+            # English: NG Classic
+            hub.leaderboards.profile.ng_classic = NG Cổ điển
+            # English: Custom
+            hub.leaderboards.profile.custom = Tùy chỉnh
+            # English: Recursive
+            hub.leaderboards.profile.recursive = Đệ quy
+            # English: Recursive+
+            hub.leaderboards.profile.recursive_plus = Đệ quy+
+            # English: Worse
+            hub.leaderboards.profile.worse = Tệ hơn
+            # English: Global
+            hub.leaderboards.scope.global = Toàn cầu
+            # English: Around Me
+            hub.leaderboards.scope.around_me = Xung quanh tôi
+            # English: Friends
+            hub.leaderboards.scope.friends = Bạn bè
+            # English: View:
+            leaderboards.view = Xem:
+            # English: Select a category to view leaderboards.
+            hub.leaderboards.select_category = Chọn một danh mục để xem bảng xếp hạng.
+            # English: Prev {count}
+            hub.leaderboards.prev = Trước {count}
+            # English: Next {count}
+            hub.leaderboards.next = Tiếp theo {count}
+            # English: XP Level
+            hub.leaderboards.xp_level = Cấp XP
+            # English: Steam integration unavailable: {detail}
+            hub.leaderboards.steam_unavailable_detail = Steam tích hợp không khả dụng: {detail}
+            # English: Steam is not initialized. {detail}
+            hub.leaderboards.steam_not_initialized_detail = Steam chưa được khởi tạo. {detail}
+            # English: Steam is not initialized. Launch the game through Steam or with steam_appid.txt.
+            hub.leaderboards.steam_not_initialized = Steam chưa được khởi tạo. Khởi chạy trò chơi thông qua Steam hoặc bằng steam_appid.txt.
+            # English: Steam unavailable
+            hub.leaderboards.steam_unavailable = Steam không có sẵn
+            # English: Failed to load leaderboards.
+            hub.leaderboards.load_failed = Không tải được bảng xếp hạng.
+            # English: Loaded with {count} error(s).
+            hub.leaderboards.loaded_with_errors = Đã tải với {count} lỗi.
+            # English: Showing friend entries
+            hub.leaderboards.showing_friends = Đang hiện thành tích của bạn bè
+            # English: Showing entries around your rank
+            hub.leaderboards.showing_around_rank = Hiển thị các mục xung quanh thứ hạng của bạn
+            # English: Showing {start}-{end} of {total}
+            hub.leaderboards.showing_range = Đang hiển thị {start}-{end} trong tổng số {total}
+            # English: Unknown
+            hub.leaderboards.unknown_player = Không rõ
+            # English: Your rank: -
+            hub.leaderboards.rank_empty = Thứ hạng của bạn: -
+            # English: Your rank: unavailable
+            hub.leaderboards.rank_unavailable = Thứ hạng của bạn: không khả dụng
+            # English: Your rank: #{rank} of {total} (Top {percent}%)
+            hub.leaderboards.rank_of_total = Thứ hạng của bạn: #{rank} trên {total} (Top {percent}%)
+            # English: Your rank: unranked of {total}
+            hub.leaderboards.rank_unranked_total = Thứ hạng của bạn: chưa được xếp hạng trong số {total}
+            # English: Your rank: #{rank}
+            hub.leaderboards.rank_only = Thứ hạng của bạn: #{rank}
+
+        # Replay
+            # English: Failed to load replay library: {detail}
+            hub.replay.load_failed = Không tải được thư viện phát lại: {detail}
+
+        # Settings
+            # English: Loading settings...
+            hub.settings.loading = Đang tải cài đặt...
+            # English: Failed to load settings: {detail}
+            hub.settings.load_failed = Không tải được cài đặt: {detail}
+
+        # All-Time Stats
+            # English: Progression
+            hub.stats.section.progression = Tiến trình
+            # English: Game Overview
+            hub.stats.section.game_overview = Tổng quan trò chơi
+            # English: Statistics
+            hub.stats.section.statistics = Thống kê
+            # English: Achievements
+            hub.stats.section.achievements = Thành tích
+            # English: Game Modes
+            hub.stats.section.game_modes = Chế độ chơi
+            # English: Fun Stats
+            hub.stats.section.fun_stats = Thống kê thú vị
+            # English: Games Played
+            hub.stats.games_played = Ván đã chơi
+            # English: Games Won
+            hub.stats.games_won = Ván thắng
+            # English: Games Lost
+            hub.stats.games_lost = Ván thua
+            # English: Win Rate
+            hub.stats.win_rate = Tỷ lệ thắng
+            # English: Total Playtime
+            hub.stats.total_playtime = Tổng thời gian chơi
+            # English: Time on Abandoned Runs
+            hub.stats.abandoned_time = Thời gian trong các ván bỏ dở
+            # English: Play Streak
+            hub.stats.play_streak = Chuỗi ngày chơi
+            # English: Best Play Streak
+            hub.stats.best_play_streak = Chuỗi ngày chơi dài nhất
+            # English: Tiles Revealed
+            hub.stats.tiles_revealed = Ô đã mở
+            # English: Tiles Revealed
+            hub.stats.tiles_cleared = Ô đã dọn
+            # English: Flood Reveals
+            hub.stats.flood_reveals = Lần mở vùng trống
+            # English: Chords
+            hub.stats.chords = Lần mở nhanh
+            # English: Failed Chords
+            hub.stats.failed_chords = Lần mở nhanh thất bại
+            # English: Flags Placed
+            hub.stats.flags_placed = Cờ đã cắm
+            # English: Total Misflags
+            hub.stats.total_misflags = Tổng số cờ sai
+            # English: Total 3BV Solved
+            hub.stats.total_3bv_solved = Tổng 3BV đã giải
+            # English: Reveal Clicks
+            hub.stats.reveal_clicks = Lần nhấp mở ô
+            # English: Flag Clicks
+            hub.stats.flag_clicks = Lần nhấp cắm cờ
+            # English: Chord Clicks
+            hub.stats.chord_clicks = Lần nhấp mở nhanh
+            # English: Total Clicks
+            hub.stats.total_clicks = Tổng số lần nhấp
+            # English: Best Time
+            hub.stats.best_time = Thời gian tốt nhất
+            # English: Best 3BV/s
+            hub.stats.best_3bvs = 3BV/s tốt nhất
+            # English: NF Best Time
+            hub.stats.nf_best_time = Thời gian NF tốt nhất
+            # English: NF Best 3BV/s
+            hub.stats.nf_best_3bvs = 3BV/s NF tốt nhất
+            # English: Best Win Streak
+            hub.stats.best_win_streak = Chuỗi thắng dài nhất
+            # English: Total Time Played
+            hub.stats.total_time_played = Tổng thời gian đã chơi
+            # English: Avg Time
+            hub.stats.avg_time = Thời gian trung bình
+            # English: Avg 3BV/s
+            hub.stats.avg_3bvs = 3BV/s trung bình
+            # English: Avg Efficiency (Overall)
+            hub.stats.avg_efficiency_overall = Hiệu suất trung bình (tổng thể)
+            # English: Perfect Games (100% efficiency)
+            hub.stats.perfect_games = Ván hoàn hảo (hiệu suất 100%)
+            # English: No-Flag Wins
+            hub.stats.no_flag_wins = Ván thắng không cắm cờ
+            # Translators: B/I/E means Beginner/Intermediate/Expert. Keep the abbreviations unless the target community has standard equivalents.
+            # English: Flags Only Time (B/I/E)
+            hub.stats.flags_only_time = Thời gian chỉ cắm cờ (B/I/E)
+            # English: Worse Minesweeper Time (I/E)
+            hub.stats.worse_minesweeper_time = Thời gian Worse Minesweeper (I/E)
+            # English: LTR Timed Score (B/I/E)
+            hub.stats.ltr_timed_score = Điểm theo thời gian LTR (B/I/E)
+            # English: Aim Trainer Timed (B/I/E)
+            hub.stats.aim_trainer_timed = Aim Trainer tính giờ (B/I/E)
+            # English: Aim Trainer Endless (B/I/E)
+            hub.stats.aim_trainer_endless = Aim Trainer Endless (B/I/E)
+            # English: Smiley Clicks
+            hub.stats.smiley_clicks = Lần nhấp mặt cười
+            # English: Runs Abandoned
+            hub.stats.runs_abandoned = Lượt chơi bỏ dở
+            # English: 50/50s Survived
+            hub.stats.fifty_fifty_survived = Lần sống sót qua 50/50
+            # English: Deaths to a 50/50
+            hub.stats.fifty_fifty_deaths = Lần thua do 50/50
+            # English: 50/50 Success Rate
+            hub.stats.fifty_fifty_rate = Tỷ lệ thành công 50/50
+
+        # Appearance
+            # English: Classic
+            hub.appearance.classic = Cổ điển
+            # English: Skin
+            hub.appearance.skin = Giao diện
+            # English: Preview unavailable: tileset image could not be loaded.
+            hub.appearance.preview_unavailable = Không thể xem trước: không tải được ảnh bộ ô.
+            # English: Skin preview sample with flags and covered tiles
+            hub.appearance.preview_sample = Mẫu xem trước giao diện với cờ và ô chưa mở
+            # English: [Selected]
+            hub.appearance.selected_prefix = [Đã chọn]
+            # English:   *
+            hub.appearance.favorite_suffix = *
+            # English: Skins
+            hub.appearance.skins = Giao diện
+            # English: Numbers
+            hub.appearance.numbers = Số
+            # English: Text Number Colors
+            hub.appearance.text_number_colors = Màu văn bản số
+            # English: Draw Numbers as Text
+            hub.appearance.draw_numbers_text = Vẽ số dưới dạng văn bản
+            # English: Delete Skin
+            hub.appearance.delete_skin = Xóa giao diện
+            # English: Delete Imported Skin
+            hub.appearance.delete_imported_skin = Xóa giao diện đã nhập
+            # English: Delete imported skin "{name}"?
+            hub.appearance.delete_confirm = Xóa giao diện đã nhập "{name}"?
+            # English: Failed to delete skin:\n{detail}
+            hub.appearance.delete_failed = Không thể xóa giao diện:\n{detail}
+            # English: The imported skin file could not be found.
+            hub.appearance.imported_missing = Không tìm thấy tệp giao diện đã nhập.
+            # English: Import
+            hub.appearance.import = Nhập
+            # English: Import Skin...
+            hub.appearance.import_skin = Nhập giao diện...
+            # English: Import Skin
+            hub.appearance.import_skin_title = Nhập giao diện
+            # English: Failed to import skin:\n{detail}
+            hub.appearance.import_failed = Không thể nhập giao diện:\n{detail}
+            # English: Skin "{name}" imported successfully.
+            hub.appearance.import_success = Đã nhập giao diện "{name}".
+            # English: A skin named "{name}" already exists. Overwrite?
+            hub.appearance.overwrite_confirm = Đã tồn tại một giao diện có tên "{name}". Ghi đè?
+            # English: Export
+            hub.appearance.export = Xuất
+            # English: Export Light Template
+            hub.appearance.export_light_template = Xuất mẫu sáng
+            # English: Export Dark Template
+            hub.appearance.export_dark_template = Xuất mẫu tối
+            # English: Save Tileset
+            hub.appearance.save_tileset = Lưu bộ ô
+            # English: Source tileset not found:\n{path}
+            hub.appearance.source_missing = Không tìm thấy bộ ô nguồn:\n{path}
+            # English: Tileset saved to:\n{path}
+            hub.appearance.tileset_saved = Đã lưu bộ ô vào:\n{path}
+            # English: Failed to save tileset:\n{detail}
+            hub.appearance.tileset_save_failed = Không thể lưu bộ ô:\n{detail}
+            # English: Reset Colors
+            hub.appearance.reset_colors = Đặt lại màu sắc
+            # English: Favorite
+            hub.appearance.favorite = Yêu thích
+            # English: Unfavorite
+            hub.appearance.unfavorite = Bỏ yêu thích
+            # English: Images (*.png);;All Files (*)
+            hub.file_filter.images_png_all = Hình ảnh (*.png);;Tất cả các tệp (*)
+            # English: Images (*.png *.bmp *.jpg *.jpeg *.webp);;All Files (*)
+            hub.file_filter.images_all = Hình ảnh (*.png *.bmp *.jpg *.jpeg *.webp);;Tất cả các tệp (*)
+
+# Dialogs
+# English: OK
+dialog.ok = OK
+# English: Cancel
+dialog.cancel = Hủy
+# English: Error
+dialog.error = Lỗi
+
+# All-Time Stats
+# English: All-Time Statistics
+alltime.title = Thống kê tổng
+# English: Pause recording (All-Time + PBs)
+alltime.pause_recording = Tạm dừng ghi (thống kê tổng + PB)
+# English: Open Progression
+alltime.open_progression = Mở tiến trình
+# English: Open the Hub progression page
+alltime.open_progression.tooltip = Mở trang tiến trình trong Trung tâm
+# English: Erase All-Time Stats
+alltime.erase = Xóa thống kê tổng
+# English: Erase all all-time statistics (cannot be undone)
+alltime.erase.tooltip = Xóa toàn bộ thống kê tổng (không thể hoàn tác)
+# English: Erase All-Time Statistics
+alltime.erase.confirm_title = Xóa thống kê tổng
+# English: Are you sure you want to erase ALL all-time statistics?\n\nThis action cannot be undone and will permanently delete:\n- All game records and times\n- Click statistics and efficiency data\n- Win/loss streaks and achievements\n- Best time records for all difficulties\n\nContinue with erasing all statistics?
+alltime.erase.confirm_body = Bạn có chắc muốn xóa TOÀN BỘ thống kê tổng không?\n\nThao tác này không thể hoàn tác và sẽ xóa vĩnh viễn:\n- Mọi bản ghi và thời gian chơi\n- Thống kê lần nhấp và dữ liệu hiệu suất\n- Chuỗi thắng/thua và thành tích\n- Kỷ lục thời gian ở mọi độ khó\n\nTiếp tục xóa toàn bộ thống kê?
+# English: Statistics Erased
+alltime.erase.success_title = Đã xóa thống kê
+# English: All all-time statistics have been successfully erased.
+alltime.erase.success_body = Đã xóa toàn bộ thống kê tổng.
+# English: Erase Failed
+alltime.erase.failed_title = Xóa thất bại
+# English: Failed to erase all-time statistics.
+alltime.erase.failed_body = Không thể xóa thống kê tổng.
+# English: An error occurred while erasing statistics:\n{detail}
+alltime.erase.error_body = Đã xảy ra lỗi khi xóa thống kê:\n{detail}
