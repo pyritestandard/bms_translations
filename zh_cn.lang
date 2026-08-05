@@ -1,0 +1,1578 @@
+# Metadata
+# Language Name: Simplified Chinese
+# Native Name: 简体中文
+# Language Code: zh_cn
+# Translator: DW, proofread by Nikocado Avogadro
+
+# Translation notes
+# Every translated value is preceded by its original English text.
+# Competitive abbreviations and product names are intentionally left unchanged.
+
+# Menus
+# English: Game
+menu.game = 游戏
+    # English: New Game
+    menu.new = 新游戏
+    # English: Daily Run
+    menu.daily = 每日挑战
+        # English: Daily Run (Unavailable)
+        menu.daily.unavailable = 每日挑战（不可用）
+        # English: {difficulty} (Replay)
+        menu.daily.replay = {difficulty}（回放）
+        # English: {difficulty} (Played)
+        menu.daily.played = {difficulty}（已完成）
+    # English: Beginner
+    menu.beginner = 初级
+    # English: Intermediate
+    menu.intermediate = 中级
+    # English: Expert
+    menu.expert = 高级
+    # English: Custom...
+    menu.custom = 自定义...
+    # English: How to Play...
+    menu.how_to_play = 游戏玩法...
+    # English: Seed
+    menu.seed = 种子
+        # English: Copy Seed
+        menu.seed.copy = 复制种子
+        # English: Load Seed...
+        menu.seed.load = 加载种子...
+# English: Stats...
+menu.stats = 统计...
+    # English: Exit
+    menu.exit = 退出
+
+# English: Extras
+menu.extras = 其他
+    # English: Game Modes...
+    menu.modes = 游戏模式...
+    # English: Fav. Game Modes
+    menu.favorites = 收藏的游戏模式
+    # English: No-Guess Mode
+    menu.no_guess = 无猜模式
+    # English: Show Hint
+    menu.hint = 显示提示
+    # English: Appearance...
+    menu.appearance = 外观...
+    # English: Number Variants
+    menu.variant = 数字样式
+        # English: Classic
+        menu.variant.classic = 经典
+        # English: Shuffle Numbers
+        menu.variant.shuffle_numbers = 打乱数字
+        # English: Shuffle Colors
+        menu.variant.shuffle_colors = 打乱颜色
+        # English: Random Letters
+        menu.variant.random_letters = 随机字母
+        # English: Random Colored Circles
+        menu.variant.random_colored_circles = 随机彩色圆形
+        # English: Colored Circles
+        menu.variant.colored_circles = 彩色圆形
+    # English: Main Hub...
+    menu.hub = 游戏中心...
+    # English: All-time Stats...
+    menu.all_time_stats = 历史统计...
+    # English: Steam Leaderboards...
+    menu.steam_leaderboards = Steam 排行榜...
+    # English: Unknown Mode
+    menu.unknown_mode = 未知模式
+
+# English: Languages
+menu.languages = 语言
+    # English: Refresh Languages
+    menu.languages.refresh = 刷新语言
+    # English: Open Languages Folder...
+    menu.languages.open_folder = 打开语言文件夹...
+
+# Language catalog sources and folder actions
+# English: Bundled
+language.source.bundled = 内置
+# English: Imported
+language.source.imported = 已导入
+# English: Workshop
+language.source.workshop = 创意工坊
+# English: Open Languages Folder
+language.open_failed.title = 打开语言文件夹
+# English: Could not open the languages folder.\n\n{detail}
+language.open_failed.message = 无法打开语言文件夹。\n\n{detail}
+# English: The operating system did not accept the folder-open request.
+language.open_failed.rejected = 操作系统未接受打开文件夹的请求。
+
+# English: Settings
+menu.settings = 设置
+    # English: Options...
+    menu.options = 选项...
+    # English: Inputs and Hotkeys...
+    menu.hotkeys = 输入与快捷键...
+    # English: Stats Display...
+    menu.stats_display = 统计显示...
+    # English: Resources...
+    menu.resources = 资源...
+        # English: Documentation...
+        menu.docs = 文档...
+        # English: Join the Discord...
+        menu.discord = 加入 Discord...
+        # English: Report Bug...
+        menu.report_bug = 报告错误...
+    # English: Export Board
+    menu.export = 导出当前棋盘
+        # English: Copy Board as ASCII
+        menu.export.ascii = 将当前棋盘复制为 ASCII
+        # English: Copy Seed as Playable Discord Board
+        menu.export.discord_playable = 将种子复制为可在 Discord 游玩的棋盘
+        # English: Copy Board as Image
+        menu.export.image = 将当前棋盘复制为图像
+        # English: Save Board as JPEG...
+        menu.export.jpeg = 将当前棋盘保存为 JPEG...
+
+# English: Replay
+menu.replay = 回放
+    # English: Replay Library...
+    menu.replay.library = 回放库...
+    # English: Play Last Replay
+    menu.replay.play_last = 回放上一局
+
+# Options
+# English: Tip: Hover over settings/stat to see a short explanation of what each option/stat does.
+options.tip = 提示：将鼠标悬停在设置或统计项上，可查看该选项或统计项的简短说明。
+# English: Game Settings
+options.game = 游戏设置
+
+    # Safety
+        # English: Safety
+        options.safety = 点击保护
+        # English: First Click Safety:
+        options.first_click = 首次点击保护：
+            # English: First Click Safety:\nAlways Empty: First click is always a blank tile.\nAny Safe Tile: First click is never a mine.\nOff: First click can be any tile, including a mine.
+            options.first_click.tooltip = 首次点击保护：\n必为空白格：首次点击始终是空白格。\n任意安全格：首次点击绝不会是雷。\n关闭：首次点击可以是任意格，包括雷。
+            # English: First click safety is not available when the number of mines equals the number of tiles. Only 'Off' mode is compatible with this setup.
+            options.first_click.all_mine = 雷数等于格数时无法使用首次点击保护。此设置仅兼容“关闭”模式。
+            # English: First Click Safety:\nAlways Empty: NOT AVAILABLE (no empty tiles in current board)\nAny Safe Tile: First click is never a mine\nOff: First click can be any tile, including a mine
+            options.first_click.near_all_mine = 首次点击保护：\n必为空白格：不可用（当前棋盘不存在空白格）\n任意安全格：首次点击绝不会是雷\n关闭：首次点击可以是任意格，包括雷
+            # English: No-Guess Mode forces an 'Always Empty' first click during play. You can still change this preference here; it will apply whenever No-Guess Mode is off.
+            options.first_click.no_guess = 无猜模式会在游戏中强制使用“必为空白格”的首次点击。你仍可在此更改偏好；关闭无猜模式时该设置将生效。
+            # English: Always Empty
+            options.first_click.always_empty = 必为空白格
+            # English: Any Safe Tile
+            options.first_click.any_safe_tile = 任意安全格
+            # English: Off
+            options.first_click.off = 关闭
+
+    # Controls
+        # English: Controls
+        options.controls = 操作
+        # English: Lock Cursor to Playable Area During Game
+        options.lock_cursor = 游玩时将光标锁定在棋盘区域
+            # English: When enabled, the cursor will be locked to the playable area while a game is active. Press ESC to temporarily unlock until you click back on the board.
+            options.lock_cursor.tooltip = 启用后，游戏进行时光标将被锁定在棋盘区域内。按 ESC 可暂时解锁，直到你再次点击棋盘。
+        # English: Fast Reveal (reveal on press)
+        options.fast_reveal = 快速打开（按下时打开）
+            # English: Reveals tiles immediately upon pressing them rather than upon releasing the reveal button.
+            options.fast_reveal.tooltip = 按下打开键时立即打开格子，而不是在松开按键时打开。
+        # English: Drag to Reveal
+        options.drag_reveal = 拖动打开
+            # English: Drag to reveal multiple tiles in one swipe.
+            options.drag_reveal.tooltip = 拖动一次即可打开多个格子。
+        # English: Flag Painting (drag to flag)
+        options.flag_paint = 连续标雷（拖动标雷）
+            # English: Drag to flag multiple tiles in one swipe.
+            options.flag_paint.tooltip = 拖动一次即可标记多个格子。
+        # English: Right Click Number to Flag Surrounding Tiles
+        options.right_click_flag = 右键单击数字以标记周围格子
+            # English: If the number of flagged tiles around a number matches the number of mines, right-clicking will flag all surrounding tiles.
+            options.right_click_flag.tooltip = 如果数字周围已标记的格数与雷数相符，右键单击该数字会标记其周围所有格子。
+
+    # Rules
+        # English: Rules
+        options.rules = 规则
+        # English: Allow Question Marks
+        options.question_marks = 开启问号标记
+            # English: Allow placing question marks on tiles by flagging twice.
+            options.question_marks.tooltip = 允许通过标记两次在格子上放置问号。
+        # English: Win on All Mines Flagged
+        options.flag_win = 标记全部地雷即获胜
+            # English: Allow winning if all mines are flagged (but only the mines).
+            options.flag_win.tooltip = 所有地雷且仅地雷均被标记时允许获胜。
+        # English: No-Guess Mode
+        options.no_guess = 无猜模式
+            # English: When enabled, the board will be modified after your first click to ensure it can be solved without any guessing.
+            options.no_guess.tooltip = 启用后，首次点击后将调整棋盘，确保无需任何猜测即可解开。
+            # English: No-Guess Generation:
+            options.ng_generation = 无猜生成方式：
+                # English: No-Guess Generation:\nPost-click: solve after your first click.\nPre-click: pre-solve the board and highlight the start tile (random or selected).
+                options.ng_generation.tooltip = 无猜生成方式：\n点击后：首次点击后求解。\n点击前：预先求解棋盘并高亮起始格（随机或指定起始格）。
+                # English: Post-click (solve after first click)
+                options.ng_generation.post_click = 点击后（首次点击后求解）
+                # English: Pre-click (random start tile)
+                options.ng_generation.random_start = 点击前（随机起始格）
+                # English: Pre-click (set tile)
+                options.ng_generation.set_tile = 点击前（指定起始格）
+            # English: Reveal on 2nd Click
+            options.reveal_second_click = 第二次点击时打开
+                # English: When enabled, the first click selects a start tile and the second click reveals.
+                options.reveal_second_click.tooltip = 启用后，第一次点击选择起始格，第二次点击才会打开。
+            # English: Pre-click Start Tile:
+            options.preclick_tile = 点击前起始格：
+                # English: Pre-click Start Tile:\nChoose a fixed starting tile that works across any board size.
+                options.preclick_tile.tooltip = 点击前起始格：\n选择一个适用于任意棋盘尺寸的固定起始格。
+                # English: Center
+                options.preclick_tile.center = 中央
+                # English: Top-left
+                options.preclick_tile.top_left = 左上角
+                # English: Top-right
+                options.preclick_tile.top_right = 右上角
+                # English: Bottom-left
+                options.preclick_tile.bottom_left = 左下角
+                # English: Bottom-right
+                options.preclick_tile.bottom_right = 右下角
+        # English: Regenerate Boards Below PB 3BV Minimum
+        options.pb_3bv_min = 重新生成低于 PB 最低 3BV 的棋盘
+            # English: There is a minimum 3BV threshold for a board to be considered valid for personal bests. This option skips boards that do not meet that threshold, automatically.
+            options.pb_3bv_min.tooltip = 只有达到最低 3BV 阈值的棋盘才计入个人最佳成绩。此选项会自动跳过未达到该阈值的棋盘。
+        # English: Recursive Chording (Flood Chord)
+        options.recursive_chord = 递归双击（连锁双击）
+            # English: When a tile is revealed via chording, automatically attempt to chord that newly revealed tile as well.
+            options.recursive_chord.tooltip = 通过双击打开格子后，也自动尝试对新打开的格子执行双击。
+        # English: Disable Flags
+        options.disable_flags = 禁用标雷
+            # English: Completely disable flag functionality.
+            options.disable_flags.tooltip = 完全禁用标雷功能。
+            # English: Force Lose on Flag Attempt
+            options.force_lose_flag = 尝试标雷时强制失败
+                # English: When flags are disabled, any attempt to place a flag will instantly end the game in a loss.
+                options.force_lose_flag.tooltip = 禁用标雷时，任何标雷尝试都会立即结束游戏并判负。
+        # English: Disable Chords
+        options.disable_chords = 禁用双击
+            # English: Completely disable chord functionality.
+            options.disable_chords.tooltip = 完全禁用双击功能。
+        # English: Auto Restart on Loss
+        options.auto_restart = 失败后自动重开
+            # English: Automatically start a new board after you lose. Can be combined with a completion threshold.
+            options.auto_restart.tooltip = 失败后自动开始新棋盘。可与完成度阈值配合使用。
+            # English: If Board Completion is Under:
+            options.completion_under = 当棋盘完成度低于：
+                # English: Only auto-restart after a loss when your 3BV completion percentage is below this threshold.
+                options.completion_under.tooltip = 仅当失败时的 3BV 完成率低于此阈值才自动重开。
+
+    # Automation
+        # English: Automation
+        options.automation = 自动操作
+        # English: <i>These options interfere with ranking and are not applied during daily runs.</i>
+        options.automation.warning = <i>这些选项会影响排名，且不会应用于每日挑战。</i>
+        # English: Auto Chord On Tile Reveal
+        options.auto_chord_reveal = 打开格子时自动双击
+            # English: Automatically chord the number underneath a tile when a tile is revealed.
+            options.auto_chord_reveal.tooltip = 格子被打开时，自动对该格显示的数字执行双击。
+        # English: Auto Chord On Flag Placement
+        options.auto_chord_flag = 标雷时自动双击
+            # English: Automatically chord numbers adjacent to a flag when it is placed.
+            options.auto_chord_flag.tooltip = 放置旗帜时，自动对相邻数字执行双击。
+        # English: Auto-Flag Isolated Mines
+        options.auto_flag_isolated = 自动标记已确定的雷
+            # English: Automatically flag mines when all surrounding logic is solved.
+            options.auto_flag_isolated.tooltip = 当周围逻辑已完全确定时自动标雷。
+
+    # Replay
+        # English: Replay
+        options.replay = 回放
+        # English: Record Replays
+        options.record_replays = 录制回放
+            # English: Record each game for replay playback and optional saving to the replay library.
+            options.record_replays.tooltip = 录制每局游戏，以供回放并可选择保存至回放库。
+        # English: Auto Save to Library:
+        options.replay_save = 自动保存至回放库：
+            # English: Auto Save to Library:\nNever: keep a temporary replay for playback; use Save to Library in the stats window to keep it (export from the Replay Library).\nWins only: keep winning games in the library; losses stay temporary.\nPBs only: keep games that set a time or 3BV/s personal best.\nAll games: keep every completed game.
+            options.replay_save.tooltip = 自动保存至回放库：\n从不：仅保留用于回放的临时回放；可在统计窗口中使用“保存至回放库”来保留（从回放库导出）。\n仅胜局：将获胜游戏保存在回放库中；败局仍为临时回放。\n仅 PB：保留刷新时间或 3BV/s 个人最佳成绩的游戏。\n所有游戏：保留每局已完成的游戏。
+            # English: Never save
+            options.replay_save.never = 从不保存
+            # English: Wins only
+            options.replay_save.wins = 仅胜局
+            # English: PBs only
+            options.replay_save.pbs = 仅 PB
+            # English: All games
+            options.replay_save.all = 所有游戏
+        # English: Show Replay at Game End
+        options.replay_on_end = 游戏结束时显示回放
+            # English: Automatically open the replay player after a game ends, even for temporary replays.
+            options.replay_on_end.tooltip = 游戏结束后自动打开回放播放器，临时回放也会打开。
+        # English: Hide Replay Controls When Not In Use
+        options.hide_replay_controls = 不使用时隐藏回放控制栏
+            # English: Hide the embedded replay controls outside replay. Leave this unchecked to keep the disabled replay-controls strip visible during normal play.
+            options.hide_replay_controls.tooltip = 非录像模式下隐藏内嵌回放控制栏。若不勾选，正常游戏时仍会显示已禁用的回放控制栏。
+        # English: Record Mouse Trace
+        options.mouse_trace = 记录鼠标轨迹
+            # English: Store a compressed cursor path in replays for higher-fidelity playback and review.
+            options.mouse_trace.tooltip = 在录像中存储压缩的光标路径，以便更真实地回放和复盘。
+            # English: Trace Distance (px):
+            options.trace_px = 轨迹距离（px）：
+                # English: Minimum pixel movement before a new mouse trace point is recorded.
+                options.trace_px.tooltip = 记录新鼠标轨迹点所需的最小像素移动距离。
+            # English: Trace Time (ms):
+            options.trace_ms = 轨迹间隔（ms）：
+                # English: Maximum time between recorded mouse trace points.
+                options.trace_ms.tooltip = 两个已记录鼠标轨迹点之间的最长时间。
+
+    # Rule Class
+        # English: Rule Class
+        options.rule_class = 规则类别
+        # English: Rule Set:
+        options.rule_set = 规则集：
+            # English: Rule classes have separate PBs and leaderboards.
+            options.rule_set.steam = 不同规则类别拥有独立的 PB 和排行榜。
+            # English: Rule classes have separate PBs.
+            options.rule_set.default = 不同规则类别拥有独立的 PB。
+            # English: Custom
+            options.rule_custom = 自定义
+            # English: Custom.
+            options.rule_custom.tooltip = 自定义。
+        # English: Reset to Default/Classic
+        options.reset_classic = 重置为默认/经典
+            # English: Reset class-affecting game settings to the Classic rule profile.
+            options.reset_classic.tooltip = 将会影响规则类别的游戏设置重置为经典规则配置。
+        # English: Set to NG Classic
+        options.ng_classic = 设为经典无猜
+            # English: Set class-affecting game settings to the NG Classic rule profile.
+            options.ng_classic.tooltip = 将会影响规则类别的游戏设置设为经典无猜规则配置。
+        # English: Confirm Automation
+        options.automation.confirm_title = 确认自动操作
+        # English: Enabling this automation will disable saving personal best rankings.\nThese settings are also not applied during the Daily run.\n\nDo you want to continue?
+        options.automation.confirm = 启用此自动操作后将不再保存个人最佳成绩。\n这些设置也不会应用于每日挑战。\n\n是否继续？
+        # English: Recursive chording changes this run's rule class to Recursive or Recursive+.\nOnly efficiency PBs and efficiency leaderboards are recorded for those recursive classes.\n\nDo you want to enable it?
+        options.recursive_chord.confirm = 递归双击会将本局规则类别更改为“递归”或“递归+”。\n这些递归类别仅记录效率 PB 和效率排行榜成绩。\n\n是否启用？
+        # English: This option is disabled because '{option}' is enabled.
+        options.disabled_by = 由于已启用“{option}”，此选项已禁用。
+        # English: Save Failed
+        options.save_error.title = 保存失败
+        # English: Unknown save error.
+        options.save_error.unknown = 未知的保存错误。
+        # English: Could not persist {context}.\n\n{detail}
+        options.save_error.message = 无法保存{context}。\n\n{detail}
+        # English: settings
+        options.save_context.settings = 设置
+        # English: stats selection changes
+        options.save_context.stats_selection_changes = 统计项选择更改
+        # English: option changes
+        options.save_context.option_changes = 选项更改
+        # English: tile size setting
+        options.save_context.tile_size_setting = 格子尺寸设置
+        # English: stats display settings
+        options.save_context.stats_display_settings = 统计显示设置
+        # English: stats display order
+        options.save_context.stats_display_order = 统计显示顺序
+        # English: stats group changes
+        options.save_context.stats_group_changes = 统计分组更改
+        # English: stats group order
+        options.save_context.stats_group_order = 统计分组顺序
+        # English: stats window behavior
+        options.save_context.stats_window_behavior = 统计窗口行为
+        # English: stats preset
+        options.save_context.stats_preset = 统计预设
+        # English: stats group rename
+        options.save_context.stats_group_rename = 统计分组重命名
+        # English: Invalid Mode
+        options.invalid_mode = 无效模式
+        # English: There are no empty tiles in the current game mode.\n'Always Empty' mode cannot be used when there is only one non-mine tile.
+        options.first_click.invalid_always_empty = 当前游戏模式没有空白格。\n只有一个非雷格时不能使用“必为空白格”模式。
+        # English: '{mode}' mode cannot be used when all tiles are mines.\nOnly 'Off' mode is compatible with this setup.
+        options.first_click.invalid_all_mines = 所有格子都是雷时不能使用“{mode}”模式。\n此设置仅兼容“关闭”模式。
+
+    # Restore Defaults
+        # English: Restore Defaults
+        options.restore_game = 恢复默认设置
+            # English: Reset the Game Settings tab to its default values?
+            options.restore_game.confirm = 是否将“游戏设置”选项卡重置为默认值？
+
+# English: Display
+options.display = 显示
+
+    # Scale
+        # English: Scale
+        options.scale = 缩放
+        # English: Tile Size (px):
+        options.tile_size = 格子尺寸（px）：
+            # English: Set the tile size in pixels. Minimum is 16px. If the value is too large to fit on screen, it will automatically be scaled down to fit. Drag-to-scale will continue to work normally.
+            options.tile_size.tooltip = 以像素设置格子尺寸，最小为 16px。如果数值过大而无法在屏幕上显示，将自动缩小至适合屏幕。拖动缩放仍可正常使用。
+        # English: Lock Window Edge Resizing
+        options.lock_resize = 锁定窗口边缘缩放
+            # English: Block resizing by dragging the window edges or corners. Tile-size hotkeys and the Tile Size control still work.
+            options.lock_resize.tooltip = 禁止通过拖动窗口边缘或角落调整大小。格子尺寸快捷键和“格子尺寸”控件仍可使用。
+
+    # Display
+        # English: Display
+        options.display_group = 显示
+        # English: Language:
+        options.language = 语言：
+            # English: Choose the interface language. Missing translated strings fall back to English.
+            options.language.tooltip = 选择界面语言。缺失的翻译文本将回退为英文。
+            # English: Refresh
+            options.language.refresh = 刷新
+                # English: Rescan language catalogs and reload edited translation files.
+                options.language.refresh.tooltip = 重新扫描语言目录并加载已编辑的翻译文件。
+            # English: Open Languages Folder...
+            options.language.open_folder = 打开语言文件夹...
+                # English: Open the local folder containing translation instructions and an English example file.
+                options.language.open_folder.tooltip = 打开本地文件夹，其中包含翻译说明和英文示例文件。
+        # English: Restart Click Area:
+        options.restart_area = 重开点击区域：
+            # English: Choose whether clicking the entire inner header or only the smiley restarts the game.
+            options.restart_area.tooltip = 选择点击整个内部标题栏还是仅点击笑脸时重开游戏。
+            # English: Entire Header
+            options.restart_area.header = 整个标题栏
+            # English: Smiley Only
+            options.restart_area.smiley = 仅笑脸
+        # English: Surprised Face Animation
+        options.surprised_face = 惊讶表情动画
+            # English: Show a surprised face animation when clicking a tile.
+            options.surprised_face.tooltip = 点击格子时显示惊讶表情动画。
+        # English: Flag All Mines On Win
+        options.flag_all_win = 获胜时标记所有地雷
+            # English: Automatically flag all mines when you win.
+            options.flag_all_win.tooltip = 获胜时自动标记所有地雷。
+        # English: Highlight Flags Unused in Chords
+        options.unused_chord_flags = 高亮未用于双击的旗帜
+            # English: At the end of a game, highlight correctly flagged mines that never contributed to a successful chord using the same visual highlight as the forced first-click indicator. This cannot be combined with 'Flag All Bombs On Win'.
+            options.unused_chord_flags.tooltip = 游戏结束时，使用与强制首次点击指示器相同的效果，高亮从未参与成功双击的正确雷标。此选项不能与“获胜时标记所有地雷”同时使用。
+        # English: Draw Numbers as Text
+        options.text_numbers = 以文本绘制数字
+            # English: Draw numbers as text instead of using the tileset.
+            options.text_numbers.tooltip = 以文本而非图块集绘制数字。
+        # English: Show Floating Probabilities
+        options.floating_probabilities = 显示浮动概率
+            # English: When the probability overlay is active, show the shared mine probability on covered tiles outside the frontier.
+            options.floating_probabilities.tooltip = 启用概率覆盖层时，在边界外的未打开格子上显示共享的地雷概率。
+        # English: Keep Game Window Always on Top
+        options.always_on_top = 游戏窗口始终置顶
+            # English: Keep the main game window above other windows.
+            options.always_on_top.tooltip = 使主游戏窗口始终保持在其他窗口上方。
+        # English: Disable Custom Text Colors
+        options.disable_text_colors = 禁用自定义文本颜色
+            # English: Use default text color instead of custom colors in dialogs and statistics. Game board numbers remain colored.
+            options.disable_text_colors.tooltip = 对话框和统计信息使用默认文本颜色，不使用自定义颜色。棋盘中的数字仍保留原有颜色。
+        # English: Hide Outer Border Tiles
+        options.hide_border = 隐藏外边框
+            # English: Hide the decorative outer frame while keeping the header, smiley, and counters. Applies immediately and resizes the window shell around the current tile size.
+            options.hide_border.tooltip = 隐藏装饰性外框，同时保留标题栏、笑脸和计数器。设置立即生效，并根据当前格子尺寸调整窗口外壳。
+
+    # Personal Best Pop-ups
+        # English: Personal Best Pop-ups
+        options.pb_popups = PB弹窗
+        # English: Enable PB pop-ups
+        options.pb_enable = 启用 PB 弹窗
+            # English: Show pop-ups when you beat personal bests for time, 3BV/s, or win streaks.
+            options.pb_enable.tooltip = 打破时间、3BV/s 或连胜个人最佳成绩时显示弹窗。
+        # English: Win streak PB
+        options.pb_streak = 连胜 PB
+            # English: Show a pop-up when you first surpass your best win streak on the current difficulty.
+            options.pb_streak.tooltip = 首次超过当前难度的最佳连胜纪录时显示弹窗。
+        # English: 3BV/s PB
+        options.pb_3bvs = 3BV/s PB
+            # English: Show a pop-up when you set a new best 3BV/s on the current difficulty.
+            options.pb_3bvs.tooltip = 在当前难度刷新 3BV/s 个人最佳成绩时显示弹窗。
+        # English: Time PB
+        options.pb_time = 时间 PB
+            # English: Show a pop-up when you set a new best time on the current difficulty.
+            options.pb_time.tooltip = 在当前难度刷新最佳时间时显示弹窗。
+        # English: Efficiency PB
+        options.pb_efficiency = 效率 PB
+            # English: Show a pop-up when you set a new best efficiency (IoE = 3BV / total clicks) on the current difficulty.
+            options.pb_efficiency.tooltip = 在当前难度刷新最佳效率（IoE = 3BV / 总点击数）时显示弹窗。
+        # English: No-Flag PBs
+        options.pb_no_flag = 盲扫 PB
+            # English: Show pop-ups when you set a new no-flag personal best (time, 3BV/s, or efficiency) on the current difficulty.\nNo-flag games are wins where zero flags were placed.
+            options.pb_no_flag.tooltip = 在当前难度刷新盲扫个人最佳成绩（时间、3BV/s 或效率）时显示弹窗。\n盲扫指获胜过程中未放置任何旗帜的游戏。
+
+    # Left Counter
+        # English: Left Counter
+        options.left_counter = 左侧计数器
+        # English: Mode:
+        options.left_mode = 模式：
+            # English: Choose what the left counter shows.
+            options.left_mode.tooltip = 选择左侧计数器显示的内容。
+            # English: Mines Remaining
+            options.left_mode.mines = 剩余雷数
+            # English: Safe Tiles Remaining
+            options.left_mode.safe = 剩余安全格数
+        # English: Turn Off Left Counter
+        options.left_off = 关闭左侧计数器
+            # English: Hide the numbers on the left counter (area remains unless hidden).
+            options.left_off.tooltip = 隐藏左侧计数器上的数字（除非隐藏区域，否则该区域仍保留）。
+        # English: Hide Left Counter Area
+        options.left_hide = 隐藏左侧计数器区域
+            # English: Hide the left counter area entirely (replaces the black digits background with normal border).
+            options.left_hide.tooltip = 完全隐藏左侧计数器区域（以普通边框替换黑色数字背景）。
+        # English: Show leading zeros
+        options.left_zeros = 显示前导零
+            # English: Display leading zeros on the left counter (e.g., 007).
+            options.left_zeros.tooltip = 在左侧计数器上显示前导零（例如 007）。
+
+    # Right Counter (Timer)
+        # English: Right Counter (Timer)
+        options.right_counter = 右侧计数器（计时器）
+        # English: Timer Start:
+        options.timer_start = 计时起点：
+            # English: Choose whether the timer starts at 0 or 1.
+            options.timer_start.tooltip = 选择计时器从 0 还是 1 开始。
+            # English: Start on 0
+            options.timer_start.zero = 从 0 开始
+            # English: Start on 1
+            options.timer_start.one = 从 1 开始
+        # English: Turn Off Timer
+        options.timer_off = 关闭计时器
+            # English: Hide the numbers on the right counter (timer). Area remains unless hidden.
+            options.timer_off.tooltip = 隐藏右侧计数器（计时器）上的数字。除非隐藏区域，否则该区域仍保留。
+        # English: Hide Right Counter Area
+        options.right_hide = 隐藏右侧计数器区域
+            # English: Hide the right counter area entirely (replaces the black digits background with normal border).
+            options.right_hide.tooltip = 完全隐藏右侧计数器区域（以普通边框替换黑色数字背景）。
+        # English: Show leading zeros
+        options.right_zeros = 显示前导零
+            # English: Display leading zeros on the right counter (timer).
+            options.right_zeros.tooltip = 在右侧计数器（计时器）上显示前导零。
+
+    # Menu/Dialog Style
+        # English: Menu/Dialog Style
+        options.ui_style = 菜单/对话框样式
+        # English: Style:
+        options.style = 样式：
+            # English: Choose between full styling or a lighter, faster style.
+            options.style.tooltip = 选择完整样式或更轻量、更快速的样式。
+            # English: Fancy (Full Styling)
+            options.style.fancy = 精美（完整样式）
+            # English: Fast (Lite Styling)
+            options.style.fast = 快速（轻量样式）
+
+    # Restore Defaults
+        # English: Restore Defaults
+        options.restore_display = 恢复默认设置
+            # English: Reset the display settings on this tab to their defaults.
+            options.restore_display.tooltip = 将此选项卡中的显示设置重置为默认值。
+            # English: Reset the Display tab to its default values?
+            options.restore_display.confirm = 是否将“显示”选项卡重置为默认值？
+
+# English: Stats Display
+options.stats_display = 统计显示
+
+    # Stats Window Behavior
+        # English: Stats Window Behavior
+        stats.behavior = 统计窗口行为
+        # English: Auto-open stats window on game start
+        stats.auto_open = 游戏开始时自动打开统计窗口
+        # English: Follow game window when moved
+        stats.follow_window = 移动时跟随游戏窗口
+            # English: When enabled, the stats window will automatically move to maintain its relative position when you move the game window.
+            stats.follow_window.tooltip = 启用后，移动游戏窗口时，统计窗口会自动移动并保持相对位置。
+        # English: Keep stats window always on top
+        stats.always_on_top = 统计窗口始终置顶
+            # English: Keep the stats window above other windows.
+            stats.always_on_top.tooltip = 使统计窗口保持在其他窗口上方。
+        # English: Track guesses and 50/50 outcomes (may affect performance on slower computers)
+        stats.track_probability = 跟踪猜雷及 50/50 结果（可能影响性能较低的电脑）
+            # English: Runs exact probability calculations between moves for Guesses Made and all-time 50/50 statistics. Disable this to stop all related calculations and tracking.
+            stats.track_probability.tooltip = 在每次操作之间进行精确概率计算，用于“猜雷次数”和历史 50/50 统计。禁用后将停止所有相关计算和跟踪。
+
+    # Available Stats
+        # English: Available Stats
+        stats.available = 可用统计项
+        # English: Deselect All
+        stats.deselect_all = 全不选
+            # English: Uncheck all optional stats on the left and remove them from Enabled Stats.
+            stats.deselect_all.tooltip = 取消勾选左侧所有可选统计项，并将其从“已启用统计项”中移除。
+
+    # Enabled Stats
+        # English: Enabled Stats
+        stats.enabled = 已启用统计项
+        # English: Add Group
+        stats.add_group = 添加分组
+            # English: Create a new stats group under Enabled Stats.
+            stats.add_group.tooltip = 在“已启用统计项”下新建统计分组。
+        # English: (empty group)
+        stats.empty_group = （空分组）
+
+        # Enabled Stats context menu
+            # English: Add New Group
+            stats.group.add = 添加新分组
+            # English: Rename Group
+            stats.group.rename = 重命名分组
+            # English: Delete Group
+            stats.group.delete = 删除分组
+            # English: Move Group Up
+            stats.group.up = 上移分组
+            # English: Move Group Down
+            stats.group.down = 下移分组
+            # English: Move to Group
+            stats.group.move_to = 移至分组
+            # English: Disable
+            stats.group.disable = 禁用
+            # English: General
+            stats.group.general = 常规
+
+        # Enabled Stats group dialogs
+            # English: New Stats Group
+            stats.group.new = 新建统计分组
+            # English: Enter group name:
+            stats.group.name_prompt = 输入分组名称：
+            # English: Duplicate Name
+            stats.group.duplicate = 名称重复
+            # English: A group named '{group_name}' already exists.
+            stats.group.duplicate_msg = 名为“{group_name}”的分组已存在。
+            # English: The group '{group_name}' contains {count} stats.\nWhat would you like to do with them?
+            stats.group.delete_msg = 分组“{group_name}”包含 {count} 个统计项。\n你希望如何处理这些统计项？
+            # English: Move to '{group_name}' group
+            stats.group.move_general = 移至“{group_name}”分组
+            # English: Disable all stats
+            stats.group.disable_all = 禁用所有统计项
+            # English: Cancel
+            stats.group.cancel = 取消
+
+    # Stats Presets
+        # English: Stats Presets
+        stats.presets = 统计预设
+        # English: Preset:
+        stats.preset = 预设：
+            # English: Select a stats preset.
+            stats.preset.tooltip = 选择统计预设。
+        # English: Load
+        stats.preset.load = 加载
+        # English: Save
+        stats.preset.save = 保存
+        # English: Delete
+        stats.preset.delete = 删除
+
+        # Stats Presets dialogs
+            # English: (Select preset)
+            stats.preset.select = （选择预设）
+            # English: Save Preset
+            stats.preset.save_title = 保存预设
+            # English: Enter preset name:
+            stats.preset.name_prompt = 输入预设名称：
+            # English: Reserved Name
+            stats.preset.reserved = 保留名称
+            # English: 'Default' is a reserved preset and cannot be overwritten.
+            stats.preset.reserved_msg = “默认”是保留的预设名称，不能覆盖。
+            # English: Preset Saved
+            stats.preset.saved = 预设已保存
+            # English: Preset '{preset_name}' saved successfully!
+            stats.preset.saved_msg = 预设“{preset_name}”保存成功！
+            # English: No Preset Selected
+            stats.preset.none_selected = 未选择预设
+            # English: Please select a preset to load.
+            stats.preset.select_load = 请选择要加载的预设。
+            # English: Preset Not Found
+            stats.preset.not_found = 未找到预设
+            # English: Preset '{preset_name}' was not found.
+            stats.preset.not_found_msg = 未找到预设“{preset_name}”。
+            # English: Preset Loaded
+            stats.preset.loaded = 预设已加载
+            # English: Preset '{preset_name}' loaded successfully!
+            stats.preset.loaded_msg = 预设“{preset_name}”加载成功！
+            # English: Please select a preset to delete.
+            stats.preset.select_delete = 请选择要删除的预设。
+            # English: Protected Preset
+            stats.preset.protected = 受保护的预设
+            # English: The built-in 'Default' preset cannot be deleted.
+            stats.preset.protected_msg = 无法删除内置的“默认”预设。
+            # English: Delete Preset
+            stats.preset.delete_title = 删除预设
+            # English: Are you sure you want to delete preset '{preset_name}'?
+            stats.preset.delete_msg = 确定要删除预设“{preset_name}”吗？
+            # English: Preset Deleted
+            stats.preset.deleted = 预设已删除
+            # English: Preset '{preset_name}' deleted successfully!
+            stats.preset.deleted_msg = 预设“{preset_name}”删除成功！
+            # English: Default
+            stats.preset.default = 默认
+
+    # Custom
+        # English: Custom
+        stats.custom = 自定义
+        # English: Custom Stats...
+        stats.custom_stats = 自定义统计项...
+            # English: Add, edit, or remove custom stat formulas.
+            stats.custom_stats.tooltip = 添加、编辑或移除自定义统计公式。
+        # English: Custom PBs...
+        stats.custom_pbs = 自定义 PB...
+            # English: Add, edit, or remove custom personal best records.
+            stats.custom_pbs.tooltip = 添加、编辑或移除自定义个人最佳纪录。
+        # English: Conditional Color Formatting...
+        stats.color_formatting = 条件颜色格式...
+            # English: Set conditional text colors for stat values.
+            stats.color_formatting.tooltip = 为统计值设置条件文本颜色。
+
+    # Rename Group dialog
+        # English: Enter new name for '{old_name}':
+        stats.group.rename_prompt = 输入“{old_name}”的新名称：
+
+# Stats
+# English: Game Statistics
+stats.game = 游戏统计
+# English: Rule Class: {label}
+stats.rule_class = 规则类别：{label}
+# English: Statistics
+stats.title = 统计
+
+    # Status
+        # English: All-time stats and PBs are not being recorded.
+        stats.paused = 当前未记录历史统计和 PB。
+        # English: Replay saved to library.
+        stats.replay_saved_library = 回放已保存至回放库。
+        # English: Replay saved.
+        stats.replay_saved = 回放已保存。
+        # English: This run is disqualified; all-time stats and PBs are not being recorded.
+        stats.disqualified = 本局已失去排名资格；不会记录历史统计和 PB。
+        # English: Seeded run: PBs and win streaks are not recorded.
+        stats.seeded = 种子局：不记录 PB 和连胜。
+        # English: Assisted run: PBs and win streaks are not recorded.
+        stats.assisted = 辅助局：不记录 PB 和连胜。
+        # English: Recursive chording: only Recursive efficiency PBs and leaderboards are recorded.
+        stats.recursive = 递归双击：仅记录“递归”类别的效率 PB 和排行榜成绩。
+        # English: Recursive chording: only Recursive+ efficiency PBs and leaderboards are recorded.
+        stats.recursive_plus = 递归双击：仅记录“递归+”类别的效率 PB 和排行榜成绩。
+        # English: Other rule class: PBs and leaderboards are not recorded.
+        stats.other_rule = 其他规则类别：不记录 PB 和排行榜成绩。
+
+    # Controls
+        # English: More Options
+        stats.more_options = 更多选项
+            # English: Open additional stats actions.
+            stats.more_options.tooltip = 打开其他统计操作。
+        # English: Customize Stats
+        stats.customize = 自定义统计
+
+    # Replay
+        # English: Replay
+        stats.replay = 回放
+        # English: Practice branch replays cannot be saved to the library.
+        stats.replay_protected = 练习分支生成的回放无法保存至回放库。
+        # English: Replay data is not available yet.
+        stats.replay_unavailable = 回放数据尚不可用。
+        # English: Save Replay
+        stats.save_replay = 保存回放
+        # English: No loaded replay can be saved.
+        stats.no_replay = 没有可保存的已加载回放。
+        # English: Failed to save replay: {error}
+        stats.save_replay_failed = 保存回放失败：{error}
+        # English: This replay is already saved in the library.
+        stats.replay_already_saved = 此回放已保存在回放库中。
+        # English: Practice branch replays cannot be saved.
+        stats.replay_protected_short = 无法保存练习分支生成的回放。
+
+    # More Options
+        # English: Copy Stats to Clipboard
+        stats.copy = 将统计复制到剪贴板
+        # English: Copy Stats as Code Block
+        stats.copy_code = 将统计复制为代码块
+        # English: Always on Top
+        stats.always_on_top_action = 始终置顶
+        # English: Copy From Preset
+        stats.copy_from_preset = 从预设复制
+        # English: Default
+        stats.default = 默认
+        # English: Quick-Select Presets
+        stats.quick_presets = 快速选择预设
+        # English: Send to LlamaSweeper...
+        stats.send_llama = 发送至 LlamaSweeper...
+        # English: ZiNi Explorer
+        stats.zini_explorer = ZiNi 浏览器
+        # English: Board Editor
+        stats.board_editor = 棋盘编辑器
+        # English: (No stats to copy for preset '{preset_name}')
+        stats.no_preset_copy = （预设“{preset_name}”没有可复制的统计项）
+        # English: (No stats to copy)
+        stats.no_copy = （没有可复制的统计项）
+        # English: Replay link copied to clipboard.
+        stats.replay_link_copied = 回放链接已复制到剪贴板。
+
+    # Stat Labels
+        # English: Play Streak (Daily)
+        stat.daily_play_streak = 连续挑战天数（每日）
+        # English: Win Streak (Daily)
+        stat.daily_win_streak = 连胜（每日）
+        # English: R Time
+        stat.time = RTime
+        # English: Est R Time
+        stat.projected_time = 预估 RTime
+        # English: Clicks (L/R/D/T)
+        stat.clicks = 点击（左/右/双/总）
+        # English: Wasted Clicks (C/Crd/T)
+        stat.wasted_clicks = 无效点击（其他/无效双击/总）
+        # English: Flags
+        stat.flags = 标雷数
+        # English: Chords
+        stat.chords = 双击数
+        # English: Failed Chords
+        stat.failed_chords = 失败双击数
+        # English: Effective Clicks
+        stat.effective_clicks = 有效点击数
+        # English: Misflags
+        stat.misflags = 撤旗数
+        # English: 3BV
+        stat.threebv = 3BV
+        # English: 3BV/s
+        stat.threebv_s = 3BV/s
+        # English: Efficiency
+        stat.efficiency = 效率
+        # English: IOE
+        stat.ioe = IOE
+        # English: IOS
+        stat.ios = IOS
+        # English: RQP
+        stat.rqp = RQP
+        # English: Correctness
+        stat.correctness = 正确率
+        # English: Throughput
+        stat.throughput = 吞吐率
+        # English: CeS
+        stat.ces = CeS
+        # English: IoME
+        stat.iome = IoME
+        # English: Cl
+        stat.cl = Cl
+        # English: Ce
+        stat.ce = Ce
+        # English: QG
+        stat.qg = QG
+        # English: STNB
+        stat.stnb = STNB
+        # English: MOV
+        stat.mov = MOV
+        # English: OBV
+        stat.obv = OBV
+        # English: SAO
+        stat.sao = SAO
+        # English: Ops
+        stat.openings = Ops
+        # English: Isls
+        stat.islands = Isls
+        # English: Path
+        stat.path = 鼠标路径
+        # English: Zini
+        stat.zini = Zini
+        # English: H.Zini
+        stat.hzini = H.Zini
+        # English: 8-Way Zini
+        stat.eight_way_gzini = 8-Way Zini
+        # English: ZNE
+        stat.zne = ZNE
+        # English: ZNT
+        stat.znt = ZNT
+        # English: HZNE
+        stat.hzne = HZNE
+        # English: HZNT
+        stat.hznt = HZNT
+        # English: 8-Way ZNE
+        stat.eight_way_gzne = 8-Way ZNE
+        # English: 8-Way ZNT
+        stat.eight_way_gznt = 8-Way ZNT
+        # English: 100C.Zini
+        stat.chain100_zini = 100C.Zini
+        # English: 100C.ZNE
+        stat.chain100_zne = 100C.ZNE
+        # English: 100C.ZNT
+        stat.chain100_znt = 100C.ZNT
+        # English: Current Win Streak
+        stat.current_streak = 当前连胜
+        # English: Mastery
+        stat.mastery = 熟练度
+        # English: Avg Time
+        stat.avg_time = 平均时间
+        # English: Avg 3BV/s
+        stat.avg_3bvs = 平均 3BV/s
+        # English: PB Time
+        stat.pb_time = PB 时间
+        # English: PB 3BV/s
+        stat.pb_3bvs = PB 3BV/s
+        # English: PB Efficiency
+        stat.pb_ioe = PB 效率
+        # English: NF PB Time
+        stat.nf_pb_time = NF PB 时间
+        # English: NF PB 3BV/s
+        stat.nf_pb_3bvs = NF PB 3BV/s
+        # English: NF PB Efficiency
+        stat.nf_pb_ioe = NF PB 效率
+        # English: Seed
+        stat.seed_code = 种子
+
+    # Stat Tooltips
+        # English: How long a run has taken in seconds.
+        stat.time.tooltip = 本局已用时间（秒）。
+        # English: Estimated final time if you keep solving at the same 3BV/s rate.
+        stat.projected_time.tooltip = 按当前 3BV/s 速度继续求解时的预计最终用时。
+        # English: Breakdown of reveal clicks, flag clicks, chord clicks, and total clicks.
+        stat.clicks.tooltip = 扫开点击、标雷点击、双击及总点击数明细。
+        # English: Clicks that did not reveal, flag, or otherwise advance the solve.
+        stat.wasted_clicks.tooltip = 未打开、未标雷且未以其他方式推进求解的点击。
+        # English: How many flags you placed during the run.
+        stat.flags.tooltip = 本局放置的旗帜数量。
+        # English: Successful chording actions that revealed nearby tiles.
+        stat.chords.tooltip = 成功打开附近格子的双击操作数。
+        # English: Failed chord attempts.
+        stat.failed_chords.tooltip = 失败的双击尝试次数。
+        # English: Clicks that changed the board state.
+        stat.effective_clicks.tooltip = 改变棋盘状态的点击数。
+        # English: Flags you removed after placing them.
+        stat.misflags.tooltip = 放置后又被移除的旗帜数。
+        # English: 3BV is the minimum number of reveal clicks required to solve the board without flagging or chording.
+        stat.threebv.tooltip = 3BV 是不标雷、不双击解开棋盘所需的最少打开点击数。
+        # English: 3BV/s measures solving speed: 3BV solved per second. Higher is better.
+        stat.threebv_s.tooltip = 3BV/s 衡量求解速度，即每秒完成的 3BV。越高越好。
+        # English: 3BV gained per click. It is possible to exceed 100% with chording. Higher is better.
+        stat.efficiency.tooltip = 每次点击完成的 3BV。使用双击时可能超过 100%。越高越好。
+        # English: IOE (Index of Efficiency) is efficiency shown as a decimal ratio. Higher is better.
+        stat.ioe.tooltip = IOE（效率指数）是以小数比率表示的效率。越高越好。
+        # English: IOS (Index of Speed) compares 3BV against time on a log scale. Higher is better.
+        stat.ios.tooltip = IOS（速度指数）以对数尺度比较 3BV 与用时。越高越好。
+        # English: RQP (Rapport Qualite Prix) is a balanced measure of speed using both time and 3BV. Lower is better.
+        stat.rqp.tooltip = RQP（Rapport Qualite Prix）综合用时和 3BV 衡量速度。越低越好。
+        # English: Fraction of your clicks that effectively changed the board. Higher is better.
+        stat.correctness.tooltip = 有效改变棋盘的点击占全部点击的比例。越高越好。
+        # English: 3BV gained per effective click. Higher is better.
+        stat.throughput.tooltip = 每次有效点击完成的 3BV。越高越好。
+        # English: CeS (effective clicks per second) is board-changing clicks per second. Higher is better.
+        stat.ces.tooltip = CeS（每秒有效点击数）是每秒改变棋盘的点击数。越高越好。
+        # English: IoME (Index of Moving Efficiency) is mouse path divided by 3BV. Lower is better.
+        stat.iome.tooltip = IoME（移动效率指数）是鼠标路径除以 3BV。越低越好。
+        # English: Cl (click rate) is the rate of total clicks per second.
+        stat.cl.tooltip = Cl（点击率）是每秒总点击数。
+        # English: Ce is the number of effective, board-changing clicks. CeS is the per-second rate.
+        stat.ce.tooltip = Ce 是改变棋盘的有效点击数，CeS 是其每秒速率。
+        # English: Clusters of empty zero-cells that expand from one reveal.
+        stat.openings.tooltip = 由一次扫开扩展出的相连空白零格区域。
+        # English: Separated groups of number cells that do not touch an opening.
+        stat.islands.tooltip = 不与任何空白区域相接的独立数字格组。
+        # English: Total mouse distance traveled during the run by pixel.
+        stat.path.tooltip = 本局鼠标移动的总像素距离。
+        # English: MOV (movement speed) is mouse travel speed during the run.
+        stat.mov.tooltip = MOV（移动速度）是本局鼠标移动速度。
+        # English: QG (Quality Grade) is a balanced measure of speed using time and 3BV. Lower is better.
+        stat.qg.tooltip = QG（质量等级）综合用时和 3BV 衡量速度。越低越好。
+        # English: STNB (Shiti niu bi) is a balanced speed rating for standard boards. Higher is better.
+        stat.stnb.tooltip = STNB 是标准棋盘的综合速度评分。越高越好。
+        # English: OBV (Optimized Board Value) estimates difficulty from layout, openings, and 3BV.
+        stat.obv.tooltip = OBV（优化棋盘值）根据布局、空白区域和 3BV 估算难度。
+        # English: SAO (solving ability) combines movement speed with effective-click speed. Higher is better.
+        stat.sao.tooltip = SAO（求解能力）综合移动速度与有效点击速度。越高越好。
+        # English: Greedy Zini estimates the clicks needed to solve the board with flagging and chording.
+        stat.zini.tooltip = Greedy Zini 估算使用标雷和双击解开棋盘所需的点击数。
+        # English: H.Zini (Human Zini) opens all zero areas first, then chords from revealed cells.
+        stat.hzini.tooltip = H.Zini（Human Zini）先扫开所有零格区域，再从已扫开的格子执行双击。
+        # English: 8-Way Zini is the best Greedy Zini value across all eight tie-break directions.
+        stat.eight_way_gzini.tooltip = 8-Way Zini 是八种平局处理方向中最优的 Greedy Zini 值。
+        # English: ZNE (Zini Efficiency) is Zini divided by total click count. Higher is better.
+        stat.zne.tooltip = ZNE（Zini 效率）是 Zini 除以总点击数。越高越好。
+        # English: ZNT (Zini Throughput) is Zini divided by effective click count. Higher is better.
+        stat.znt.tooltip = ZNT（Zini 吞吐率）是 Zini 除以有效点击数。越高越好。
+        # English: HZNE (Human ZiNi Efficiency) is H.ZiNi divided by total clicks. Higher is better.
+        stat.hzne.tooltip = HZNE（Human ZiNi 效率）是 H.ZiNi 除以总点击数。越高越好。
+        # English: HZNT (Human ZiNi Throughput) is H.ZiNi divided by effective clicks. Higher is better.
+        stat.hznt.tooltip = HZNT（Human ZiNi 吞吐率）是 H.ZiNi 除以有效点击数。越高越好。
+        # English: 8-Way ZNE is 8-Way Greedy Zini divided by total click count. Higher is better.
+        stat.eight_way_gzne.tooltip = 8-Way ZNE 是 8-Way Greedy Zini 除以总点击数。越高越好。
+        # English: 8-Way ZNT is 8-Way Greedy Zini divided by effective click count. Higher is better.
+        stat.eight_way_gznt.tooltip = 8-Way ZNT 是 8-Way Greedy Zini 除以有效点击数。越高越好。
+        # English: 100C.Zini is a stronger estimate produced by LlamaSweeper's 100Chain algorithm across 100 seeded chain-priority runs.
+        stat.chain100_zini.tooltip = 100C.Zini 是 LlamaSweeper 的 100Chain 算法在 100 次带种子的链优先运行中得出的更强估算值。
+        # English: 100C.ZNE is 100Chain Zini divided by total click count. Higher is better.
+        stat.chain100_zne.tooltip = 100C.ZNE 是 100Chain Zini 除以总点击数。越高越好。
+        # English: 100C.ZNT is 100Chain Zini divided by effective click count. Higher is better.
+        stat.chain100_znt.tooltip = 100C.ZNT 是 100Chain Zini 除以有效点击数。越高越好。
+        # English: Wins in a row on a given difficulty.
+        stat.current_streak.tooltip = 在指定难度下连续获胜的局数。
+        # English: Wins in your last 100 streak-eligible games.
+        stat.mastery.tooltip = 最近 100 局符合连胜资格的游戏中的胜局数。
+        # English: Average clear time across the last 100 streak-eligible wins.
+        stat.avg_time.tooltip = 最近 100 局符合连胜资格的胜局平均通关时间。
+        # English: Average 3BV per second across the last 100 streak-eligible wins. Higher is better.
+        stat.avg_3bvs.tooltip = 最近 100 局符合连胜资格的胜局平均 3BV/s。越高越好。
+        # English: Your fastest eligible clear time.
+        stat.pb_time.tooltip = 符合资格的最快通关时间。
+        # English: Your fastest eligible 3BV-per-second pace.
+        stat.pb_3bvs.tooltip = 符合资格的最佳 3BV/s 速度。
+        # English: Your best eligible efficiency for this rule class.
+        stat.pb_ioe.tooltip = 此规则类别下符合资格的最佳效率。
+        # English: Your fastest eligible win without placing flags.
+        stat.nf_pb_time.tooltip = 未放置旗帜且符合资格的最快胜局。
+        # English: Your best eligible 3BV/s win without placing flags.
+        stat.nf_pb_3bvs.tooltip = 未放置旗帜且符合资格的最佳 3BV/s 胜局。
+        # English: Your best eligible efficiency without placing flags.
+        stat.nf_pb_ioe.tooltip = 未放置旗帜且符合资格的最佳效率。
+        # English: Code that you can use to regenerate the board.
+        stat.seed_code.tooltip = 可用于重新生成同一棋盘的代码。
+
+    # Stat Categories
+        # English: General
+        stat.category.general = 常规
+        # English: Click Stats
+        stat.category.clicks = 点击统计
+        # English: Performance
+        stat.category.performance = 表现
+        # English: Misc.
+        stat.category.misc = 其他
+        # English: Board Analysis
+        stat.category.board = 棋盘分析
+        # English: Advanced Metrics
+        stat.category.advanced = 高级指标
+        # English: Custom
+        stat.category.custom = 自定义
+
+# Inputs and Hotkeys
+    # Interface
+        # English: Double-click a hotkey cell to change it. Leave empty to disable. Use Capture Mouse/Wheel to bind mouse buttons or scroll. Reveal and chord may share the same binding. Chord also supports MouseLeft+MouseRight.
+        hotkey.instructions = 双击快捷键单元格进行更改。留空可禁用。使用“捕获鼠标/滚轮”绑定鼠标按键或滚动。打开与双击可共用同一绑定；双击也支持 MouseLeft+MouseRight。
+        # English: Reset to Defaults
+        hotkey.reset_defaults = 恢复默认值
+        # English: Add 3rd Option
+        hotkey.add_third = 添加第三组快捷键
+        # English: Enable a third hotkey option for each action
+        hotkey.add_third.tooltip = 为每个操作启用第三组快捷键
+        # English: Inputs
+        hotkey.category.inputs = 输入
+        # English: Replay
+        hotkey.category.replay = 录像
+        # English: Hotkeys
+        hotkey.category.hotkeys = 快捷键
+        # English: Other
+        hotkey.category.other = 其他
+        # English: Action
+        hotkey.column.action = 操作
+        # English: Primary
+        hotkey.column.primary = 主要
+        # English: Alt
+        hotkey.column.alt = 备用
+        # English: Third
+        hotkey.column.third = 第三组
+        # English: Description
+        hotkey.column.description = 说明
+        # English: Edit {key_type} Hotkey for {action}
+        hotkey.edit_title = 编辑“{action}”的{key_type}快捷键
+        # English: Invalid Hotkey
+        hotkey.invalid = 无效快捷键
+        # English: This hotkey is already assigned to another key type for this action.
+        hotkey.duplicate_same_action = 此快捷键已分配给该操作的另一按键类型。
+        # English: Invalid Hotkey Sequence
+        hotkey.invalid_sequence = 无效快捷键序列
+        # English: You entered a sequence of keys (e.g. '1, 2').\n\nTo set a hotkey that uses multiple keys, hold all desired keys (such as Ctrl, Shift, Alt, and a letter/number) at the same time when setting it.\n\nFor example, to set Ctrl+2, hold the Ctrl key and the 2 key together, then release.
+        hotkey.invalid_sequence.message = 你输入了一串先后按下的按键（例如“1, 2”）。\n\n若要设置由多个按键组成的快捷键，请在设置时同时按住所需按键（例如 Ctrl、Shift、Alt 和字母/数字）。\n\n例如，要设置 Ctrl+2，请同时按住 Ctrl 键和 2 键，然后松开。
+        # English: Hotkey Conflict
+        hotkey.conflict = 快捷键冲突
+        # English: The hotkey '{hotkey}' is already assigned to:\n{action} ({key_type})\n\nPlease choose a different hotkey.
+        hotkey.conflict.message = 快捷键“{hotkey}”已分配给：\n{action}（{key_type}）\n\n请选择其他快捷键。
+        # English: Reset Hotkeys
+        hotkey.reset_title = 重置快捷键
+        # English: Are you sure you want to reset all hotkeys to their default values?
+        hotkey.reset_confirm = 确定要将所有快捷键重置为默认值吗？
+        # English: Press a key combo, or use Capture Mouse/Wheel for mouse buttons and scroll:
+        hotkey.edit_instructions = 按下组合键，或使用“捕获鼠标/滚轮”设置鼠标按键和滚动：
+        # English: Press a key combo, use Capture Mouse/Wheel, or enable classic L+R chord (hold right and click left).
+        hotkey.edit_chord_instructions = 按下组合键、使用“捕获鼠标/滚轮”，或启用经典左右键双击（按住右键并单击左键）。
+        # English: Mouse: None
+        hotkey.mouse_none = 鼠标：无
+        # English: Mouse: {value}
+        hotkey.mouse_value = 鼠标：{value}
+        # English: Mouse: waiting...
+        hotkey.mouse_waiting = 鼠标：等待输入...
+        # English: Mouse: waiting... (or check Classic L+R)
+        hotkey.mouse_waiting_chord = 鼠标：等待输入...（或勾选经典左右键）
+        # English: Capture Mouse/Wheel
+        hotkey.capture_mouse = 捕获鼠标/滚轮
+        # English: Classic L+R chord (hold right, click left)
+        hotkey.classic_lr = 经典左右键双击（按住右键，单击左键）
+        # English: Stores chord on MouseLeft, but only triggers when MouseRight is held.
+        hotkey.classic_lr.tooltip = 将双击操作绑定至 MouseLeft，但仅在按住 MouseRight 时触发。
+        # English: Reveal
+        hotkey.clear = 扫开
+
+    # Hotkey Actions
+        # English: Beginner
+        hotkey.beginner = 初级
+        # English: Switch to Beginner difficulty
+        hotkey.beginner.description = 切换至初级难度
+        # English: Intermediate
+        hotkey.intermediate = 中级
+        # English: Switch to Intermediate difficulty
+        hotkey.intermediate.description = 切换至中级难度
+        # English: Expert
+        hotkey.expert = 高级
+        # English: Switch to Expert difficulty
+        hotkey.expert.description = 切换至高级难度
+        # English: Restart
+        hotkey.restart = 重开
+        # English: Restart current game
+        hotkey.restart.description = 重开当前游戏
+        # English: Main Hub
+        hotkey.main_hub = 游戏中心
+        # English: Open Main Hub
+        hotkey.main_hub.description = 打开游戏中心
+        # English: Options
+        hotkey.options = 选项
+        # English: Open settings in Main Hub
+        hotkey.options.description = 打开游戏中心中的设置
+        # English: Inputs and Hotkeys
+        hotkey.hotkeys = 输入与快捷键
+        # English: Open inputs and hotkeys in Main Hub
+        hotkey.hotkeys.description = 打开游戏中心中的输入与快捷键
+        # English: Reveal a tile
+        hotkey.clear.description = 打开一个格子
+        # English: Flag
+        hotkey.flag = 标雷
+        # English: Toggle a flag
+        hotkey.flag.description = 切换旗帜标记
+        # English: Chord
+        hotkey.chord = 双击
+        # English: Chord (reveal around a number)
+        hotkey.chord.description = 双击（扫开数字周围的格子）
+        # English: Stats
+        hotkey.stats = 统计
+        # English: Open statistics window
+        hotkey.stats.description = 打开统计窗口
+        # English: Copy Seed
+        hotkey.copy_seed = 复制种子
+        # English: Copy seed to clipboard
+        hotkey.copy_seed.description = 将种子复制到剪贴板
+        # English: Load Seed
+        hotkey.load_seed = 加载种子
+        # English: Load seed from clipboard
+        hotkey.load_seed.description = 从剪贴板加载种子
+        # English: Replay Seed
+        hotkey.replay_seed = 重玩种子
+        # English: Replay current seed
+        hotkey.replay_seed.description = 重玩当前种子
+        # English: Play Last Replay
+        hotkey.play_last_replay = 播放上一局回放
+        # English: Play last replay
+        hotkey.play_last_replay.description = 播放上一局回放
+        # English: Replay Step Back
+        hotkey.replay_step_back = 回放后退一步
+        # English: Replay step back
+        hotkey.replay_step_back.description = 回放后退一步
+        # English: Replay Step Forward
+        hotkey.replay_step_forward = 回放前进一步
+        # English: Replay step forward
+        hotkey.replay_step_forward.description = 回放前进一步
+        # English: Replay to Start
+        hotkey.replay_to_start = 跳至回放开头
+        # English: Replay go to beginning
+        hotkey.replay_to_start.description = 跳至回放开头
+        # English: Replay to End
+        hotkey.replay_to_end = 跳至回放结尾
+        # English: Replay go to end
+        hotkey.replay_to_end.description = 跳至回放结尾
+        # English: Replay Play/Pause
+        hotkey.replay_play_pause = 播放/暂停回放
+        # English: Replay play/pause
+        hotkey.replay_play_pause.description = 播放或暂停回放
+        # English: Copy Board Image
+        hotkey.copy_board_image = 复制棋盘图像
+        # English: Copy board as image to clipboard
+        hotkey.copy_board_image.description = 将棋盘以图像形式复制到剪贴板
+        # English: All-time Stats
+        hotkey.all_time_stats = 历史统计
+        # English: Open All-time Statistics
+        hotkey.all_time_stats.description = 打开历史统计
+        # English: Probability Overlay
+        hotkey.probability_overlay = 概率覆盖层
+        # English: Toggle probability overlay
+        hotkey.probability_overlay.description = 切换概率覆盖层
+        # English: Zoom In
+        hotkey.zoom_in = 放大
+        # English: Zoom in (increase tile size)
+        hotkey.zoom_in.description = 放大（增加格子尺寸）
+        # English: Zoom Out
+        hotkey.zoom_out = 缩小
+        # English: Zoom out (decrease tile size)
+        hotkey.zoom_out.description = 缩小（减小格子尺寸）
+        # English: Cluster Highlight
+        hotkey.cluster_highlight = 边界区域高亮
+        # English: Highlight hovered frontier cluster
+        hotkey.cluster_highlight.description = 高亮光标所在的边界区域
+        # English: Draw Mode Hold
+        hotkey.draw_mode_hold = 按住启用绘制模式
+        # English: Hold to draw highlights on board
+        hotkey.draw_mode_hold.description = 按住以在棋盘上绘制高亮
+        # English: Draw Mode Toggle
+        hotkey.draw_mode_toggle = 切换绘制模式
+        # English: Toggle draw mode
+        hotkey.draw_mode_toggle.description = 切换绘制模式
+
+# Game Modes
+
+# Replay
+
+# Progression
+    # Main Hub
+        # English: Main Hub
+        hub.main = 游戏中心
+        # English: Loading...
+        hub.loading = 正在加载...
+        # English: TODAY
+        hub.today = 今日
+        # English: Balance
+        hub.balance = 金币余额
+        # English: Coins
+        hub.coins = 金币
+        # English: {count} Coins
+        hub.coins_value = {count} 金币
+        # English: XP
+        hub.xp = XP
+        # English: Level {level}
+        hub.level = 等级 {level}
+        # English: Level
+        hub.level_label = 等级
+        # English: {xp} XP left to Level {level}
+        hub.xp_left = 距离等级 {level} 还需 {xp} XP
+        # English: {current} / {target} XP
+        hub.xp_fraction = {current} / {target} XP
+        # English: \n\nLevel up: {old} -> {new}
+        hub.level_up_suffix = \n\n等级提升：{old} -> {new}
+        # English: Refreshes in: --
+        hub.refreshes_placeholder = 距刷新：--
+        # English: Refreshes in {minutes}m
+        hub.refreshes_minutes = {minutes} 分钟后刷新
+        # English: Refreshes in {hours}h {minutes}m
+        hub.refreshes_hours_minutes = {hours} 小时 {minutes} 分钟后刷新
+        # English: All-Time Snapshot
+        hub.all_time_snapshot = 历史概览
+        # English: Daily Runs
+        hub.daily_runs = 每日挑战
+        # English: Failed
+        hub.status.failed = 失败
+
+        # Navigation
+            # English: Home
+            hub.nav.home = 首页
+            # English: All-Time Stats
+            hub.nav.all_time_stats = 历史统计
+            # English: Replays
+            hub.nav.replays = 录像
+            # English: Appearance
+            hub.nav.appearance = 外观
+            # English: Settings
+            hub.nav.settings = 设置
+            # English: Leaderboards
+            hub.nav.leaderboards = 排行榜
+            # English: Progression
+            hub.nav.progression = 成长进度
+
+        # Actions
+            # English: Delete
+            hub.action.delete = 删除
+            # English: Dismiss
+            hub.action.dismiss = 关闭
+            # English: Play
+            hub.action.play = 开始
+            # English: Refresh
+            hub.action.refresh = 刷新
+            # English: See Replay
+            hub.action.see_replay = 查看回放
+
+        # Discord
+            # English: Join the Discord
+            hub.discord.title = 加入 Discord
+            # English: Community Server
+            hub.discord.subtitle = 社区服务器
+            # English: Share feedback, report bugs, follow updates, and chat with other players.
+            hub.discord.body = 分享反馈、报告错误、关注更新，并与其他玩家交流。
+            # English: Open Discord
+            hub.discord.open = 打开 Discord
+
+        # Daily Runs
+            # English: Play today to start your streak.
+            hub.daily.play_today = 参加今日挑战，开启连续挑战纪录。
+            # English: {count} streak
+            hub.daily.streak = 连续 {count} 天
+            # English: - streak
+            hub.daily.streak_unknown = 连续 - 天
+            # English: Available
+            hub.daily.available = 可用
+            # English: Unavailable
+            hub.daily.unavailable = 不可用
+            # English: Daily data unavailable.
+            hub.daily.unavailable_status = 每日挑战数据不可用。
+            # English: Done
+            hub.daily.done = 已完成
+            # English: Recorded for today.
+            hub.daily.recorded = 今日成绩已记录。
+            # English: Resume your active run.
+            hub.daily.resume = 继续当前挑战。
+            # English: Keep your daily streak moving.
+            hub.daily.keep_streak = 延续你的每日连续纪录。
+
+            # English: XP/Coins
+            hub.reward.xp_coins = XP/金币
+
+        # Leaderboards
+            # English: Steam Leaderboards
+            hub.leaderboards = Steam 排行榜
+            # English: Player
+            hub.leaderboards.player = 玩家
+            # English: Score
+            hub.leaderboards.score = 分数
+            # English: Time
+            hub.leaderboards.metric.time = 时间
+            # English: Classic
+            hub.leaderboards.profile.classic = 经典
+            # English: NG Classic
+            hub.leaderboards.profile.ng_classic = 经典无猜
+            # English: Custom
+            hub.leaderboards.profile.custom = 自定义
+            # English: Recursive
+            hub.leaderboards.profile.recursive = 递归
+            # English: Recursive+
+            hub.leaderboards.profile.recursive_plus = 递归+
+            # English: Worse
+            hub.leaderboards.profile.worse = 糟糕扫雷
+            # English: Global
+            hub.leaderboards.scope.global = 全球
+            # English: Around Me
+            hub.leaderboards.scope.around_me = 我的排名附近
+            # English: Friends
+            hub.leaderboards.scope.friends = 好友
+            # English: View:
+            leaderboards.view = 查看：
+            # English: Select a category to view leaderboards.
+            hub.leaderboards.select_category = 选择一个类别以查看排行榜。
+            # English: Prev {count}
+            hub.leaderboards.prev = 上 {count} 名
+            # English: Next {count}
+            hub.leaderboards.next = 下 {count} 名
+            # English: XP Level
+            hub.leaderboards.xp_level = XP 等级
+            # English: Steam integration unavailable: {detail}
+            hub.leaderboards.steam_unavailable_detail = Steam 集成不可用：{detail}
+            # English: Steam is not initialized. {detail}
+            hub.leaderboards.steam_not_initialized_detail = Steam 尚未初始化。{detail}
+            # English: Steam is not initialized. Launch the game through Steam or with steam_appid.txt.
+            hub.leaderboards.steam_not_initialized = Steam 尚未初始化。请通过 Steam 启动游戏，或使用 steam_appid.txt。
+            # English: Steam unavailable
+            hub.leaderboards.steam_unavailable = Steam 不可用
+            # English: Failed to load leaderboards.
+            hub.leaderboards.load_failed = 加载排行榜失败。
+            # English: Loaded with {count} error(s).
+            hub.leaderboards.loaded_with_errors = 加载完成，但出现 {count} 个错误。
+            # English: Showing friend entries
+            hub.leaderboards.showing_friends = 正在显示好友排名
+            # English: Showing entries around your rank
+            hub.leaderboards.showing_around_rank = 正在显示你的排名附近的记录
+            # English: Showing {start}-{end} of {total}
+            hub.leaderboards.showing_range = 正在显示第 {start}-{end} 名，共 {total} 名
+            # English: Unknown
+            hub.leaderboards.unknown_player = 未知
+            # English: Your rank: -
+            hub.leaderboards.rank_empty = 你的排名：-
+            # English: Your rank: unavailable
+            hub.leaderboards.rank_unavailable = 你的排名：不可用
+            # English: Your rank: #{rank} of {total} (Top {percent}%)
+            hub.leaderboards.rank_of_total = 你的排名：第 {rank} / {total} 名（前 {percent}%）
+            # English: Your rank: unranked of {total}
+            hub.leaderboards.rank_unranked_total = 你的排名：未上榜，共 {total} 名
+            # English: Your rank: #{rank}
+            hub.leaderboards.rank_only = 你的排名：第 {rank} 名
+
+        # Replay
+            # English: Failed to load replay library: {detail}
+            hub.replay.load_failed = 加载回放库失败：{detail}
+
+        # Settings
+            # English: Loading settings...
+            hub.settings.loading = 正在加载设置...
+            # English: Failed to load settings: {detail}
+            hub.settings.load_failed = 加载设置失败：{detail}
+
+        # All-Time Stats
+            # English: Progression
+            hub.stats.section.progression = 成长进度
+            # English: Game Overview
+            hub.stats.section.game_overview = 游戏概览
+            # English: Statistics
+            hub.stats.section.statistics = 统计
+            # English: Achievements
+            hub.stats.section.achievements = 成就
+            # English: Game Modes
+            hub.stats.section.game_modes = 游戏模式
+            # English: Fun Stats
+            hub.stats.section.fun_stats = 趣味统计
+            # English: Games Played
+            hub.stats.games_played = 游戏局数
+            # English: Games Won
+            hub.stats.games_won = 胜局数
+            # English: Games Lost
+            hub.stats.games_lost = 败局数
+            # English: Win Rate
+            hub.stats.win_rate = 胜率
+            # English: Total Playtime
+            hub.stats.total_playtime = 总游戏时间
+            # English: Time on Abandoned Runs
+            hub.stats.abandoned_time = 放弃局用时
+            # English: Play Streak
+            hub.stats.play_streak = 当前连续游玩天数
+            # English: Best Play Streak
+            hub.stats.best_play_streak = 最长连续游玩天数
+            # English: Tiles Revealed
+            hub.stats.tiles_revealed = 已打开格数
+            # English: Tiles Revealed
+            hub.stats.tiles_cleared = 已打开格数
+            # English: Flood Reveals
+            hub.stats.flood_reveals = 连锁打开数
+            # English: Chords
+            hub.stats.chords = 双击数
+            # English: Failed Chords
+            hub.stats.failed_chords = 失败双击数
+            # English: Flags Placed
+            hub.stats.flags_placed = 放置旗帜数
+            # English: Total Misflags
+            hub.stats.total_misflags = 总撤旗数
+            # English: Total 3BV Solved
+            hub.stats.total_3bv_solved = 已完成 3BV 总数
+            # English: Reveal Clicks
+            hub.stats.reveal_clicks = 打开点击数
+            # English: Flag Clicks
+            hub.stats.flag_clicks = 标雷点击数
+            # English: Chord Clicks
+            hub.stats.chord_clicks = 双击次数
+            # English: Total Clicks
+            hub.stats.total_clicks = 总点击数
+            # English: Best Time
+            hub.stats.best_time = 最佳时间
+            # English: Best 3BV/s
+            hub.stats.best_3bvs = 最佳 3BV/s
+            # English: NF Best Time
+            hub.stats.nf_best_time = NF 最佳时间
+            # English: NF Best 3BV/s
+            hub.stats.nf_best_3bvs = NF 最佳 3BV/s
+            # English: Best Win Streak
+            hub.stats.best_win_streak = 最佳连胜
+            # English: Total Time Played
+            hub.stats.total_time_played = 总游戏时间
+            # English: Avg Time
+            hub.stats.avg_time = 平均时间
+            # English: Avg 3BV/s
+            hub.stats.avg_3bvs = 平均 3BV/s
+            # English: Avg Efficiency (Overall)
+            hub.stats.avg_efficiency_overall = 平均效率（总体）
+            # English: Perfect Games (100% efficiency)
+            hub.stats.perfect_games = 完美局（100% 效率）
+            # English: No-Flag Wins
+            hub.stats.no_flag_wins = 盲扫胜局
+            # English: Flags Only Time (B/I/E)
+            hub.stats.flags_only_time = 纯标雷时间（初/中/高）
+            # English: Worse Minesweeper Time (I/E)
+            hub.stats.worse_minesweeper_time = 糟糕扫雷用时（中/高）
+            # English: LTR Timed Score (B/I/E)
+            hub.stats.ltr_timed_score = LTR 限时分数（初/中/高）
+            # English: Aim Trainer Timed (B/I/E)
+            hub.stats.aim_trainer_timed = 瞄准训练限时模式（初/中/高）
+            # English: Aim Trainer Endless (B/I/E)
+            hub.stats.aim_trainer_endless = 瞄准训练无尽模式（初/中/高）
+            # English: Smiley Clicks
+            hub.stats.smiley_clicks = 笑脸点击数
+            # English: Runs Abandoned
+            hub.stats.runs_abandoned = 放弃局数
+            # English: 50/50s Survived
+            hub.stats.fifty_fifty_survived = 成功猜对的 50/50
+            # English: Deaths to a 50/50
+            hub.stats.fifty_fifty_deaths = 50/50 猜错次数
+            # English: 50/50 Success Rate
+            hub.stats.fifty_fifty_rate = 50/50 成功率
+
+        # Appearance
+            # English: Classic
+            hub.appearance.classic = 经典
+            # English: Skin
+            hub.appearance.skin = 皮肤
+            # English: Preview unavailable: tileset image could not be loaded.
+            hub.appearance.preview_unavailable = 无法预览：无法加载图块集图像。
+            # English: Skin preview sample with flags and covered tiles
+            hub.appearance.preview_sample = 包含旗帜和未扫开格子的皮肤预览示例
+            # English: [Selected] 
+            hub.appearance.selected_prefix = [已选择] 
+            # English:   *
+            hub.appearance.favorite_suffix =   *
+            # English: Skins
+            hub.appearance.skins = 皮肤
+            # English: Numbers
+            hub.appearance.numbers = 数字
+            # English: Text Number Colors
+            hub.appearance.text_number_colors = 文本数字颜色
+            # English: Draw Numbers as Text
+            hub.appearance.draw_numbers_text = 以文本绘制数字
+            # English: Delete Skin
+            hub.appearance.delete_skin = 删除皮肤
+            # English: Delete Imported Skin
+            hub.appearance.delete_imported_skin = 删除已导入皮肤
+            # English: Delete imported skin "{name}"?
+            hub.appearance.delete_confirm = 是否删除已导入的皮肤“{name}”？
+            # English: Failed to delete skin:\n{detail}
+            hub.appearance.delete_failed = 删除皮肤失败：\n{detail}
+            # English: The imported skin file could not be found.
+            hub.appearance.imported_missing = 找不到已导入的皮肤文件。
+            # English: Import
+            hub.appearance.import = 导入
+            # English: Import Skin...
+            hub.appearance.import_skin = 导入皮肤...
+            # English: Import Skin
+            hub.appearance.import_skin_title = 导入皮肤
+            # English: Failed to import skin:\n{detail}
+            hub.appearance.import_failed = 导入皮肤失败：\n{detail}
+            # English: Skin "{name}" imported successfully.
+            hub.appearance.import_success = 皮肤“{name}”导入成功。
+            # English: A skin named "{name}" already exists. Overwrite?
+            hub.appearance.overwrite_confirm = 名为“{name}”的皮肤已存在。是否覆盖？
+            # English: Export
+            hub.appearance.export = 导出
+            # English: Export Light Template
+            hub.appearance.export_light_template = 导出浅色模板
+            # English: Export Dark Template
+            hub.appearance.export_dark_template = 导出深色模板
+            # English: Save Tileset
+            hub.appearance.save_tileset = 保存图块集
+            # English: Source tileset not found:\n{path}
+            hub.appearance.source_missing = 找不到源图块集：\n{path}
+            # English: Tileset saved to:\n{path}
+            hub.appearance.tileset_saved = 图块集已保存至：\n{path}
+            # English: Failed to save tileset:\n{detail}
+            hub.appearance.tileset_save_failed = 保存图块集失败：\n{detail}
+            # English: Reset Colors
+            hub.appearance.reset_colors = 重置颜色
+            # English: Favorite
+            hub.appearance.favorite = 收藏
+            # English: Unfavorite
+            hub.appearance.unfavorite = 取消收藏
+            # English: Images (*.png);;All Files (*)
+            hub.file_filter.images_png_all = 图像 (*.png);;所有文件 (*)
+            # English: Images (*.png *.bmp *.jpg *.jpeg *.webp);;All Files (*)
+            hub.file_filter.images_all = 图像 (*.png *.bmp *.jpg *.jpeg *.webp);;所有文件 (*)
+
+# Dialogs
+# English: OK
+dialog.ok = 确定
+# English: Cancel
+dialog.cancel = 取消
+# English: Error
+dialog.error = 错误
+
+# All-Time Stats
+# English: All-Time Statistics
+alltime.title = 历史统计
+# English: Pause recording (All-Time + PBs)
+alltime.pause_recording = 暂停记录（历史统计 + PB）
+# English: Open Progression
+alltime.open_progression = 打开成长进度
+# English: Open the Hub progression page
+alltime.open_progression.tooltip = 打开游戏中心的成长进度页面
+# English: Erase All-Time Stats
+alltime.erase = 清除历史统计
+# English: Erase all all-time statistics (cannot be undone)
+alltime.erase.tooltip = 清除所有历史统计（无法撤销）
+# English: Erase All-Time Statistics
+alltime.erase.confirm_title = 清除历史统计
+# English: Are you sure you want to erase ALL all-time statistics?\n\nThis action cannot be undone and will permanently delete:\n- All game records and times\n- Click statistics and efficiency data\n- Win/loss streaks and achievements\n- Best time records for all difficulties\n\nContinue with erasing all statistics?
+alltime.erase.confirm_body = 确定要清除全部历史统计吗？\n\n此操作无法撤销，并将永久删除：\n- 所有游戏记录和用时\n- 点击统计和效率数据\n- 连胜/连败纪录与成就\n- 所有难度的最佳时间纪录\n\n是否继续清除所有统计？
+# English: Statistics Erased
+alltime.erase.success_title = 统计已清除
+# English: All all-time statistics have been successfully erased.
+alltime.erase.success_body = 所有历史统计已成功清除。
+# English: Erase Failed
+alltime.erase.failed_title = 清除失败
+# English: Failed to erase all-time statistics.
+alltime.erase.failed_body = 清除历史统计失败。
+# English: An error occurred while erasing statistics:\n{detail}
+alltime.erase.error_body = 清除统计时发生错误：\n{detail}
